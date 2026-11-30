@@ -1,0 +1,211 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_lungmen_r", width=1, height=1, fadetime=2)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[Character(fadetime=0)]
+[name="Anak"]   Ah……! Hati-hati!
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=15, randomness=90, fadeout=true, block=false)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Ugh!
+[Character(fadetime=0)]
+[name="Anak"]   Ma-maaf, aku tidak sengaja menabrak……
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Aku tidak apa-apa. Kau sangat sopan ya.
+[Character(fadetime=0)]
+[name="Anak"]   Hehe……
+[name="Anak"]   Eh, Kakak sedang apa di sini?
+[name="Anak"]   Di sini masih hujan lho, kenapa tidak berteduh?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ah……hmm……aku hanya……jalan-jalan.
+[name="Amiya"]   Apa kau sedang mencari orang untuk membantumu?
+[Character(fadetime=0)]
+[name="Anak"]   Ah! Bagaimana Kakak tahu!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Tidak boleh kuberi tahu! Ini rahasia Kakak.
+[Character(fadetime=0)]
+[name="Anak"]   Uu……sudahlah!
+[name="Anak"]   Kakak, bisakah kau——
+[name="Anak"]   Sepertinya……tidak bisa. Kakak, badanmu terlalu kecil……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Tidak boleh berkata begitu pada orang lain! Kau jelas lebih pendek dariku!
+[Character(fadetime=0)]
+[name="Anak"]  Waa!
+[name="Anak"]  Ka-kalau begitu ayo kita coba……hmm……bisakah kau membantuku mengangkat papan itu? Bersama-sama!
+[name="Anak"]  Di bawah rak besi itu, ada sebuah gramofon, aku ingin membawanya pulang.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Baik.
+[Character(fadetime=0)]
+[name="Anak"]   1……2……3! Hei!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Berhasil!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[Character(fadetime=0)]
+[name="Anak"]   Wah, tenaga Kakak cukup besar ya! Terima kasih, Kakak!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Tapi……gramofon ini……masih rusak.
+[Character(fadetime=0)]
+[name="Anak"]   Tidak apa-apa! Karena sejak awal memang sudah rusak.
+[name="Anak"]   Suatu hari pasti bisa diperbaiki. Aku sudah mengumpulkan banyak piringan hitam untuk semua orang, meski belum pernah mendengarkannya——
+[name="Anak"]   ————Tapi suatu hari nanti, aku akan memutarkannya untuk semua orang!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[name="Amiya"]   ……Mengucapkan kata-kata yang berat ini dengan begitu ringannya……
+[name="Amiya"]   ……Sebenarnya aku ini untuk apa……dan apa yang bisa kulakukan……
+[Character(fadetime=0)]
+[name="Anak"]   Kakak tidak takut padaku?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Takut apa?
+[Character(fadetime=0)]
+[name="Anak"]   Aku ini Terinfeksi lho!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Haha……aku juga.
+[Character(fadetime=0)]
+[name="Anak"]   Apa! Sayang sekali, Kakak cantik sekali, ternyata Terinfeksi……!
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Menjadi Terinfeksi bukanlah masalah. Baik orang sehat maupun Terinfeksi——
+[name="Amiya"]   Jika kau anak yang baik, tetaplah menjadi anak yang baik ya.
+[Character(fadetime=0)]
+[name="Anak"]   Eh——? Aku tidak mengerti……
+[name="Anak"]   (Kruuk……)
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Lapar?
+[Character(fadetime=0)]
+[name="Anak"]   ……Ya……
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Ini, aku hanya membawa ini.
+[Character(fadetime=0)]
+[name="Anak"]   Bagus! Terima kasih, Kakak Kelinci!
+[name="Anak"]   Tapi kau……kenapa datang ke sini?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Aku……
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Amiya"]   Karena……
+[Character(name="char_002_amiya_1#10")]
+[name="Amiya"]   Karena aku pernah berjanji kepada seseorang.
+[Dialog]
+[Delay(time=1)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Anak"]   Sampai jumpa lagi, Kakak!!
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Baik, sampai jumpa!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   ……
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1.5)]
+[name="Amiya"]   Bahkan anak seperti itu pun, pada akhirnya, pada akhirnya hanya akan……
+Orang-orang yang identitasnya dirampas. Terinfeksi. Kalian sudah bukan manusia lagi.
+[name="Amiya"]   Apa yang bisa kulakukan, apa lagi yang bisa kulakukan……
+[name="Amiya"]   Mengapa……aku tidak bisa melindungi semua orang……
+Kau tidak bisa.
+[name="Amiya"]   Tidak……aku……
+Kelaparan……penganiayaan……kematian……
+Para Terinfeksi pada akhirnya hanya akan berakhir seperti ini.
+[name="Amiya"]   Bukan begitu……
+[name="Amiya"]   Selama Rhodes Island masih berjuang untuk para Terinfeksi……
+Kau hanyalah salah satu dari sedikit orang beruntung.
+[name="Amiya"]   Tidak, semua orang berkumpul, menuju tujuan yang sama, terus berusaha.
+Tanah ini sudah mati rasa.
+[name="Amiya"]   Belum……
+[name="Amiya"]   Para Terinfeksi sama sekali tidak boleh jatuh ke dalam keputusasaan……
+Kau.
+Biarlah amarah menelanmu.
+Hanya———————
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[name="Amiya"]  Aku……
+[name="Amiya"]  Tidak……aku tidak akan……
+[name="Amiya"]  Aku sudah berjanji……
+[name="Amiya"]  Aku sudah berjanji padanya——!
+[Dialog]
+[blocker(r=1, g=1, b=1, a=1, block=true, fadetime=0.5)]
+[Delay(time=1)]
+[Background(block=false)]
+[blocker(block=true, a=0, fadetime=0.4)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Hm?
+[name="Amiya"]   Itu……?
+[delay=0.5]
+[blocker(r=1, g=1, b=1, a=1, block=true, fadetime=0.5)]
+[Image(image="avg_31_1", fadetime=2, xScale=1, yScale=1)]
+[ImageTween(image="avg_31_1", duration=20, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.2, yScaleTo=1.2,yTO=600 )]
+[name="Gadis Kecil"]    Seorang kakak pernah berkata padaku, boneka kain ini hanya berguna kalau dibuat dengan tangan sendiri.
+[name="Gadis Kecil"]    Jadi, jadi, ini untukmu!
+[name="Suara gadis lain"]    ——————。
+[Dialog]
+[blocker(r=1, g=1, b=1, a=0, block=true, fadetime=0.5)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Suara barusan itu ……?
+[Character(fadetime=1)]
+[delay=0.3]
+[name="Amiya"]  !
+[name="Amiya"]  Punggung itu————
+[blocker(r=1, g=1, b=1, a=0.5, block=true, fadetime=0.3)]
+[Image(image="avg_31_2", fadetime=0.5, xScale=1, yScale=1, block=true)]
+[blocker(block=false, a=0, fadetime=0.3)]
+[ImageTween(image="avg_31_2", duration=20, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.2, yScaleTo=1.2, yTO=200 )]
+[name="Amiya"]  Itu Nona Ch'en?
+[Dialog]
+[name="Gadis Kecil"]   ——————。
+[name="Gadis Kecil"]   ————————————。
+[name="Gadis Kecil"]   ——————————————————————————！
+[name="Gadis Kecil"]   ————————！
+[name="Suara gadis lain"]    ——————。
+[Dialog]
+[delay=0.7]
+[Image(block=true, fadetime=2)]
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]  ……！
+[Character(fadetime=1)]
+[blocker(block=true, fadetime=2)]
+[name="Amiya"]    ……
+[Dialog]
+[blocker(block=true, a=0, fadetime=1)]
+[delay=0.7]
+[Background(screenadapt="coverall", image="bg_lungmen_r", width=1, height=1, fadetime=2, block=true)]
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   ……
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Kepala Ch'en……
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   …………
+[Background(fadetime=2)]
+[blocker(block=true, fadetime=2)]
+[Character(fadetime=0)]
+[Image(image="avg_31_4", fadetime=0, xScale=1, yScale=1)]
+[blocker(block=true, a=0, fadetime=2)]
+[name="Amiya"]   ……
+[name="Amiya"]   Kepala Ch'en, kau datang ke sini untuk apa?
+[name="Amiya"]   Kukira……
+[name="Ch'en"]  Bukan urusanmu.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[name="Ch'en"]  Urusan Lungmen, akan kutangani.
+[name="Amiya"]   ……
+[Dialog]
+[delay(time=1)]
+[blocker(block=true, fadetime=2)]
+[Image(fadetime=0, xScale=1, yScale=1)]
+[Background(screenadapt="coverall", image="bg_lungmen_r", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[blocker(block=true, a=0, fadetime=1)]
+[Character(name="char_002_amiya_1", fadetime=1)]
+[name="Amiya"]   ……
+[name="Amiya"]   Kepala Ch'en……
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1.6, block=true)]
+[Character]
+[Image(image="avg_31_3", fadetime=0, xScale=1, yScale=1)]
+[blocker(block=true, a=0, fadetime=1)]
+[delay(time=1)]
+[name="Amiya"]   Ini pertama kalinya aku melihat……
+[name="Amiya"]   Tatapan seperti itu darinya……
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

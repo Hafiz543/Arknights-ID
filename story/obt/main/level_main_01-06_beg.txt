@@ -1,0 +1,202 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第九关（后）
+[Background(screenadapt="coverall", image="bg_cher_0", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$chernormal_intro", key="$chernormal_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]  Ya, mereka tidak tahu sedang diikuti oleh Faust. Aku mendapat beberapa informasi dari pengintai yang dikirim Faust kembali.
+[name="Mephisto"]  Rhodes Island memang terjebak di pinggiran Distrik Tengah.
+[name="Mephisto"]  Meski mereka hanya serangga, mereka mungkin memanfaatkan kekacauan yang dibawa Catastrophe untuk melarikan diri.
+[name="Mephisto"]  Dengan pemahaman mereka tentang situasi Chernobog saat ini, bisa saja mereka mengganggu rencana kita.
+[name="Mephisto"]  ——Setidaknya, menyingkirkan mereka tidak ada ruginya.
+[Dialog(fadetime=0)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="char_011_talula_1#2",fadetime=1)]
+[name="???"]   ————
+[Character(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Background(image="bg_cher_1", width=1, height=1, fadetime=0)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2")]
+[name="Anggota Reunion"]  Bajingan Chernobog, ini semua gara-gara kalian, gara-gara kalian, kami para Terinfeksi jadi seperti ini!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Minggir!
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[playsound(key="$p_imp_whip_h", volume=0.5)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]  Ugh!
+[Character(fadetime=0.5)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Orang-orang ini hanya maju silih berganti untuk mati sia-sia!!
+[Character(name="char_148_nearl_1#4")]
+[name="Nearl"]  Kenapa seluruh Reunion jadi mengamuk seperti ini?
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Kenapa di saat seperti ini, begitu banyak Reunion berkumpul di sini?!
+[name="Dobermann"]  Tidak masuk akal! Reunion sama sekali tidak punya alasan untuk bertahan di sini!
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]  Operator Rhodes Island, jangan mundur! Pukul mundur Reunion, buka jalur mundur!
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_0", width=1, height=1, fadetime=0)]
+[Background(fadetime=2)]
+[Character(name="char_011_talula_1#2", fadetime=0.5)]
+[Delay(time=0.5)]
+[name="???"]   ————
+[Delay(time=1)]
+[Character(name="char_1505_frstar_1#2")]
+[name="???"]   Jadi mereka itu “Rhodes Island” yang disebut dalam laporan? Heh…… sangat berani.
+[Delay(time=0.5)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]   ……
+[Delay(time=0.5)]
+[Dialog]
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_cher_1", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[PlaySound(key="$d_gen_explo_n")]
+[StopMusic(fadetime=1)]
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.7, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[PlaySound(key="$d_gen_explo_n", volume=0.1)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]  ……Hah?
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]  ……Batu jatuh? Di saat seperti ini?
+[Character(name="char_014_riope",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]  Jangan berhenti! Utamakan pertahanan garis depan!
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]  Tidak…… itu terpental dari bangunan yang tertimpa……
+[Character(name="char_014_riope",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]  Apa yang kau bicarakan——
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2")]
+[name="Anggota Reunion"]  Datang! Datang!
+[name="Anggota Reunion"]  Ha ha…… penyelamatan bagi kami para Terinfeksi! Kiamat bagi orang biasa!
+[name="Anggota Reunion"]  Ah, aaaah——ugh!
+[dialog]
+[PlaySound(key="$d_gen_explo_n", channel=2, volume=0.6)]
+[Blocker(a=0.7, r=1, g=0.1, b=0.3, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=10, vibrato=30, randomness=90, block=false)]
+[name="Anggota Reunion"]  Ah, aaaah——ugh!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  ——
+[name="Dobermann"]  Dia dijatuhkan oleh sesuatu……
+[name="Dobermann"]  Ada di antara kalian…… yang menyerangnya?
+[name="Dobermann"]  Atau dia……
+[PlaySound(key="$d_gen_explo_n", volume=0.4, delay=2)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Dobermann! Langit……!
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]  ——
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[name="Nearl"]  Langit tenggelam dalam warna merah darah——
+[name="Nearl"]  “Awan hitam yang mendidih bergolak di dalam api……”
+[Character(name="char_014_riope")]
+[name="Ace"]  Jangan panik!
+[Character(name="char_148_nearl_1#7")]
+[name="Nearl"]  Lindungi dirimu!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  ……Kita masih punya kesempatan, selamatkan nyawa kita dengan tindakan!
+[Dialog]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Image(image="avg_9_3",x=-64, y=35, xScale=1.1, yScale=1.1, fadetime=2)]
+[ImageTween(xFrom=-64, yFrom=35, xTo=64, yTo=35, xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1.1, yScaleTo=1.1, duration=10, block=false)]
+[CameraShake(duration=3, fadeout=true, xstrength=15, ystrength=15, vibrato=30, randomness=90, block=false)]
+[PlaySound(key="$d_gen_explo_n", channel=2, volume=0.6)]
+[name="???"]  “——Bumi tenggelam dalam keheningan, ketakutan merenggut suara mereka.”
+[Blocker(a=0, fadetime=1, block=true)]
+[Blocker(a=0.1, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0.05, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[PlaySound(key="$d_gen_explo_n", channel=2, volume=0.8)]
+[CameraShake(duration=3, fadeout=true, xstrength=25, ystrength=25, vibrato=30, randomness=90, block=false)]
+[Delay(time=0.2)]
+[name="???"]  “Originium raksasa menundukkan kepalanya——”
+[Blocker(a=0.1, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0.05, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[name="???"]  “——Jatuh, ia jatuh dalam bayang-bayang kematian yang membara.”
+[PlaySound(key="$d_gen_explo_n", channel=2, volume=0.6)]
+[CameraShake(duration=3, fadeout=true, xstrength=25, ystrength=25, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.05, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0.2, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[PlaySound(key="$d_gen_explo_n", channel=2, volume=0.4)]
+[CameraShake(duration=3, fadeout=true, xstrength=35, ystrength=35, vibrato=30, randomness=90, block=false)]
+[Delay(time=0.2)]
+[Blocker(a=0.05, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0.05, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.40, b=0.32, fadetime=0.1, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Image(image="avg_9_1",x=0, y=50,xScale=1, yScale=1, fadetime=0)]
+[CameraShake(stop=true, block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="Crownslayer"]  Talulah.
+[name="Talulah"]  ……
+[name="Crownslayer"]  Apa yang harus dilakukan?
+[name="Talulah"]  ————Mungkin mereka bisa selamat dari Catastrophe.
+[name="Talulah"]  Yang lolos, kau yang urus.
+[name="Crownslayer"]  Baik.
+[Dialog]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.3)]
+[character]
+[Blocker(block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Background(image="bg_cher_4", width=1, height=1, fadetime=0)]
+[Delay(time=0.6)]
+[Image]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Meski sudah terpikir Reunion akan memanfaatkan Catastrophe untuk balas dendam……
+[name="Dobermann"]  Tidak kusangka, mereka justru memilih membiarkan Catastrophe menghancurkan Chernobog sepenuhnya——
+[name="Dobermann"]  Dibanding balas dendam, ini lebih seperti sebuah pernyataan……
+[name="Dobermann"]  Zaman para Terinfeksi……?
+[Character(name="char_016_medic")]
+[name="Operator Medis"]  Ah…… ah……
+[name="Operator Medis"]  Seluruh langit…… seakan mau runtuh……
+[Character(name="char_016_medic",name2="char_013_riop",focus=2)]
+[name="Operator Pengawal"]  Hati-hati!!
+[Character(name="char_016_medic",name2="char_013_riop",focus=1)]
+[name="Operator Medis"]  Itu……
+[PlaySound(key="$d_gen_thunders_amb", volume=0.3)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Image(image="avg_9_3",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[CameraShake(duration=3, fadeout=true, xstrength=35, ystrength=35, vibrato=30, randomness=90, block=false)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Sadarlah!
+[PlaySound(key="$d_gen_thunders_amb", volume=0.3)]
+[Blocker(a=1, r=1, g=0.5, b=0.5, block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]  ——Ah!
+[Character(name="char_002_amiya_1#7",name2="char_013_riop",focus=1)]
+[name="Amiya"]  Lindungi Doctor, cepat bawa dia ke tempat yang aman!
+[Character(name="char_002_amiya_1#7",name2="char_013_riop",focus=2)]
+[name="Operator Pengawal"]  Mengerti!
+[Character(name="char_014_riope")]
+[name="Ace"]  Para operator, cari tempat aman masing-masing!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Semua regu! Bersiaplah…… menghadapi Catastrophe!
+[PlaySound(key="$d_gen_thunders_amb", volume=0.3)]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

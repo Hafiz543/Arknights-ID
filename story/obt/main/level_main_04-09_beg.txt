@@ -1,0 +1,159 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1", focus=1)]
+[name="Amiya"]   Meteorite……
+[name="Amiya"]   Apa sebenarnya yang dilihat Jessica……? Apa kalian juga ada bersamanya?
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   ……Sebaiknya kau tidak tahu.
+[name="Meteorite"]   Ini bukan masalah strategis…… jadi jangan dipikirkan dulu.
+[Character(name="char_002_amiya_1#6", name2="char_219_meteo_1", focus=1)]
+[name="Amiya"]   ……?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_1507_Mephisto_1#6")]
+[name="???"]   Sampai kapan kalian mau bersembunyi? Serangga-serangga kecil Rhodes Island?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1#7", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   （——! Mephisto! Apa dia menemukan jejak kita?)
+[Character(name="char_002_amiya_1#7", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   （Jangan bersuara. Belum, ini tipuan yang biasa dia pakai.）
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Ah, ah, tidak mau keluar?
+[name="Mephisto"]   Jangan kira aku tidak melihat pasukan bantuan kalian.
+[name="Mephisto"]   Sudahlah. Lupakan. Ada sesuatu yang ingin kutunjukkan pada kalian. Kalian pasti akan menyukainya.
+[name="Mephisto"]   Ngomong-ngomong——sejak awal, kami memang hendak mengambil alih seluruh Chernobog……
+[name="Mephisto"]   Menunggu, menunggu, menunggu begitu lama…… akhirnya saat ini tiba——
+[name="Mephisto"]   Saat untuk membalas dendam pada Ursus, pada orang-orang yang menganiaya kami, para Terinfeksi!
+[name="Mephisto"]   Tapi, bagaimana dengan orang-orang di distrik kota ini?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="bg_0_guard", fadetime=0, xScale=1, yScale=1)]
+[ImageTween(image="bg_0_guard", xScaleTo=1.3, yScaleTo=1.3, duration=20)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Mephisto"]   Mereka kabur.
+[name="Mephisto"]   Mereka bereaksi cepat. Sebelum kami bertindak, mereka sudah kabur.
+[name="Mephisto"]   Mereka membuka kunci wilayah, mengerahkan seluruh tenaga, memakai segala cara untuk bergerak——
+[name="Mephisto"]   Tapi ke mana lagi mereka bisa kabur?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Mephisto"]   Saudara-saudara kami sudah sejak lama bersembunyi di berbagai distrik kota, mencari kesempatan.
+[name="Mephisto"]   Akhirnya mereka berhasil kami kejar, dan menerima hukuman yang pantas mereka dapatkan.
+[name="Mephisto"]   Para pengecut ini, para pelaku kekerasan ini, bagaimana seharusnya kami memperlakukan mereka?
+[Character(name="char_1507_Mephisto_1#5")]
+[name="Mephisto"]   Tentu saja——jadikan mereka sebuah simbol!
+[name="Mephisto"]   Simbol yang menyatakan bahwa segala ketidakadilan yang menimpa para Terinfeksi pada akhirnya akan dihancurkan——
+[name="Mephisto"]   ——Benar, itulah simbol Reunion——
+[name="Mephisto"]   Jadikan mereka satu per satu simbol teror!
+[name="Mephisto"]   Kalian, bakar simbol itu! Terangi sekeliling!
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Ya!
+[Character(name="char_1507_Mephisto_1#5")]
+[name="Mephisto"]   Ayo, terangi kota ini! Biarkan Rhodes Island melihat akhir dari para penindas yang lemah itu!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Background(fadetime=2, block=false)]
+[Character(name="char_219_meteo_1#3")]
+[name="Meteorite"]   （——Tidak!）
+[Dialog]
+[Character(fadetime=0)]
+[Decision(options="（Dengan cepat menutup mata Amiya）", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.8, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Doctor——?!
+[Character(name="char_002_amiya_1#6", focus=-1)]
+[Decision(options="Jangan lihat!;……", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   ……
+[name="Frostleaf"]   Itu…… tungku pembakaran yang ditumpuk dari kebencian dan kegilaan.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[name="Amiya"]   Doctor. Tolong singkirkan tanganmu.
+[name="Amiya"]   Aku baik-baik saja.
+[name="Amiya"]   ——Tidak, kau harus membiarkanku melihat.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Perbuatannya suatu hari nanti adalah sesuatu yang harus kuhadapi. Apalagi dulu juga……
+[Character(name="char_002_amiya_1#7", focus=-1)]
+[Decision(options="（Melepaskan tangan）", values="1")]
+[Predicate(references="1")]
+[Dialog(fadetime=0)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_40_1",y=-50, fadetime=0, xScale=1.1, yScale=1.1)]
+[ImageTween(image="bg_0_guard",yto=0, xScaleTo=1, yScaleTo=1, duration=10)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Jessica"]   Kenapa…… kenapa……
+[name="Meteorite"]   Jessica, tenanglah.
+[name="Meteorite"]   ——Sial!
+[name="Frostleaf"]   ……Sungguh kejam……
+[Delay(time=1)]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Image(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.8, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Bau hangus itu……
+[name="Amiya"]   …………
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Berapa lama lagi kalian mau bersembunyi, kelinci Chernobog itu?
+[name="Mephisto"]   Tadi kalian bergerak diam-diam, kukira kalian hendak melakukan sesuatu.
+[name="Mephisto"]   Ternyata kalian hanya bisa menonton dalam diam…… sungguh membosankan.
+[name="Mephisto"]   Sepertinya kau membawa cukup banyak orang?
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0)]
+[Character(name="char_002_amiya_1#7")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[name="Amiya"]   Semua ini, kaukah yang melakukannya?
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Tentu saja——
+[name="Mephisto"]   Tanpa menggunakan cara-cara yang menakutkan, bagaimana kami bisa mengurangi kerugian?
+[name="Mephisto"]   Hanya dengan kematian sepersepuluh orang——
+[name="Mephisto"]   sembilan persepuluh sisanya bisa ditakut-takuti.
+[name="Mephisto"]   Ini adalah cara paling efektif untuk mengurangi korban.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ——————
+[name="Amiya"]   ——Doctor.
+[name="Amiya"]   Aku sudah bukan diriku yang dulu.
+[name="Amiya"]   Meski kau tak ingat——
+[name="Amiya"]   Ya, saat itu aku penakut dan rapuh, mudah merasa takut…… berkat dirimu, aku bisa terus melangkah maju——
+[name="Amiya"]   Mungkin aku masih terlihat seperti itu.
+[name="Amiya"]   Tapi aku yang sekarang sudah melihat cukup banyak tragedi.
+[name="Amiya"]   Tentu saja aku tak ingin melihat hal seperti ini terjadi lagi……
+[name="Amiya"]   ……Tapi aku tak boleh menghindarinya!
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[name="Amiya"]   ……
+[name="Amiya"]   Karena aku harus mengingatkan diriku sendiri.
+[name="Amiya"]   Aku belum boleh mundur——
+[name="Amiya"]   Aku masih harus terus bertarung!
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0)]

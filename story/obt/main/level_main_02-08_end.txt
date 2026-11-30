@@ -1,0 +1,112 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十关（后）
+[Background(screenadapt="coverall", image="bg_lungmen_b", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=1)]
+[name="Franka"]   Hah, hah.
+[name="Franka"]   Tim pengawal LGD sudah pergi dengan aman.
+[name="Franka"]   Dan musuh—sepertinya untuk sementara tidak berniat melepaskan kita.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Selama musuh belum tahu Misha sudah dijemput LGD, semakin mereka memusatkan perhatian pada kita.
+[name="Amiya"]   Kalau begitu, Misha akan semakin aman.
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1", focus=1)]
+[name="Liskarm"]   Sebenarnya, kenapa Lungmen dan Reunion sama-sama mencari anak ini?
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Tidak tahu, kemungkinannya banyak.
+[name="Amiya"]   Yang bisa kupikirkan, anak ini sendiri, atau sesuatu yang hanya dia ketahui…… cukup untuk memengaruhi—bahkan, menentukan keselamatan Lungmen.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=1)]
+[name="Franka"]   Sesuatu?
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Ya, mungkin intel, mungkin informasi……
+[name="Amiya"]   Jadi Lungmen dan Reunion sama-sama ingin mendapatkannya.
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1", focus=1)]
+[name="Liskarm"]   ——Sungguh pertarungan yang berbahaya.
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Baik Misha, kita, maupun LGD, tidak ada yang bisa tinggal di luar dari semua ini.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=1)]
+[name="Franka"]   Apa kita terjebak di posisi yang sangat canggung?
+[name="Franka"]   Tidak tahu apa-apa, tapi harus mengurus segalanya……
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Tidak, tidak tahu……
+[name="Amiya"]   Tapi soal Kepala Ch'en……
+[name="Amiya"]   Aku punya firasat. Semua ini tidak akan berakhir semudah itu.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, block=true, fadetime=0.5)]
+[Blocker(a=0, fadetime=0.5)]
+[Character(fadetime=0)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Amiya, apakah masih ada tugas untuk kami?
+[name="Exusiai"]   Perlukah kami mengantarmu kembali ke Rhodes Island?
+[Character(name="char_002_amiya_1", name2="char_103_angel_1", focus=1)]
+[name="Amiya"]   Tidak perlu, sekarang kami bisa bertarung tanpa keraguan, seharusnya tidak masalah.
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Kalau begitu, kami kembali untuk siaga.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Tidak masalah.
+[name="Amiya"]   Selanjutnya, kuharap kalian bisa terus melakukan pengintaian, menyelidiki seberapa jauh Reunion telah menyusup ke dalam Lungmen.
+[name="Amiya"]   Meski kami sudah menyerahkan Misha ke LGD, Reunion…… masih membuatku sedikit gelisah.
+[Character(name="char_002_amiya_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Gampang~ Kalau begitu kami pergi~
+[Character(name="char_002_amiya_1", name2="char_103_angel_1", focus=1)]
+[name="Amiya"]   Ya, kuserahkan pada kalian.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Semuanya, kita tidak tahu berapa banyak lagi Reunion yang bersembunyi di sini.
+[name="Amiya"]   Bersiaplah, jangan lengah.
+[name="Amiya"]   Selanjutnya, kita akan terus berpindah di dalam gedung-gedung tinggi.
+[name="Amiya"]   Kalau perlu, kita bisa bergerak lewat atap.
+[name="Amiya"]   Dengan begitu, kita bisa mendapat keuntungan yang lebih besar daripada bertarung melawan Reunion di jalanan dan gang-gang.
+[name="Amiya"]   Kalau perlu, kita juga harus memancing Reunion untuk bertarung dengan kita, di bawah kendali kita!
+[Dialog]
+[Character(fadetime=0)]
+[name="Para Operator"]   Mengerti!
+[Dialog]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=1, block=true )]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_wild_a", width=1, height=1)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]   Talulah.
+[name="Crownslayer"]   Semuanya sudah diatur.
+[Background(screenadapt="coverall", fadetime=0, block=true)]
+[Character(name="char_011_talula_1",fadetime=1)]
+[name="Talulah"]   ——
+[name="Talulah"]   Saatnya berangkat.
+[Character(name="char_011_talula_1", name2="char_1502_crowns", focus=2)]
+[name="Crownslayer"]   ……
+[Character(name="char_011_talula_1", name2="char_1502_crowns", focus=1)]
+[name="Talulah"]   ——Katakan.
+[Character(name="char_011_talula_1", name2="char_1502_crowns", focus=2)]
+[name="Crownslayer"]   Menyerang Lungmen memang memiliki arti strategis bagi Reunion.
+[name="Crownslayer"]   Dengan merebut Lungmen, Reunion bisa memperoleh berbagai keuntungan.
+[name="Crownslayer"]   Tapi risiko dan harganya sangat tinggi.
+[name="Crownslayer"]   ——Kenapa begitu ngotot?
+[Character(name="char_011_talula_1", name2="char_1502_crowns", focus=1)]
+[name="Talulah"]   ————
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Background(screenadapt="coverall", image="bg_lungmen_m",x=0, y=-20, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[backgroundTween(xFrom=0, yFrom=-20, xTo=0, yTo=0, xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=17, block=false)]
+[name="Talulah"]   Kau lihat bangunan itu?
+[name="Crownslayer"]   Aku bisa melihatnya.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   Itu simbol Lungmen. Dan juga——
+[name="Talulah"]   ——————
+[name="Talulah"]   Aku kembali ke sini, bukan hanya untuk merebut kembali segala sesuatu yang memang milik para Terinfeksi.
+[name="Talulah"]   Aku juga akan membuatnya——membayar harganya.
+[Dialog]
+[Delay(time=0.6)]
+[Background(screenadapt="coverall", fadetime=2, block=false)]
+[name="Talulah"]   Dan lagi——bukankah kau juga merasa, semua ini sangat menarik?
+[Character]
+[name="Talulah"]   Benar, kan, Talulah——?
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,96 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十二关（前）
+[Background(image="bg_lungmen_r", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Liskarm! Apa garis pertahanan masih bertahan?
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Di sisiku, tidak ada masalah!
+[name="Liskarm"]   Franka, waspadai serangan musuh dari sisi!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Sungguh tidak ada habisnya……!
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Pertahanan seperti ini jangan harap bisa kalian tembus.
+[name="Anggota Reunion"]   Lihat, aku akan menabrakmu begini……
+[PlaySound(key="Sound_Beta_2/Enemy/e_skill/e_skill_skulsrsword", volume=0.6)]
+[CameraShake(duration=1, xstrength=6, ystrength=10, vibrato=50, randomness=90, fadeout=true, block=true)]
+[name="Anggota Reunion"]   Hm?!
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Ugh, uaaargh!
+[name="Anggota Reunion"]   Apa ini?!
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Ini pedang termit.
+[name="Franka"]   Kalau dipotong, itu dihitung menembus, kan?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.5)]   
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Menyebalkan……
+[name="Franka"]   Tim medis! Ada yang terluka di sini!
+[name="Franka"]   Saat memindahkan mereka, bergeraklah dengan lembut!
+[Character(fadetime=0)]
+[name="Operator Medis"]  Itu sudah kutahu!
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Amiya!
+[name="Franka"]   Bagaimana keadaanmu?
+[Character( name="char_107_liskam_1")]
+[name="Liskarm"]   Di sini sepertinya ada sedikit masalah.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Franka……
+[name="Amiya"]   Pemimpin musuh…… muncul tepat di hadapan aku dan Liskarm!
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   ————
+[playsound(key="$e_imp_sword_h", volume=0.7)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[playsound(key="$e_imp_sword_h", volume=0.5)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=6, ystrength=10, vibrato=50, randomness=90, fadeout=true, block=true)]
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   Kalian mau bersembunyi ke mana lagi?
+[name="Skullshatterer"]   Kalian tidak bisa lari, Rhodes Island.
+[name="Skullshatterer"]   Aku akan menghancurkan kalian——
+[name="Skullshatterer"]   ——Menghancurkan kalian sampai tak bersisa.
+[name="Skullshatterer"]   Kalian ini…… pengkhianat para Terinfeksi!
+[playsound(key="$e_skill_skulsrshot", volume=0.5)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=50, randomness=90, fadeout=true, block=true)]
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Oh~ Akhirnya orang ini tampil sendiri.
+[name="Franka"]   Meski kedengarannya masih menyedihkan…… ya.
+[Character( name="char_107_liskam_1")]
+[name="Liskarm"]   Amiya, sepertinya kita——
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Ah, jalan buntu!
+[name="Franka"]   Sepertinya aku kebablasan lari?!
+[Character( name="char_107_liskam_1")]
+[name="Liskarm"]   Di tempat Franka juga……
+[name="Liskarm"]   Kita dipaksa Reunion masuk ke jalan buntu.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[Character( name="char_107_liskam_1")]
+[name="Liskarm"]   Hanya bisa maju terus.
+[name="Liskarm"]   Kurasa, kita sepenuhnya punya kekuatan untuk mengalahkan musuh.
+[name="Liskarm"]   Sedikit berusaha lebih keras juga……
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Kau tidak mengerti, Liskarm.
+[name="Franka"]   Sebesar apa pun kekuatan yang kita tunjukkan, kita tidak boleh membuat LGD merasa terancam, lho?
+[Character( name="char_107_liskam_1")]
+[name="Liskarm"]   Tidak mungkin kita hanya menonton diri sendiri masuk ke bahaya!
+[name="Liskarm"]   Tim Defender, pertahankan posisi!
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   Pemimpin Rhodes Island…… ya.
+[name="Skullshatterer"]   Sebagai Terinfeksi, malah membantu Lungmen membunuh para Terinfeksi!
+[name="Skullshatterer"]   Nyawa sekian banyak saudara kami, harus kalian bayar dengan darah!
+[playsound(key="$e_skill_skulsrshot", volume=0.5)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=50, randomness=90, fadeout=true, block=false)]
+[name="Skullshatterer"]   Serang!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ————
+[name="Amiya"]   Reunion————
+[name="Amiya"]   Yang pertama bermusuhan, yang pertama menyakiti orang lain, yang pertama memakai kekerasan——
+[name="Amiya"]   Adalah kalian di Chernobog!!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

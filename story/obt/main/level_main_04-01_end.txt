@@ -1,0 +1,154 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十一（后）
+[stopmusic]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[name=""]   18:03 \ Berawan \ Jarak pandang 19 km 
+[name=""]   Gurun di luar Lungmen \ Fasilitas No. 14
+[dialog]
+[delay(time=1)]   
+[Background(screenadapt="coverall", image="bg_cher_3", width=1, height=1, fadetime=1)]
+[Character(name="char_219_meteo_1#1")]
+[name="Meteorite"]   ……Kami sudah tiba di lokasi target.
+[name="Meteorite"]   Tidak ditemukan situasi abnormal lainnya.
+[name="Meteorite"]   Laporan selesai.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   Frostleaf……sepanjang jalan, kenapa kau selalu mengerutkan kening?
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Aku hanya sedikit mengkhawatirkan keadaan Amiya dan yang lainnya.
+[Character(name="char_219_meteo_1" )]
+[name="Meteorite"]   Amiya dan yang lainnya sudah kembali ke Rhodes Island dengan selamat.
+[name="Meteorite"]   Nearl dan Dobermann sudah berangkat seminggu yang lalu menuju daerah lain di luar Lungmen.
+[name="Meteorite"]   Mengerahkan mereka berdua sekaligus, pasti itu misi yang cukup sulit.
+[name="Meteorite"]   Blacksteel dan Penguin Logistics juga punya urusan mereka sendiri.
+[Character(name="char_259_Jessica_1")]
+[name="Jessica"]   Ah, Kak Liskarm dan Kak Franka……
+[name="Jessica"]   Mereka, mereka selamat saja sudah cukup……
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Kau juga harus berusaha dengan baik.
+[name="Meteorite"]   Saat Franka menyerahkanmu kepadaku, dia bilang dia sangat mengandalkanmu.
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   Be-benarkah?
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Dia bilang, asalkan kau tidak terlalu pemalu.
+[Character(name="char_259_Jessica_1#4", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   Uu……
+[Character(name="char_259_Jessica_1#4", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   ……Jangan tiba-tiba memasang wajah seperti mau menangis!
+[name="Meteorite"]   Bukankah kau anggota Blacksteel……?
+[Character(name="char_259_Jessica_1#5", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   A-aku tidak……tidak menangis……
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   ……
+[name="Meteorite"]   ……Bagaimanapun, lanjutkan dulu misinya.
+[name="Meteorite"]   Misi kita selanjutnya adalah bersama berbagai tim pengintai, mengintai setiap wilayah di kota terbengkalai ini.
+[name="Meteorite"]   Selain mencari dan menyelamatkan penyintas, kita juga perlu memeriksa situasinya.
+[name="Meteorite"]   Jika muncul masalah Terinfeksi, harus diselesaikan dengan cepat.
+[name="Meteorite"]   Meski bukan misi yang sangat berbahaya, kita tetap harus berhati-hati.
+[name="Meteorite"]   Jika ternyata berkaitan dengan Reunion, sampaikan informasi yang diperlukan kepada Dokter Kal'tsit lalu mundur.
+[Character(name="char_259_Jessica_1")]
+[name="Jessica"]   Ya, ya.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Mengerti.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   Selanjutnya……inilah saatnya kita bekerja dengan sungguh-sungguh.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Character(fadetime=0)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1, delay=0.5)]
+[name=""]   18:12 \ Berawan \ Jarak pandang 19 km 
+[name=""]   Rhodes Island
+[name=""]   Hari ke-2 setelah Blok Kota Bergerak Terbengkalai - "Fasilitas No. 14" ditemukan 
+[Background(screenadapt="coverall", image="bg_bridge", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[Delay(time=0.8)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ah……Doctor, kau datang.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Kau datang tepat waktu, Dr.{@nickname}.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Pekerjaan di pihak kami juga hampir selesai, kami harus pergi sementara~
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=-1)]
+[Decision(options="Kalian mau pergi?;……Aku mengerti.;Aku akan merindukan kalian.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Kita akan segera bertemu lagi.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Hanya perlu waktu sebentar, kami bisa kembali ke Rhodes Island dan bersiaga lagi.
+[name="Franka"]   Jangan terlalu merindukanku ya.
+[Character(name="char_106_franka_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Yah yah, sayang sekali, kami tidak punya alasan resmi seperti itu, Texas.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Tunggu dulu kau……
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Penguin Logistics, sebentar lagi pulang untuk liburan!
+[name="Exusiai"]   Meski hanya satu hari yang berharga, tapi! Tapi——
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   ……Maaf. Itu bukan hal yang pantas dikatakan di kesempatan seperti ini.
+[Delay(time=0.5)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Tidak apa-apa……istirahat juga perlu.
+[Character(name="char_102_texas_1", name2="char_002_amiya_1", focus=1)]
+[name="Texas"]   ……Kalimat itu, seharusnya aku yang mengatakannya padamu.
+[Character(name="char_102_texas_1", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]   ……?
+[Character(name="char_103_angel_1", name2="char_002_amiya_1#6", focus=1)]
+[name="Exusiai"]   Betul betul. Amiya, kau juga sebaiknya beristirahat dengan baik.
+[Character(name="char_103_angel_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Rhodes Island masih punya hal-hal yang harus ditangani……
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1", focus=1)]
+[name="Liskarm"]   Aku mengerti, tapi Amiya, kau tidak boleh memberi terlalu banyak tekanan pada dirimu sendiri.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=1)]
+[name="Franka"]   Meski keyakinanmu kuat, kalau terus kelelahan, tubuhmu tidak akan sanggup.
+[name="Franka"]   Kau tidak boleh sampai jatuh sakit, semua orang mengandalkanmu.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Aku……selalu dijaga oleh semua orang.
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Tapi sosokmu saat bertarung juga memberi semangat kepada semua orang.
+[name="Texas"]   Bagaimanapun, itu sudah cukup.
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Memanfaatkan kesempatan ini, aku mau menjalani pemeriksaan tubuh gratis di Rhodes Island, lalu kembali.
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Misi kami juga hampir selesai. Selanjutnya……
+[name="Franka"]   Amiya, Dr.{@nickname}.
+[Character(name="char_106_franka_1", focus=-1)]
+[Decision(options="——?;……", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Aku mendengarkan.
+[Character(name="char_106_franka_1", name2="char_103_angel_1", focus=0)]
+[name="Franka&Exusiai"]   ——
+[name="Franka&Exusiai"]   Semangat~&Cheer up !
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Ah……ah?
+[Character(name="char_107_liskam_1", name2="char_102_texas_1", focus=1)]
+[name="Liskarm"]   Setelah laporan selesai, kami akan segera kembali.
+[Character(name="char_107_liskam_1", name2="char_102_texas_1", focus=2)]
+[name="Texas"]   Bagaimanapun, kehidupan setelah ini harus terus berjalan.
+[name="Texas"]   Amiya, jaga dirimu.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Semuanya……aku……
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   ……Baik. Jaga diri kalian baik-baik.
+[name="Amiya"]   Sampai jumpa lagi.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=0.6)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[name="Amiya"]   Doctor.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Aku harus pergi melihat daerah kumuh di pinggiran Lungmen sekali lagi. Seharusnya bisa membantu.
+[Character(name="char_002_amiya_1#7", focus=-1)]
+[Decision(options="Pergi sendiri tidak apa-apa?;Bukankah itu berbahaya……;Amiya, aku temani ya?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Tidak apa-apa, Doctor.
+[name="Amiya"]   Operator Rhodes Island, Red, sedang menjalankan misi lain di Lungmen.
+[name="Amiya"]   Dia sangat hebat!
+[name="Amiya"]   Dengan dia di sana, kau bisa tenang.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

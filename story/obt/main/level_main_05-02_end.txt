@@ -1,0 +1,135 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二关（后）
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.6, crossfade=1.5, delay=0.5)]
+[Background(image="bg_uptown_1",fadetime=1,screenadapt="coverall")]
+[Delay(time=1)]
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",fadetime=1,focus=2)]
+[Delay(time=1)]
+[name="Operator Rhodes Island"]  Sebelum berhadapan langsung dengan mereka, aku juga tidak menyangka Reunion ternyata begitu rapuh.
+[name="Operator Rhodes Island"]  Kupikir karena mereka telah menimbulkan begitu banyak masalah bagi Chernobog dan tim-tim lain, mereka pasti kekuatan militer yang sangat kuat.
+[name="Operator Rhodes Island"]  Sekarang tampaknya data di laporan misi tidak terlalu bermasalah, kekuatan Reunion memang hanya segitu. Kurangnya pemahaman tentang konspirasi Reunion itulah yang menjadi kesulitan misi ini.
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=1)]
+[name="Ch'en"]  Jangan lengah. Keunggulan terbesar Reunion memang terletak pada kemampuannya mengejutkan semua orang.
+[name="Ch'en"]  Penyusupan, serangan mendadak, dan pengerahan kekuatan khusus untuk menyerbu, semuanya cara yang biasa mereka gunakan. Kita tidak tahu apa yang mereka sembunyikan.
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=2)]
+[name="Operator Rhodes Island"]  Aku mengerti, lagipula Lungmen yang begitu kuat dan Chernobog yang begitu besar sudah diserang Reunion. Mungkin jumlah mereka memang di luar bayangan.
+[name="Operator Rhodes Island"]  Tapi, Inspektur Ch'en, dalam misi sebelumnya Amiya bergerak bersama LGD, bukankah kalian pergi bersama untuk mengintai reruntuhan Chernobog? Kenapa Amiya dan yang lain belum kembali?
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=1)]
+[name="Ch'en"]  ……Maaf.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  (Ch'en tua……)
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=1)]
+[name="Ch'en"]  Kami terpisah dari tim Amiya. Kami tidak bisa bergabung dengan mereka, situasinya mendesak, kami hanya bisa pergi lebih dulu.
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=2)]
+[name="Operator Rhodes Island"]  Maksudmu, kalian dari LGD meninggalkan Amiya dan Dr.{@nickname} begitu saja di reruntuhan?
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=1)]
+[name="Ch'en"]  Ya.
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=2)]
+[name="Operator Rhodes Island"]  Jadi sekarang nasib mereka tidak diketahui?
+[name="Operator Rhodes Island"]  Tidak, Inspektur Ch'en……
+[name="Operator Rhodes Island"]  Tidak. Bahkan jika kalian LGD Lungmen, kalian tidak boleh melakukan ini. Bahkan LGD Lungmen pun tidak seharusnya—apalagi tidak boleh—meninggalkan rekan kerja.
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=1)]
+[name="Ch'en"]  Ini kelalaianku. Tugasku adalah mengutamakan keamanan Lungmen, dan akulah yang membuat keputusan itu.
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=2)]
+[name="Operator Rhodes Island"]  Apa gunanya tahu siapa yang bertanggung jawab……Tidak perlu dilanjutkan, polisi Lungmen, tidak ada lagi yang perlu dikatakan tentang ini.
+[name="Operator Rhodes Island"]  Benar juga. Ya, sebenarnya aku sangat paham sikap kalian terhadap para Terinfeksi.
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=1)]
+[name="Ch'en"]  Bukan itu maksudku——
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=2)]
+[name="Operator Rhodes Island"]  Berapa operator yang kau butuhkan? Akan ada operator yang bersedia membantumu, meski aku tidak.
+[name="Operator Rhodes Island"]  Kami juga punya misi. Membantu Lungmen mengalahkan Reunion juga merupakan misi kami.
+[name="Operator Rhodes Island"]  Hanya saja aku akan melakukannya sendiri bersama tim Rhodes Island. Ingat kode pengenal kami, Inspektur. Tolong jangan sampai melukai rekan kerja, sekalipun mereka Terinfeksi.
+[Character(name="char_010_chen_1#1",name2="avg_npc_012",focus=1)]
+[name="Ch'en"]  ……Aku mengerti.
+[name="Ch'en"]  Jika ada yang bersedia bergerak bersama LGD, silakan melapor padaku.
+[name="Ch'en"]  ——Tidak perlu memaksakan diri.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",fadetime=1,block=true,focus=1)]
+[Delay(time=1)]
+[name="Hoshiguma"]  Pertunjukanmu dengan Swire tadi, bukankah itu untuk memperkuat kerja sama dengan Rhodes Island?
+[name="Hoshiguma"]  Kenapa begitu sampai di pihak Rhodes Island, kau malah berubah pikiran di saat genting dan tidak mengikuti kesepakatan?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#6",focus=2)]
+[name="Ch'en"]  Kau salah paham, Hoshiguma. Aku tidak punya rencana itu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#6",focus=1)]
+[name="Hoshiguma"]  Mungkin. Setidaknya aku lebih senang melihatmu berkata jujur. Ekspresimu juga terlihat jauh lebih tenang daripada tadi.
+[name="Hoshiguma"]  Tapi memang, kalau aku berada di posisinya, aku juga akan sangat kesal. Kau harus bersyukur prajurit Rhodes Island itu masih cukup mudah diajak bicara.
+[name="Hoshiguma"]  Begini, aku tahu waktu mendesak, tapi aku juga tidak mengerti—kenapa kau meninggalkan Amiya dan yang lain di reruntuhan begitu saja?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Terlalu banyak faktor yang tidak pasti.
+[name="Ch'en"]  Medan reruntuhan tidak cocok untuk LGD bertempur, dan kami juga sulit memperkirakan kekuatan Reunion di dalam reruntuhan. Pasukan kami tidak bisa menanggung risiko itu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Itu tidak meyakinkanku.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ……Hoshiguma, tindakan kami sudah direncanakan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Perintah tetap perintah, aku akan patuh. Tapi kau seharusnya mengatakannya sendiri padaku, bukan membuatku menunggu sampai Swire yang memberitahuku.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Sebelum situasi saat ini menjadi kenyataan, isi perintah itu bersifat rahasia.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Jadi ini perintah langsung dari Tuan Wei.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Kau boleh menebak sesukamu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Sekalipun memang begitu, aku tidak tahu apa target kalian sebenarnya. Di Lungmen tidak banyak orang yang bisa membuat LGD melangkah sejauh ini.
+[name="Hoshiguma"]  Hanya mungkin itu.
+[name="Hoshiguma"]  Aku memang sangat mengagumi Tuan Wei. Tapi aku tidak akan menghormatinya, dan semua yang terjadi hari ini adalah salah satu alasannya.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Semua ini perlu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Kau sedang meyakinkan dirimu sendiri.
+[name="Hoshiguma"]  Hah, Ch'en tua, kau entah terlalu banyak berpikir, atau bahkan dirimu sendiri pun tidak bisa kau yakinkan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Mungkin.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Sambungkan aku dengan Swire.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Anggota LGD"]  Mengerti.
+[Dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_308_swire_1#5", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Swire"]  Halo?
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Swire, kami sudah meninggalkan Rhodes Island, kau bisa mulai dari pihakmu.
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Tadi kau memakiku dengan cukup puas, ya?
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Hubungan kita memang buruk, tapi tidak seburuk itu. Aku sedikit menggertak.
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Tapi aku tidak, aku memaki dengan puas.
+[Character(name="char_empty",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Kau ini……
+[Character(name="char_empty",name2="char_010_chen_1#4",focus=1)]
+[name="Swire"]  Baik, baik. Aneh sekali, kita masing-masing hanya tahu tugas sendiri, tapi sama sekali tidak tahu tugas yang lain.
+[name="Swire"]  Oh ya, aku sudah mendengarnya, kenapa kau tidak ingin Rhodes Island ikut campur? Apakah ini semacam penebusan dosa?
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Aku percaya pada kemampuan Rhodes Island, dan juga percaya pada Amiya dan Dr.{@nickname}.
+[name="Ch'en"]  Jadi aku tidak ingin mereka terlibat dalam situasi saat ini, mereka hanya akan menjadi faktor yang tidak pasti.
+[name="Ch'en"]  Bahkan Kal'tsit sekalipun. Dia sama sekali tidak akan bertindak sesuai rencana kita.
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Aku belum pernah bertemu orang itu.
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Tidak perlu bertemu. Agak mirip kakekmu, hanya saja tidak perlu memakai alat bantu napas setiap hari.
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Ah.
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Mari kita kerjakan masing-masing. Tapi aku harus menemui seseorang dulu.
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Terserah kau. Ingat waktunya.
+[Dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Hoshiguma, ayo pergi.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Ke mana?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Gudang Muhe.
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

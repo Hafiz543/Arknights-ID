@@ -1,0 +1,96 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十关（前）
+[Background(screenadapt="coverall", image="bg_lungmen_b", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Franka, Liskarm, awasi sekeliling.
+[name="Amiya"]   Aku akan membawa Misha menemui Kepala Ch'en.
+[Character(name="char_012_misa_1")]
+[name="Misha"]   ……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Kalian terlambat lagi.
+[name="Ch'en"]   Jangan menambah risiko keamanan yang tidak perlu bagi Lungmen.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   Kepala Ch'en, Reunion sudah beberapa kali menyerang tim pengawal kami.
+[name="Amiya"]   Dan sekarang, musuh masih berkeliaran di sekitar kami.
+[name="Amiya"]   Di sini tidak aman, tolong segera bawa Misha pergi.
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Kau Misha?
+[Character(name="char_012_misa_1")]
+[name="Misha"]   ……Ya.
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=1)]
+[name="Ch'en"]   Mulai sekarang, kau harus mengikuti pengaturan LGD.
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   PC94172, awasi anak ini.
+[Character(name="char_015_lmg", name2="char_012_misa_1", focus=1)]
+[name="Anggota LGD"]   Ikut aku.
+[Character(name="char_015_lmg", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   Amiya……
+[Character(name="char_002_amiya_1#2", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Tidak apa-apa.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Kepala Ch'en, anak ini, aku tidak tahu sebenarnya Lungmen membutuhkannya untuk apa——
+[name="Amiya"]   Tapi kuharap Lungmen bisa menjaga keselamatannya.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Lungmen sudah cukup toleran terhadap Terinfeksi.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   ……Aku mengerti.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Tapi kondisi tubuh Misha tidak baik.
+[name="Amiya"]   Kuharap setelah kejadian ini selesai, Lungmen mengizinkan Misha tinggal di Rhodes Island.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   ——Aku akan mengajukan permohonan kepada Kepala Wei.
+[name="Ch'en"]   Setelah pemeriksaan, kalau tidak ada masalah lain, Lungmen akan menyerahkannya ke Rhodes Island.
+[name="Ch'en"]   ……Kalau, memang tidak ada masalah.
+[name="Ch'en"]   Tidak akan lama.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#2", focus=2)]
+[name="Amiya"]   Mengerti.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   ……Sampai di sini dulu perpisahan kita, Misha.
+[name="Amiya"]   Rhodes Island menyambutmu.
+[Character(name="char_012_misa_1")]
+[name="Misha"]   ……
+[name="Misha"]   Amiya, selama aku tidak ada, tolong lindungi anak-anak di daerah kumuh.
+[Character(name="char_002_amiya_1#2",name2="char_012_misa_1",focus=1)]
+[name="Amiya"]   Eh?
+[name="Amiya"]   ……Oh, mengerti.
+[name="Amiya"]   Tidak masalah! Aku berjanji!
+[name="Amiya"]   ……Ngomong-ngomong, Misha.
+[Character(name="char_002_amiya_1#2",name2="char_012_misa_1",focus=2)]
+[name="Misha"]   Mm?
+[Character(name="char_002_amiya_1#2",name2="char_012_misa_1",focus=1)]
+[name="Amiya"]   Nanti, bisakah kau mengajariku…… cara membuat boneka?
+[Character(name="char_002_amiya_1#2",name2="char_012_misa_1",focus=2)]
+[name="Misha"]   ……Hehe.
+[name="Misha"]   Mm, baik.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_106_franka_1", name2="char_102_texas_1", focus=1)]
+[name="Franka"]   Apakah tugas kita berakhir begitu saja?
+[Character(name="char_106_franka_1", name2="char_102_texas_1", focus=2)]
+[name="Texas"]   Semakin banyak kita terlibat, Rhodes Island akan semakin berada dalam posisi pasif.
+[Character(name="char_106_franka_1", name2="char_102_texas_1", focus=1)]
+[name="Franka"]   Tapi Lungmen masih menyembunyikan banyak hal dari kita.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Lungmen bersikap dingin pada kita——
+[name="Liskarm"]   Tapi Reunion sangat antusias.
+[playsound(key="$d_gen_soldiersrun", volume=0.7)]
+[name="Liskarm"]   ……
+[name="Liskarm"]   Amiya.
+[name="Liskarm"]   Musuh ingin menyerang jalan tempat kita berada.
+[name="Franka"]   Meski sudah pernah mendengarnya, gaya bangunan Lungmen memang rumit!
+[name="Franka"]   Jelas-jelas sebuah jalan, tapi dibangun di atas atap……
+[name="Franka"]   Benar-benar memberi musuh kesempatan!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Reunion lagi……!
+[name="Amiya"]   ——Mereka mengejar sampai ke sini!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Sebenarnya apa yang mereka inginkan dari Misha……?
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

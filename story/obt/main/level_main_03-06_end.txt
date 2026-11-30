@@ -1,0 +1,123 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十八关（后）
+[Background(screenadapt="coverall", image="bg_wild_a", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Tidak...
+[name="Anggota Reunion"]   Tidak mungkin! Tidak mungkin...!
+[name="Anggota Reunion"]   Ba-bagaimana bisa begini! Skullshatterer, Skullshatterer!
+[name="Anggota Reunion"]   Ja-jangan biarkan Misha melihat ini...
+[name="Anggota Reunion"]   Cepat panggil yang bisa pertolongan pertama ke sini!
+[name="Anggota Reunion"]   Sial, kenapa Mephisto tidak mau datang, apa yang dia lakukan!
+[name="Anggota Reunion"]   Katanya ada rencana lain... sebenarnya apa yang dia lakukan!
+[name="Anggota Reunion"]   Kalau dia ada di sini, kita bisa menyelamatkan banyak orang!
+[Character(name="")]
+[Character(name="char_1504_cqbw", name2="char_1002_nsabr_2", focus=1)]
+[name="W"]   Mengharapkan orang yang tidak peduli pada teman-temannya itu agak tidak realistis.
+[Character(name="char_1504_cqbw", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   ……
+[Character(name="char_1504_cqbw", name2="char_1002_nsabr_2", focus=1)]
+[name="W"]   Tidak ada yang bisa dilakukan, jangan terlalu menyalahkan dirimu.
+[Character(name="char_1504_cqbw", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Terima kasih sudah melindungi kami, W...
+[name="Anggota Reunion"]   Setidaknya, kami membawanya kembali.
+[Character(name="char_1504_cqbw", name2="char_1002_nsabr_2", focus=1)]
+[name="W"]   Rasa terima kasih harus ditunjukkan dengan tindakan nyata.
+[Character(name="char_1504_cqbw", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Tentu saja. Kami akan melindungimu saat mundur... hanya saja, ada satu permintaan——
+[name="Anggota Reunion"]   Tolong lindungi Misha.
+[Character(name="char_1504_cqbw", name2="char_1002_nsabr_2", focus=1)]
+[name="W"]   Tentu saja, lagipula——
+[Character(name="char_012_misa_1#5")]
+[name="Misha"]   Lagipula aku masih punya nilai guna, kan?
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   ...Kami...
+[Character(name="char_012_misa_1", name2="char_1002_nsabr_2", focus=1)]
+[name="Misha"]   ...Biarkan aku berduaan dengan Skullshatterer sebentar.
+[name="Misha"]   Aku yang akan... menjaganya.
+[Character(name="char_012_misa_1", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Tapi...
+[name="Anggota Reunion"]   …………
+[name="Anggota Reunion"]   ...Baik.
+[name="Anggota Reunion"]   W, sudah disepakati. Kau harus menepatinya.
+[Character(name="char_1504_cqbw", name2="char_1002_nsabr_2", focus=1)]
+[name="W"]   Baik, baik~
+[Dialog(fadetime=0.6)]
+[Character(fadetime=0.6)]
+[Delay(time=0.6)]
+[Character(name="char_012_misa_1")]
+[Delay(time=0.6)]
+[name="Misha"]   Yang kubilang adalah—————
+[name="Misha"]   Biarkan aku berduaan dengan Skullshatterer.
+[Character(name="char_1504_cqbw")]
+[name="W"]   Tapi kau harus pergi.
+[Character(name="char_012_misa_1")]
+[name="Misha"]   ……
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=2)]
+[name="W"]   Tidak lama lagi Lungmen dan Rhodes Island akan menyerbu masuk.
+[name="W"]   Para Reunion yang tinggal untuk menahan ini juga akan mati.
+[name="W"]   Aduh, aduh, merepotkan sekali.
+[name="W"]   Misha, karena dirimu, akan ada begitu banyak orang yang mati...
+[name="W"]   Sungguh disayangkan.
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=1)]
+[name="Misha"]   Kau mulai membuatku muak, W.
+[name="Misha"]   Kau tidak akan mendapatkan apa pun dariku.
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=2)]
+[name="W"]   Wah, wah, menakutkan sekali~
+[name="W"]   Kelinci kecil itu ternyata cukup peduli padamu, ya?
+[name="W"]   Tapi Kepala Ch'en dari Lungmen itu berbeda.
+[name="W"]   Dia tidak akan berbelas kasihan pada siapa pun.
+[name="W"]   Mungkin dia akan membiarkanmu hidup demi memanfaatkanmu——
+[name="W"]   Tapi apa yang terjadi setelah itu, kau sudah cukup banyak melihatnya di Ursus, kan?
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=1)]
+[name="Misha"]   ……
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=2)]
+[name="W"]   Pergi bersamaku sekarang masih sempat.
+[name="W"]   Meski begitu——kau harus membiarkan para Reunion ini berjuang sendiri...
+[name="W"]   Nasib mereka mungkin sudah ditentukan.
+[name="W"]   Sungguh kasihan.
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=1)]
+[name="Misha"]   ——
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=2)]
+[name="W"]   Oh ya, oh ya.
+[name="W"]   Meski kau menyaksikan semuanya——
+[name="W"]   Tapi, yah, maaf, aku tidak punya tenaga untuk membawa Skullshatterer kembali ke Chernobog——
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=1)]
+[name="Misha"]   Diam!
+[Character(name="char_012_misa_1", name2="char_1504_cqbw", focus=2)]
+[name="W"]   Aku hanya mengatakan yang sebenarnya.
+[name="W"]   Lagipula di sini sudah tidak ada harapan~
+[name="W"]   Setelah kau memikirkannya baik-baik, beri tahu aku secepatnya, ya?
+[Delay(time=0.6)]
+[Dialog]
+[Character(name="char_1504_cqbw")]
+[Character(fadetime=0.6)]
+[Delay(time=0.6)]
+[Background(fadetime=1)]
+[Character(name="char_012_misa_1")]
+[Delay(time=1)]
+[name="Misha"]   Tidak.
+[name="Misha"]   Aku pasti akan...
+[name="Misha"]   Membuat Skullshatterer hidup kembali.
+[name="Misha"]   Skullshatterer tidak akan mati... Skullshatterer tidak akan mati.
+[name="Misha"]   Kalau itu dia, dia pasti akan melindungi semua orang... melindungi semua orang.
+[name="Misha"]   Kalau itu dia, pasti begitu.
+[name="Misha"]   ……
+[name="Misha"]   Semua orang sama sepertiku, semuanya Terinfeksi.
+[name="Misha"]   Aku juga... seorang Terinfeksi.
+[name="Misha"]   Kami sudah tidak punya tempat untuk pergi...
+[name="Misha"]   Semua orang... adalah orang-orang yang perlu dilindungi.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, block=true, fadetime=0.6)]
+[Background(fadetime=0)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Misha"]   Milik Skullshatterer...
+[name="Misha"]   ……
+[name="Misha"]   Aku harus...
+[Delay(time=0.6)]
+[Dialog]
+[Delay(time=1)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

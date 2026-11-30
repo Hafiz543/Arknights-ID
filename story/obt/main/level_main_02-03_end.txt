@@ -1,0 +1,104 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十五关（后）
+[Background(image="bg_indoor_2", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_012_misa_1")]
+[name="Misha"]   ……Hah.
+[name="Misha"]   ……Kalau bersembunyi di sini, mereka tidak akan menemukanku, kan.
+[name="Misha"]   Meski begitu, aku tidak bisa kembali lagi ke anak-anak itu.
+[name="Misha"]   Mereka tidak akan kenapa-kenapa, kan……
+[name="Misha"]   Hah, kenapa……
+[name="Misha"]   ——!
+[name="Misha"]   Siapa itu?
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#2", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Apa itu Nona Misha?
+[Character(name="char_002_amiya_1#2", name2="char_012_misa_1#4", focus=2)]
+[name="Misha"]   ……Eh?
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_012_misa_1")]
+[name="Misha"]   ……
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Maaf, Nona Misha, semoga aku tidak membuatmu kaget……
+[name="Amiya"]   Ini rekan-rekanku, Nona Franka dan Nona Liskarm.
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Halo.
+[Character(name="char_107_liskam_1")]
+[name="Liskarm"]   Selamat siang.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Kami dari Rhodes Island Pharmaceuticals. Sebagai organisasi yang melayani para Terinfeksi, setidaknya……
+[name="Amiya"]   Kami juga berharap bisa membantumu. Jadi kami ingin berbicara denganmu.
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   Berbicara?
+[Character(name="char_002_amiya_1#3", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Ya.
+[name="Amiya"]   Tempat ini juga kurang cocok……
+[name="Amiya"]   Tapi sekarang, yang paling dibutuhkan adalah memastikan keselamatanmu, Nona Misha.
+[name="Amiya"]   Selama ini, kami akan melindungimu, jadi jangan khawatir.
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……Apa yang kau katakan…… ah.
+[name="Misha"]   ……
+[name="Misha"]   Bukankah itu sama saja menangkap dan mengurungku?!
+[name="Misha"]   Pergi! Cakarku tajam sekali……! Kalau tidak mau terluka……
+[Character(name="char_106_franka_1", name2="char_012_misa_1", focus=1)]
+[name="Franka"]   ……Pfft.
+[Character(name="char_106_franka_1", name2="char_012_misa_1#4", focus=2)]
+[name="Misha"]   Kau…… menertawakan apa……
+[Character(name="char_106_franka_1", name2="char_012_misa_1#4", focus=1)]
+[name="Franka"]   Kalau kami benar-benar ingin menangkapmu, kau sama sekali tidak akan punya kesempatan untuk melawan.
+[Character(name="char_106_franka_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Nona Misha…… kami benar-benar ingin membantumu, makanya……
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   Aku tidak percaya padamu……
+[name="Misha"]   Lungmen memperlakukan Terinfeksi lebih keras daripada penjahat!
+[name="Misha"]   Atas dasar apa, atas dasar apa kau mau membantu Terinfeksi?
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#4", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   ——Nona Misha, lihat……
+[Character(name="char_002_amiya_1#4", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   Kau sedang—— apa?
+[Character(name="char_002_amiya_1#4", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……Kau……
+[name="Misha"]   ……Tanganmu……
+[name="Misha"]   Kau juga…… Terinfeksi?
+[Character(name="char_002_amiya_1#4", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Ya, aku sama sepertimu.
+[Character(name="char_002_amiya_1#7", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Di daerah kumuh Lungmen bersembunyi banyak Terinfeksi…… anak-anak tadi…… mereka sangat mempercayaimu.
+[name="Amiya"]   Misha, kau sudah membuat mereka berada dalam bahaya.
+[Character(name="char_002_amiya_1#7", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……Apa kau ingin mengancamku dengan anak-anak itu?
+[Character(name="char_002_amiya_1#7", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Tidak, aku tidak akan melakukannya. Tapi sudah ada orang yang melakukannya……
+[name="Amiya"]   Rhodes Island baru saja mengusir sekelompok orang yang memaksa anak-anak itu.
+[Character(name="char_002_amiya_1#7", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……!
+[Character(name="char_002_amiya_1#7", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Lungmen juga sedang mencari para Terinfeksi. Kalau Lungmen menemukanmu, mungkin sudah terlambat.
+[name="Amiya"]   Kami ingin melaluimu memancing para perusuh itu menjauh dari anak-anak——
+[name="Amiya"]   Di sisi lain, kami juga bisa melindungimu agar kau tidak terluka.
+[Character(name="char_002_amiya_1#7", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……Apa kau tahu kenapa mereka menangkapku?
+[name="Misha"]   Kalian…… kenapa pula mau melindungiku?
+[Character(name="char_002_amiya_1#2", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Sebenarnya aku sendiri tidak begitu paham, kenapa ada Terinfeksi yang mengincarmu……
+[name="Amiya"]   Tapi kami juga peduli pada keselamatan Terinfeksi yang tidak bersalah, termasuk dirimu. Setidaknya ini solusi terbaik untuk saat ini. Aku hanya bisa berharap kau mau percaya padaku.
+[name="Amiya"]   Tolong izinkan kami membawamu pergi dari sini dulu, ya?
+[Character(name="char_002_amiya_1#2", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……
+[name="Misha"]   ……Kalau begitu…… ayo pergi.
+[name="Misha"]   Lagipula, aku tidak punya pilihan lain, kan?
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Bukan begitu……
+[name="Amiya"]   Setidaknya, terima kasih…… Nona Misha!
+[Delay(time=1)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,147 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第五关（前）
+[Background(image="bg_emporium", width=1, height=1,screenadapt="coverall",  fadetime=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_1011_wizard_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Penyihir Reunion"]  Ada yang tidak beres.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Anggota Reunion"]  Kau mau apa lagi, penyakitmu kambuh?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Penyihir Reunion"]  Ini sama sekali berbeda dengan Chernobog.
+[name="Penyihir Reunion"]  Meski kerugian kita tidak sedikit, saat kita menaklukkan orang-orang Chernobog, kita melihat bagaimana musuh-musuh itu meronta, dan bagaimana para kaki tangan mereka kabur tunggang-langgang.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Anggota Reunion"]  Tapi Lungmen ini seperti kota kosong?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Penyihir Reunion"]  Bukankah begitu?
+[name="Penyihir Reunion"]  Plaza Dagu, gedung sebesar ini, toko sebanyak ini, tapi tidak ada satu orang pun.
+[name="Penyihir Reunion"]  Lagipula aku sudah berkeliling, barang-barang mahal itu tinggal label harganya saja! Semuanya sudah dibawa pergi!
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Anggota Reunion"]  Bukankah Patriot sudah bilang, tidak boleh……
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Penyihir Reunion"]  Bukan itu maksudku. Kau tahu, Mephisto membiarkan kita berbuat apa saja, tapi itu tidak penting.
+[name="Penyihir Reunion"]  Maksudku, sepertinya seseorang sudah lebih dulu menyingkirkan barang-barang ini.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Anggota Reunion"]  Kau berkhayal lagi. Lungmen sudah kehabisan akal!
+[name="Anggota Reunion"]  Kita tiba-tiba muncul dari segala penjuru, kita ada di mana-mana, *umpatan Ursus*, persis seperti di Chernobog dulu.
+[name="Anggota Reunion"]  Kali ini kita tidak menghancurkannya, kita akan merebutnya, menjadikannya kota kita!
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Penyihir Reunion"]  Kau tidak tahu?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Anggota Reunion"]  Tahu apa?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Penyihir Reunion"]  Plaza Dagu adalah markas yang paling dekat dengan LGD, dari sini kita bisa cepat sampai ke LGD, dan mudah juga untuk memberi mereka dukungan.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Anggota Reunion"]  Itu sudah dijelaskan di pengarahan sebelumnya, aku sudah dengar bagian itu. Lalu apa lagi?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Penyihir Reunion"]  Pasukan Reunion dari segala penjuru seharusnya berkumpul di dekat LGD, lalu menyebar ke luar dan mengambil alih seluruh kota.
+[name="Penyihir Reunion"]  Kita memang tahu betul penyebaran pasukan di sekitar kita……
+[name="Penyihir Reunion"]  Tapi bagaimana dengan pasukan di wilayah lain? Aku tahu banyak pasukan sedang bergerak ke arah LGD, tapi lebih banyak lagi pasukan yang menghilang, hilang tanpa jejak.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Anggota Reunion"]  Menghilang…… maksudnya apa?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Penyihir Reunion"]  Sangat misterius. Radio mereka menyala, tapi tidak ada suara apa pun yang terdengar. Kita tidak bisa menghubungi mereka lagi.
+[Dialog]
+[Delay(time=0.5)]
+[stopmusic(fadetime=1)]
+[Character]
+[name="???"]  Sebentar lagi takkan ada yang bisa menghubungimu juga.
+[Character(name="char_1011_wizard_1")]
+[name="Penyihir Reunion"]  Apa, siapa?!
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Jendela! Di luar jendela!
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=2, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Ada musuh! Musuh menyerang kita, LGD, itu LGD!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Ha, benar itu LGD!
+[PlayMusic(intro="$escapebattle_intro", key="$escapebattle_loop", volume=0.5, crossfade=1.5, delay=0.5)]
+[playsound(key="$p_imp_blunt_h")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[playsound(key="$p_imp_blunt_h")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=12, ystrength=18, vibrato=30, randomness=90, fadeout=false)]
+[Delay(time=1)]
+[Character(name="char_1011_wizard_1")]
+[name="Penyihir Reunion"]  Sial! Apa mereka turun dengan tali dari atap lalu melompat masuk lewat jendela?!
+[name="Penyihir Reunion"]  Bertarung! Bergerak! Jumlah kita jauh lebih banyak dari mereka, habisi saja mereka!
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  Komunikasi, berikan padaku.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Anggota LGD"]  Yes, Sir!
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  Dengar, LGD! Hancurkan Reunion beserta semua perlindungan mereka sampai berkeping-keping!
+[Dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_308_swire_1#5", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Swire"]  (Umpatan Lungmen), mau apa kau?! Plaza Dagu itu properti keluargaku! Atas dasar apa kau——
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Maaf, “Nona”, Reunion bertahan mati-matian, menghancurkan kekuatan tempur mereka adalah prioritas utama……
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Apa yang kau katakan!!! Dasar naga celaka!! Kau!!
+[Dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  LGD! Serang!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Aduh, astaga. Aduh.
+[name="Hoshiguma"]  Kalian hati-hati, bagaimanapun ini properti warga.
+[name="Hoshiguma"]  Piano itu tidak mereka angkut, mungkin terlalu berat. Tapi harganya sekitar satu juta delapan ratus ribu Lungmen Dollar, “Nona” pernah membanggakannya padaku, hati-hati.
+[Character(name="char_1011_wizard_1")]
+[name="Penyihir Reunion"]  Kalian tidak bisa kabur!
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Cari perlindungan! Cepat! Sembunyi di balik piano itu!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Ah.
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Delay(time=1)]
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Mereka menghancurkan perlindungan kita! Pindah!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Satu juta delapan ratus ribu…… hancur.
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Kawan-kawan lain, kawan-kawan lain! Dengar!
+[name="Anggota Reunion"]  Kita telah menduduki Plaza Dagu di Lungmen sebagai markas dan sudah menyiapkan pertahanan, tapi LGD menyergap kita dari lantai atas plaza! Mereka sedang mengurangi jumlah kita!
+[name="Anggota Reunion"]  Laporan!! Pasukan utama LGD ada di Plaza Dagu! Plaza Dagu!
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Sudah selesai melapor?
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Sejak kapan kau——
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Kalau kau sudah selesai melapor, berarti tugasmu sudah selesai.
+[Dialog]
+[Character(name="char_1002_nsabr_1")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Buat seluruh Reunion di Lungmen tahu bahwa kita ada di sini.
+[name="Ch'en"]  Kita tunggu mereka datang, kita tunggu mereka mengejar kita, kita tunggu bertarung sampai mati dengan mereka di LGD.
+[name="Ch'en"]  LGD! Terus serang! Jangan berhenti menembak!
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

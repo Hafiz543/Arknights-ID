@@ -1,0 +1,168 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十七关（后）
+[Background(image="bg_wild_a", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Mundur! Bentuk ulang formasi!
+[name="Amiya"]   Biarkan mereka pergi!
+[name="Amiya"]   Kalau begini terus, pasukan kita akan dipisah-pisah oleh musuh!
+[name="Amiya"]   Kalau musuh masih punya bala bantuan yang menyusul, akibatnya tak terbayangkan...
+[name="Amiya"]   Para Reunion ini... bukan menargetkan kita!
+[name="Amiya"]   Utamakan keselamatan operator kita!
+[name="Amiya"]   Operator Sniper, hentikan sementara serangan terhadap Reunion yang mundur!
+[name="Amiya"]   Utamakan membantu Inspektur Hoshiguma!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Menyebalkan sekali!
+[Character(name="char_1504_cqbw")]
+[name="W"]   Bagus, bagus, ternyata kau bisa bertahan~
+[name="W"]   Tapi, berapa tembakan lagi yang bisa kau tahan?
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Itu tergantung seberapa keras nyawamu!
+[name="Hoshiguma"]   ——————Ch'en Tua! Cepat!
+[Character(name="char_010_chen_1#2")]
+[Blocker(a=0.3, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0,fadetime=0.1, block=true)]
+[name="Ch'en"]   Kepung wanita itu!
+[Character(name="char_1504_cqbw")]
+[name="W"]   Oh, bala bantuan LGD?
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]   Letakkan senjatamu!
+[Character(name="char_1504_cqbw", name2="char_010_chen_1", focus=1)]
+[name="W"]   Kepala Ch'en, kita bertemu lagi~
+[Character(name="char_1504_cqbw", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Lidah manismu tidak akan menyelamatkan nyawamu.
+[name="Ch'en"]   Apa yang kau lakukan pada Lungmen, akan kubalas berlipat ganda padamu.
+[Character(name="char_1504_cqbw", name2="char_010_chen_1", focus=1)]
+[name="W"]   Aduh~ menakutkan sekali~
+[name="W"]   Tapi kali ini aku bukan datang mencarimu.
+[name="W"]   Amiya, tangkap ini~
+[Character(name="char_1504_cqbw", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]   Aku? Ini... telepon genggam...?
+[name="W"]   Ya, ada yang ingin bicara denganmu~
+[Character(name="char_1504_cqbw", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]   ————————?!
+[Character(name="char_1504_cqbw", name2="char_002_amiya_1#6", focus=1)]
+[name="W"]   Baik, dengan ini tugasku selesai.
+[name="W"]   Dan ini satu lagi, bukan untuk Amiya, tapi hadiah untuk kalian.
+[name="W"]   Sampai jumpa lagi~
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]   Hati-hati!
+[CameraShake(duration=1, xstrength=14, ystrength=20, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[playsound(key="$p_imp_grenade_n", volume=0.7)]
+[Blocker(a=0, fadetime=0.3, block=false)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ——Ledakan jarak dekat——?!
+[name="Amiya"]   Bukan, itu granat kilat!
+[name="Amiya"]   Jangan terkecoh olehnya——
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   ——Sudah terlambat.
+[name="Ch'en"]   Dia sudah berhasil kabur.
+[name="Ch'en"]   Larinya memang cepat sekali, selagi LGD belum sempat menstabilkan formasi, dia sudah menyelinap pergi dalam sekejap.
+[name="Ch'en"]   Kau juga harus hati-hati dengan benda di tanganmu, kalau itu bom...
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  ...Ini memang telepon genggam biasa...
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Hanya saja... jangan-jangan...
+[name="Amiya"]   ——————
+[name="Amiya"]   Halo?
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, block=true, fadetime=0.5)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+————
+[PlaySound(key="$phone")]
+[Delay(time=2)]
+[Image(image="bg_1_call", fadetime=1, xScale=1, yScale=1, block=true)]
+[Delay(time=0.6)]
+[name="Misha"]   Kau...
+[name="Misha"]   Amiya...?
+[name="Amiya"]   Misha! Beritahu aku di mana kau! Aku——
+[name="Misha"]   Amiya...
+[name="Misha"]   ……
+[Dialog]
+[Image(fadetime=0.6, block=true)]
+[name="Suara Gadis"]   ...Utamakan... tangani yang luka parah!! Beri dia transfusi darah!! Cepat!!
+[name="Suara Pemuda"]   ...Sial... kenapa... padahal kita semua Terinfeksi...
+[name="Suara Pemuda"]   Rhodes Island... kenapa mereka melakukan hal seperti ini?!
+[name="Suara Wanita"]   ...Kita sudah ditinggalkan oleh mereka sejak awal!! Tidak ada jalan keluar... tidak ada...!
+[name="Suara Anak Laki-laki"]   Jangan mati! Jangan mati! Kita sudah berjanji, berjanji untuk pulang bersama...!
+[name="Suara Gadis"]   ...Hiks... Kakak... jangan...
+[Dialog]
+[Delay(time=0.5)]
+[Image(image="bg_1_call", fadetime=1, xScale=1, yScale=1, block=true)]
+[name="Misha"]   Kau dengar suara-suara ini...?
+[name="Amiya"]   ……
+[name="Amiya"]   Itu para Terinfeksi dari Reunion...?
+[name="Misha"]   Aku teringat.
+[name="Misha"]   Bukan, aku tidak pernah bisa melupakannya. Aku hanya... tidak mau mengingatnya.
+[name="Misha"]   Benar, Reunion-lah yang menghancurkan rumah kami, ayahku juga...
+[name="Misha"]   Tapi... ini semua akibat perbuatan kami sendiri.
+[name="Misha"]   Dulu, aku menyaksikan sendiri adikku diseret pergi... dia menangis memanggil namaku, tapi aku memalingkan wajah——
+[name="Misha"]   ——bersembunyi di kamarku sendiri.
+[name="Misha"]   Saat dia datang mencariku lagi... dia sudah mengorbankan banyak hal.
+[name="Misha"]   Dia tetap menyayangiku, tapi aku ketakutan, lalu kabur...
+[Dialog]
+[Delay(time=1)]
+[name="Misha"]   Tapi aku mengerti.
+[name="Misha"]   Semua ini hanya agar orang-orang yang dulu menganiaya mereka merasakan penderitaan yang dialami para Terinfeksi.
+[name="Misha"]   Sekarang aku adalah seorang Terinfeksi.
+[name="Misha"]   ...Sudah tiba saatnya aku menebus dosa-dosaku sendiri.
+[name="Amiya"]   Misha, jangan berbuat bodoh!
+[name="Amiya"]   Apa pun yang orang-orang lakukan pada para Terinfeksi di masa lalu, selama kau berubah sekarang——
+[name="Misha"]   Tidak ada gunanya.
+[name="Misha"]   Apa yang bisa kuubah?
+[name="Misha"]   Karena aku adalah salah satu orang yang dulu menutup mata...
+[name="Misha"]   Setelah menjadi Terinfeksi, aku melihat... jauh lebih jelas.
+[name="Misha"]   Bagaimana orang biasa memperlakukan para Terinfeksi, begitulah para Terinfeksi akan memperlakukan orang biasa.
+[name="Misha"]   Itu memang pantas mereka dapatkan.
+[name="Amiya"]   Tidak...
+[name="Misha"]   Semua ini hanyalah buah pahit dari benih kekejaman yang kutanam sendiri...
+[name="Misha"]   Sudah sepatutnya aku menderita seperti ini.
+[Dialog]
+[Delay(time=1)]
+[name="Misha"]   Tapi, kenapa, kenapa——
+[name="Misha"]   Dia jelas tidak melakukan kesalahan apa pun?!
+[name="Misha"]   Dia hanya tiba-tiba ketahuan sebagai Terinfeksi...
+[name="Misha"]   Saat itu dia baru saja mulai memintaku membantunya mengerjakan PR!
+[name="Misha"]   Seandainya aku, seandainya waktu itu aku melindunginya...
+[name="Amiya"]   Misha! Tenanglah!
+[name="Amiya"]   Bukan kau yang menyakiti warga tak bersalah! Semua ini bukan salahmu!
+[name="Misha"]   Pada awalnya, siapa yang tidak bersalah?!!
+[name="Amiya"]   ——
+[Dialog]
+[Delay(time=1)]
+[name="Misha"]   Yang salah, yang salah hanyalah status sebagai Terinfeksi...
+[name="Misha"]   Kalau ini hanya balas dendam, siapa, siapa yang menyebabkan tragedi ini...!
+[name="Misha"]   Kalau Ursus tidak memperlakukan para Terinfeksi seperti ternak yang menakutkan...
+[name="Misha"]   Siapa yang akan membenci Ursus sampai ke tulang!
+[name="Misha"]   Kenapa para Terinfeksi harus mengalami siksaan seperti ini!!
+[name="Amiya"]   Misha...
+[name="Amiya"]   Skullshatterer sudah mati, kau bisa kembali kepada kami, kami pasti akan...
+[name="Misha"]   ——
+[name="Misha"]   ...Amiya. Aku sudah punya jawabannya...
+[name="Misha"]   Aku adalah seorang Terinfeksi.
+[name="Misha"]   Aku berdiri di pihak para Terinfeksi.
+[name="Amiya"]   Tidak————
+[name="Misha"]   Ya, Amiya, kau juga seorang Terinfeksi...
+[name="Misha"]   Kau seharusnya bisa mengerti.
+[name="Amiya"]   Ya, aku juga... semua orang di Rhodes Island dan aku tahu apa yang kau pikirkan... aku mengerti.
+[name="Amiya"]   Tapi, Misha, hanya dengan menukar dirimu dari orang biasa menjadi Terinfeksi, tidak akan mengubah apa pun!
+[name="Amiya"]   Tolong tunggu aku, aku akan segera datang mencarimu!
+[name="Misha"]   Jangan datang.
+[name="Amiya"]   ——Misha! Kau——
+[name="Misha"]   Kau benar, Amiya, kau benar... aku hanya merasa bersalah. Aku hanya... terlalu lemah.
+[name="Misha"]   Tapi aku sudah memutuskan.
+[name="Misha"]   Meski hanya satu langkah, aku harus... melangkahkan langkah ini.
+[name="Misha"]   Maafkan aku, Amiya, maafkan aku...
+[name="Misha"]   Reunion adalah para Terinfeksi...
+[name="Misha"]   Mereka juga para Terinfeksi...
+[name="Misha"]   Selamat tinggal...
+[name="Amiya"]   Misha? Misha?! Misha!!
+[name="Amiya"]   ……
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

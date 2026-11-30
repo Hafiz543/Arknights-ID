@@ -1,0 +1,100 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第五关（后）
+[Background(image="bg_emporium", width=1, height=1,screenadapt="coverall",  fadetime=1)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1,fadetime=1)]
+[Delay(time=1)]
+[name="Hoshiguma"]  Lebih mudah dari yang kubayangkan. Aku makin penasaran apa sebenarnya yang terjadi di kota Chernobog waktu itu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Mungkin hal yang persis sama seperti di sini, hanya saja akarnya lebih dalam dan apinya berkobar lebih dahsyat. Jangan lengah.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Kau tahu aku jarang sekali memejamkan mata bahkan saat tidur.
+[name="Hoshiguma"]  Aduh, aku sudah berusaha secepat mungkin, tapi toko-toko ini tetap mengalami kerusakan yang tidak sedikit.
+[name="Hoshiguma"]  Nanti mungkin Tuan Wei harus menandatangani tagihannya lagi, padahal dia memang tidak begitu menyukai keluarga “Nona” itu.
+[name="Hoshiguma"]  Eh, kristal Shurlovsky, Ch'en Tua, kau cukup suka merek ini, kan?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Lumayan, liontin mereka bagus, antingnya kurang begitu.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Tim B1, ini Ch’en, tutup rapat pintu masuk barat, turunkan semua pintu anti-maling.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Aku jarang melihatmu memakai anting.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Lagipula biasanya aku mengenakan seragam untuk bekerja, meninggalkan beberapa lemari baju di rumah menunggu dimakan ngengat.
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Inspektur Hoshiguma! Ini denah lantai L3 timur Plaza Dagu setelah diubah oleh Reunion, silakan diperiksa!
+[Character(name="char_136_hsguma",name2="char_015_lmg",focus=1)]
+[name="Hoshiguma"]  Terima kasih, lanjutkan pemeriksaannya, manfaatkan medan ini dengan baik.
+[name="Hoshiguma"]  Setelah ini kita harus menemukan rute terbaik dari sini, melewati zona blokade Reunion, kami tidak bisa melakukannya tanpa informasi dari kalian.
+[Character(name="char_136_hsguma",name2="char_015_lmg",focus=2)]
+[name="Anggota LGD"]  Mengerti!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Pakaian ya…… tidak kusangka kau, Ch'en Tua, mau mengeluarkan uang untuk hal ini.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Bukankah kau juga menghabiskan banyak uang untuk membeli entah berapa motor listrik? Pakaian itu, sesekali dipakai untuk diri sendiri juga tidak ada salahnya.
+[name="Ch'en"]  Pekerjaan mengambil banyak waktuku, tapi bagaimanapun itu bukan seluruh hidupku.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Kalau saja kau tidak masuk kantor setiap hari seperti jarum jam, dan lembur sampai membuat orang lain ketakutan setengah mati, aku akan percaya semua yang kau katakan itu.
+[name="Hoshiguma"]  Yang bisa kukatakan, kita yang bekerja sebagai polisi ini, hidup kita masih lumayan.
+[name="Hoshiguma"]  Tapi kadang aku berpikir, apakah Terinfeksi seperti Amiya masih punya kesempatan untuk berjalan-jalan? Membeli perhiasan yang mereka sukai di sini, makan makanan yang mereka sukai?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Mungkin ada. Tapi bukan sekarang.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  C3, ini Ch’en, periksa lantai satu, maju perlahan, utamakan keselamatan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Ya, kan. Daratan ini memang tidak adil. Afa mati, tapi aku tetap hidup.
+[name="Hoshiguma"]  Mereka semua mati, hanya aku yang hidup.
+[name="Hoshiguma"]  Ch'en Tua. Apakah informasi itu benar-benar berharga?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Pasti.
+[Dialog]
+[Character]
+[stopmusic(fadetime=1)]
+[Delay(time=1)]
+[name="Penyihir Reunion"]  (Sial, benci sekali……)
+[name="Penyihir Reunion"]  (Setidaknya aku akan mengubur kalian semua di sini……!)
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Ch’en Sir! Cepat pergi!! Kami menemukan banyak bahan peledak di lantai tiga!
+[PlayMusic(intro="$escapebattle_intro", key="$escapebattle_loop", volume=0.5, crossfade=1.5, delay=0.5)]
+[name="Anggota LGD"]  Tepat di bawah kakimu!!
+[Character(name="char_1011_wizard_1")]
+[name="Penyihir Reunion"]  LGD, sekarang kalian akan kuledakkan ke langit!
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ——!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Ch'en Tua! Kemari! Berlindung di balik perisai!!
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Delay(time=1)]
+[Blocker(a=1, fadetime=1, block=true)]
+[Background]
+[Background(image="avg_5_5_fall_back", xScale=1.3, yScale=1.3, fadetime=1)]
+[Image(image="avg_5_5_fall_front",x=-30, y=-30)]
+[BackgroundTween(image="avg_5_5_fall_back", xScaleTo=1.1, yScaleTo=1.1, duration=15)]
+[ImageTween(image="avg_5_5_fall_front", xFrom=-30, yFrom=-30, xTo=-70, yTo=-70,xScaleTo=1.2, yScaleTo=1.2, duration=15)]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Ch'en"]  Ah.
+[name="Ch'en"]  Di bawah kaki?
+[name="Hoshiguma"]  Ch'en Tua!!
+[Blocker(a=1, fadetime=1, block=true)]
+[Dialog]
+[Background]
+[Image]
+[Blocker(a=0, fadetime=2, block=true)]
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]

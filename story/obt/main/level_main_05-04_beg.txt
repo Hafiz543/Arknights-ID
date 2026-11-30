@@ -1,0 +1,106 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第四关（前）
+[Background(screenadapt="coverall", image="bg_uptown_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=0.6)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",fadetime=1,block=true,focus=2)]
+[Delay(time=1)]
+[name="Ch'en"]  Hoshiguma?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Hah?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Wajahmu tidak terlihat baik.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Aku tidak apa-apa, hanya sedang memikirkan sesuatu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"] ……Aku tidak menyangka dia akan terseret ke dalam ini.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Tidak apa-apa, kau tahu aku. Yang lalu biarlah berlalu, kata orang Lungmen, ini takdir.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"] Orang Higashi juga percaya hal seperti itu?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Setelah mengalami begitu banyak hal, meski aku tidak percaya, sekarang aku sudah menerimanya.
+[name="Hoshiguma"]  Informasi dari informan tidak ada masalah, kan?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"] Akurat tanpa kesalahan. Di sinilah lokasi yang tercatat dalam laporan informan.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[Blocker(a=0.3, fadetime=1, block=true)]
+[Character(name="char_1002_nsabr_1")]
+[Delay(time=2)]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Target kita adalah para Reunion yang mencurigakan itu?
+[name="Hoshiguma"]  Sepertinya mereka belum menemukan kita, belum tahu kalau LGD sudah mengepung mereka sepenuhnya.
+[name="Hoshiguma"]  Sepertinya mereka sedang membangun sesuatu di sekeliling seluruh blok ini.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Kalau tidak ada yang tak terduga, ini salah satu pusat penghubung yang menghubungkan berbagai markas Reunion.
+[name="Ch'en"]  Kalau kita menghancurkan fasilitas komunikasi di sini, kita bisa memukul musuh di seluruh wilayah ini dengan keras.
+[name="Ch'en"]  Ini bisa menambah peluang kita saat akhirnya merebut kembali Gedung LGD.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Terserah kau saja.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Lagipula, aku juga sangat memperhatikan detail isi petunjuk informasi itu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Maksudmu, Reunion beraktivitas di sini, bukan sekadar ingin membangun markas yang cukup kokoh, kan?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Tebakanmu benar.
+[name="Ch'en"]  “Musuh sedang diam-diam mencari target bernilai tinggi, perlu diprioritaskan untuk memastikan pergerakan mereka.”
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Apa yang mereka lakukan di kawasan orang kaya? Target bernilai tinggi apa yang bisa ada di sini?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Aku juga merasa ada yang tidak beres. Menurut rencana sebelumnya, bangunan apa pun di jalan ini seharusnya kosong, tak berpenghuni.
+[name="Ch'en"]  Kalau Reunion sedang merencanakan penculikan seseorang, mereka mungkin tidak akan sempat menangkap warga yang beruntung ini.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Kapan kita bergerak? Reunion sepertinya tidak suka menempatkan regu pengintai, kita bisa menyerang mereka kapan saja.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Selama ini selalu menjadi pemburu, tidak pernah menjadi mangsa, kan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Menjadi mangsa saat ini, nyawa langsung melayang.
+[name="Hoshiguma"]  Lebih baik amati baik-baik dulu. Kita harus memprioritaskan memastikan tujuan musuh, bukan malah mengusik mereka.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Menghancurkan target itu mudah, tapi untuk memahami tujuan musuh kita butuh kesabaran.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Mengerti.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_1002_nsabr_1")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$p_imp_sword_n", volume=0.7)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Tunggu! Ch'en Tua, apa mereka ingin merusak pintu gerbang rumah besar itu?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Sudah memastikan bangunan target? Cepat, bentuk barisan!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Untuk mengurangi kerugian warga, kan?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Tentu saja! Penembak jitu, bersiap!
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Mengerti.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[name="Anggota Reunion"]  ……!
+[name="Anggota Reunion"]  Itu pasukan Lungmen! Mundur!
+[name="Anggota Reunion"]  Hubungi——
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Penembak jitu! Tembak orang yang membawa radio itu! Jangan biarkan dia mengirim sinyal!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Padahal seharusnya bertahan di markas, reaksi pertamanya malah kabur? Pasti ada yang tidak beres!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Mau kabur silakan kabur, memangnya bisa kabur!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

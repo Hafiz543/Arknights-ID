@@ -1,0 +1,179 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十关（前）
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Background(image="bg_cher_10", fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5,block=true)]
+[Delay(time=0.3)]
+[PlaySound(key="$d_gen_explo_n")]
+[CameraShake(duration=1, xstrength=3, ystrength=5, vibrato=30, randomness=90, fadeout=false)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Bersiap menghadapi benturan!!
+[name="Dobermann"]  Berpencar——!!!
+[name="Dobermann"]  Skalanya terlalu besar…… kalau begini terus, semua bangunan di seluruh blok ini akan hancur total!
+[name="Dobermann"]  Tidak, gawat———!
+[character]
+[dialog]
+[image(fadetime=1)]
+[Character(name="char_014_riope")]
+[name="Ace"]  ——!
+[name="Ace"] Cepat pindah!
+[Character(name="char_016_medic")]
+[name="Operator Medis"]   ……!
+[Character(name="char_014_riope")]
+[name="Ace"]  Bertahanlah!!
+[Character]
+[PlaySound(key="$d_gen_explo_n", volume=0.7)]
+[CameraShake(duration=3, fadeout=true, xstrength=25, ystrength=25, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.2, r=0.93, g=0.7, b=0.2, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[name="Anggota Reunion"]     Aaa——!! Jatuh, jatuh!
+[name="Anggota Reunion"]    Langit runtuh!
+[PlaySound(key="$d_gen_explo_n", volume=0.7)]
+[CameraShake(duration=3, fadeout=true, xstrength=25, ystrength=25, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.2, r=0.93, g=0.7, b=0.2, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[name="Anggota Reunion"]    Ti—tidak, ah, sakit……
+[name="Anggota Reunion"]    Tanganku, tanganku! Tanganku ke mana……
+[name="Anggota Reunion"]    Ken—kenapa bisa begini!! Aku tidak mau mati……!
+[name="Anggota Reunion"]    Aaaaaah!!!
+[PlaySound(key="$d_gen_thunders_amb", delay=2, volume=0.5)]
+[Dialog]
+[Blocker(a=0.2, r=0.93, g=0.8, b=0.4, fadetime=0.1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]    Operator Defender!
+[name="Nearl"]    Lindungi Caster kita!!
+[name="Nearl"]    ——!!
+[name="Nearl"]    Suara apa itu?!
+[Character(name="char_014_riope")]
+[name="Ace"]  Batu raksasa yang jatuh merobohkan bangunan di pinggir jalan! Tiarap!!
+[Dialog]
+[PlaySound(key="$d_gen_explo_n", volume=0.7)]
+[CameraShake(duration=3, fadeout=true, xstrength=25, ystrength=25, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.2, r=0.93, g=0.7, b=0.2, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]  Ah……!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]    ——Posisi itu——Doctor! Bahaya!
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]    Gawat, Doctor, cepat menghindar!
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Decision(options="……!", values="1")]
+[Predicate(references="1")]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]  Ah!
+[name="Operator Medis"]  ……Ugh, Do—Doctor?
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]    Doctor mendorong petugas medis ke dalam tempat berlindung? Tapi kalau begitu…… kalau begitu, Doctor——!
+[name="Operator Pengawal"]    Tidak, Doctor!!
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]    Dr.{@nickname}!!
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]    Hah?
+[name="Operator Pengawal"]    Ne—Nearl berlari keluar!
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]    Doctor, merunduk!
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_explo_n", volume=0.5)]
+[CameraShake(duration=3, fadeout=true, xstrength=25, ystrength=25, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.2, r=0.93, g=0.7, b=0.2, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[Blocker(a=1, r=0.93, g=0.8, b=0.4, fadetime=0.1, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_148_nearl_1#3",fadetime=0.7)]
+[name="Nearl"]    Ugh……
+[name="Nearl"]    Sempat!
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]    Dia menyelamatkan…… dia menyelamatkan Doctor!
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]    Uhuk……!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]    Nearl! Doctor! Cepat kembali!
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]    Tidak apa-apa!
+[name="Nearl"]    Perisaiku masih kuat——!
+[name="Nearl"]    Lompat, Doctor!
+[name="Nearl"]    Lompat!
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]    Doctor, Doctor……
+[name="Amiya"]    Ka—kau tidak apa-apa?
+[Decision(options="Aku tidak apa-apa, ini bukan apa-apa!;……;Berkat Nona Nearl yang menyelamatkanku.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]    Sendirian…… berada dalam bahaya seperti itu!
+[name="Nearl"]    Setidaknya ajak aku bersamamu, biarkan aku melindungimu, Doctor!
+[name="Nearl"]    Bagaimanapun juga, aku tidak bisa membiarkanmu terluka——
+[name="Nearl"]    Apalagi, di hadapanku!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]    Semua orang masih selamat, itu sudah sangat baik……!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]    Tapi kita……
+[name="Amiya"]    （Berapa lama lagi kita harus bertahan?）
+[name="Amiya"]    （Apa kita benar-benar bisa selamat?）
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]    ……Ugh……
+[name="Amiya"]    Jumlah batu yang jatuh berkurang?
+[name="Amiya"]    Apa kita sudah melewati gelombang utama pertama Catastrophe……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]    Belum boleh lengah, siapa yang tahu berapa lama Catastrophe kali ini akan berlangsung.
+[name="Dobermann"]    Tapi setidaknya…… kita bukan orang-orang yang berada tepat di pusat Catastrophe.
+[name="Dobermann"]    Kita beruntung bisa menghindarinya.
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]    Hm……
+[name="Amiya"]    Bagaimana keadaan semua orang?
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]    Para operator pada dasarnya baik-baik saja……!
+[name="Operator Pengawal"]    Beberapa operator terluka ringan, tapi kondisinya masih cukup baik!
+[name="Operator Pengawal"]    Kita…… selamat!
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[name="Anggota Reunion"]    Ah……
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]    Reunion juga ada sebagian anggotanya——
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]    ……Hah?
+[name="Anggota Reunion"]    Ah…… ah!! Rhodes Island!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]    ……Apa?
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2")]
+[name="Anggota Reunion"]    Ah……!!!
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]    Apakah Reunion masih akan terus menyerang kita?
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2")]
+[name="Anggota Reunion"]    ……
+[name="Anggota Reunion"]    Rhodes Island!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]    Orang-orang ini!
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]    Jangan lari……!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]    Mereka benar-benar gila.
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]    Kenapa orang-orang ini tidak bisa menghargai nyawa mereka sendiri?!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]    Dobermann……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]    Tidak ada jalan lain……
+[name="Dobermann"]    Hancurkan mereka sepenuhnya, lalu segera bergerak!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,127 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十四关（前）
+[name="Ch'en"]   Masuklah.
+[Delay(time=0.3)]
+[PlaySound(key="$d_gen_dooropen", volume=0.7)]
+[character]
+[Dialog]
+[Background(image="bg_lungmen_o", width=1, height=1, fadetime=2)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_003_kalts_1",name2="char_2005_weiyw_1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Dokter Kal'tsit!
+[Character(name="char_003_kalts_1")]
+[Delay(time=0.6)]
+[name="Kal'tsit"]   ——Amiya……
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]   ……{@nickname}.
+[name="Kal'tsit"]   Kau sudah datang.
+[PlaySound(key="$d_gen_doorclose", volume=0.5)]
+[Delay(time=1)]
+[Character(name="char_003_kalts_1#3", focus=-1)]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Ehem.
+[name="Ch'en"]   Kepala Wei, dua perwakilan Rhodes Island lainnya juga sudah tiba.
+[Character]
+[Dialog]
+[Character(name="char_2005_weiyw_1")]
+[Delay(time=1)]
+[name="Wei Yenwu"]   Oh, tepat sekali.
+[name="Wei Yenwu"]   Silakan duduk. Nona Kal'tsit sedang menjelaskan situasi saat ini padaku.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Kalau begitu aku lanjutkan. Tentang situasi saat ini, kurasa Tuan Wei sudah sangat jelas.
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="bg_0_tv",x=0, y=-20, xScale=1.1, yScale=1.1, fadetime=0)]
+[ImageTween(xFrom=0, yFrom=-20, xTo=0, yTo=0, xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=7, block=false)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[PlaySound(key="$slideshow", volume=0.2,channel="2", loop=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[name="Kal'tsit"]   Jaringan intelijen Lungmen setiap hari mengumpulkan banyak informasi tentang Reunion, tentunya sangat memperhatikan hal ini.
+[name="Kal'tsit"]   Tapi hanya dengan itu saja, Lungmen masih kekurangan beberapa informasi penting.
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[image]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ……
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=1)]
+[name="Kal'tsit"]   Pemeriksaan Terinfeksi yang sederhana tidak bisa melawan Reunion, tentunya LGD Lungmen sudah sangat paham.
+[name="Kal'tsit"]   Reunion tidak akan patuh menjalani pemeriksaan, apalagi menunggu pihak berwenang bereaksi baru bertindak. Jadi————
+[name="Kal'tsit"]   Tanpa bantuan Rhodes Island, dengan strategi Lungmen saat ini terhadap para Terinfeksi, menahan serangan Reunion berikutnya akan menimbulkan kerugian besar.
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Maaf, aku perlu menyela.
+[name="Ch'en"]   Tentang informasi pertahanan Lungmen, pihak LGD Lungmen jauh lebih paham daripada Rhodes Island. Untuk penyusupan Reunion, kami juga sudah menyiapkan langkah-langkah yang sesuai.
+[name="Ch'en"]   Hanya saja Lungmen saat ini tidak berkewajiban memberitahukan kebijakan operasi rahasia terkait kepada Rhodes Island.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=2)]
+[name="Wei Yenwu"]    ……
+[name="Wei Yenwu"]    Nona Kal'tsit, silakan lanjutkan.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Lungmen memang punya pengalaman menghadapi Terinfeksi yang tak berdaya, tapi sepertinya Lungmen belum punya pengalaman menghadapi gerombolan Terinfeksi yang terorganisir, dan ini bisa menyebabkan kerugian yang tidak perlu bagi Lungmen.
+[name="Kal'tsit"]   Menurut pengalaman Rhodes Island sejauh ini————hanya Terinfeksi yang bisa melawan Terinfeksi dengan lebih baik.
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]   Kalau begitu, apakah Rhodes Island sudah memperoleh pengalaman yang efektif dari operasi melawan Reunion?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="bg_0_rhodes2",x=0, y=0, xScale=1.2, yScale=1.2, fadetime=0)]
+[ImageTween(xFrom=0, yFrom=-0, xTo=0, yTo=0, xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1, duration=27, block=false)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Hanya ada saja, mungkin belum berani menyebut diri ahli.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=2)]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=300, width=200, block=true)]
+[name="Wei Yenwu"]   Oh——?
+[name="Wei Yenwu"]   Kudengar, Rhodes Island pernah terlibat dalam insiden Chernobog, dan dari sana juga memperoleh banyak informasi lain tentang Reunion.
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[CharacterCutin(widgetID="1", name="char_003_kalts_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Kal'tsit"]   Dari mana pun Tuan Wei mendapatkan kabar ini——
+[name="Kal'tsit"]   Ini bukan informasi yang bisa ditukar dengan Lungmen pada tahap ini. Ini hanya rekam jejak, hanya kualifikasi untuk berdiri di sini berbicara dengan Tuan Wei.
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[name="Wei Yenwu"]   Yang memutuskan apakah akan melakukan pertukaran kepentingan dengan kalian adalah Lungmen. Kalau informasi sejauh ini saja Rhodes Island tidak bisa berikan——
+[name="Wei Yenwu"]   Heh.
+[name="Wei Yenwu"]   Lungmen tidak akan bisa mempercayai kekuatan kalian yang sebenarnya.
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[character]
+[image]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Tuan Wei, kata-kataku mungkin kurang jelas.
+[name="Kal'tsit"]   Tapi perlu ditekankan——informasi yang diberikan Rhodes Island, dengan sendirinya ditukar dengan kekuatan.
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Tapi, bagaimanapun juga, Lungmen tidak bisa mempercayai Rhodes Island yang juga sekelompok Terinfeksi.
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=1)]
+[name="Kal'tsit"]   Jika Nona Ch'en menganggap keselamatan Lungmen masih kalah penting dibandingkan menghukum para Terinfeksi secara membabi buta————
+[name="Kal'tsit"]   Maka aku akan segera tunduk pada hukum setempat, membiarkan Nona Ch'en menangkapku, lalu dari dalam sel menyaksikan Lungmen dibakar habis oleh Reunion, dan menyesal dalam diam.
+[name="Kal'tsit"]   Kali ini, Lungmen tidak punya pilihan lain.
+[Character(name="char_003_kalts_1", name2="char_010_chen_1#5", focus=2)]
+[Blocker(a=0.6, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=15, randomness=90, fadeout=true, block=false)]
+[name="Ch'en"]   ——Lungmen bukanlah kota yang menolak niat baik hanya karena seseorang berkata kasar——
+[name="Ch'en"]   Tapi juga bukan lembaga amal yang menampung pembicara yang tak berguna.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=1)]
+[name="Wei Yenwu"]   Inspektur Ch'en.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=2)]
+[name="Ch'en"]   Kepala Wei, membiarkan Terinfeksi dari luar terlibat dalam urusan rahasia Lungmen, menurutku tidak pantas.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=1)]
+[name="Wei Yenwu"]   Tenanglah, Inspektur Ch'en, mereka tamu.
+[name="Wei Yenwu"]   ——Tamuku.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=2)]
+[name="Ch'en"]   ……
+[name="Ch'en"]   Baik.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Sebelum mereka melanggar hukum Lungmen, aku akan menoleransi, Kepala.
+[Character(name="char_2005_weiyw_1", name2="char_003_kalts_1", focus=1)]
+[name="Wei Yenwu"]   Ah, maaf. Aku teringat, ada kalimat seperti ini——
+[name="Wei Yenwu"]   ——Benar, hmm……
+[name="Wei Yenwu"]   Yang kupentingkan hanya satu hal.
+[name="Wei Yenwu"]   Kekuatan.
+[name="Wei Yenwu"]   Setahuku, Rhodes Island juga ikut membersihkan para Terinfeksi di sekitar sini, kan?
+[name="Wei Yenwu"]   Inspektur Ch'en, berdasarkan informasi yang sudah dipastikan sejauh ini, bagaimana kekuatan militer Rhodes Island?
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   ……Izinkan aku menjelaskan secara singkat situasi operasi Rhodes Island yang kulihat.
+[name="Ch'en"]   ——Rinciannya sebagai berikut——
+[stopSound(channel="2", fadetime=1)]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,48 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_lungmen_m", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Frostleaf? Frostleaf?!
+[name="Amiya"]   Ada apa——
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Operator Pengawal"]   Amiya! Ini regu pengintai kedua——
+[name="Operator Pengawal"]   Kami sedang mundur! Tapi lawan……
+[name="Operator Pengawal"]   Reunion……
+[name="Operator Pengawal"]   ……
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Terputus lagi?
+[name="Amiya"]   Regu pengintai ketiga! Bisa kau dengar! Regu pengintai ketiga!
+[name="Amiya"]   ……
+[Character(name="char_010_chen_1#3")]
+[name="Ch'en"]   ……
+[Character(name="char_010_chen_1#3", focus=-1)]
+[name="Kal'tsit"]   Amiya.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Dokter Kal'tsit! Ini aku! Kau menerima sambungannya——
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Kal'tsit"]   Aku terus memantau dari anjungan.
+[name="Kal'tsit"]   Tolong tanyakan pada Inspektur Ch'en di sampingmu itu.
+[name="Kal'tsit"]   Tanyakan saja——
+[name="Kal'tsit"]   “Sampai kapan Lungmen mau terus berpura-pura?”
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]   Pernyataan barusan, kuanggap saja tidak kudengar.
+[name="Ch'en"]   Tapi, ini memang bukan situasi yang masih bisa dihadapi dengan santai.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Ada apa? Aku cuma mengambil laporan, tapi ekspresi kalian berdua jadi begitu serius.
+[name="Hoshiguma"]   ——Ada misi?
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Benar.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Semuanya…… bereskan peralatan, kurasa sudah saatnya berangkat.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Inspektur Ch'en, aku meminta Lungmen mengerahkan LGD untuk bekerja sama dengan Rhodes Island dalam misi penyelamatan.
+[name="Amiya"]   Bahkan, di sana mungkin ada markas komando sementara Reunion——
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ……
+[Character(name="char_002_amiya_1#4", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Lagipula, semua regu pengintai pasti masih bertempur di tempat yang tidak bisa kulihat……
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

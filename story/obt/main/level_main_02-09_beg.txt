@@ -1,0 +1,65 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十一关（前）
+[Background(screenadapt="coverall", image="bg_lungmen_b", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_107_liskam_1")]
+[name="Liskarm"]   ——
+[name="Liskarm"]   Kenapa ada begitu banyak Reunion!
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Aduh!
+[Character(fadetime=0.2)]
+[Character(name="char_106_franka_1")]
+[name="Franka"]   ……
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Hanya aku saja yang merasa musuhnya semakin banyak?
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Aduh!
+[Character(fadetime=0.2)]
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Bukan perasaanmu saja. Jelas sekali, bala bantuan Reunion sudah datang.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Sial, kita bahkan belum membalas dendam pada mereka——!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Malah mereka yang lebih dulu mencari Rhodes Island.
+[name="Liskarm"]   Franka, lihat.
+[name="Liskarm"]   Di pintu keluar timur, yang bersembunyi mungkin Penyihir Reunion.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Di lorong depan, di gedung-gedung tinggi di kedua sisi, ada banyak sekali perusuh Reunion——
+[name="Franka"]   ……berpura-pura tidak melihat kita sambil merayap mendekat.
+[name="Franka"]   Ini di atas…… atap gedung, lho.
+[name="Franka"]   Sebanyak apa pun musuh datang, kalau sampai terpukul jatuh, mereka langsung tamat, kan……
+[name="Franka"]   Rasanya otak cerdasku ini diremehkan, Reunion malah memilih tempat ini untuk bertarung dengan kita……
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Reunion, apakah mereka akan melancarkan serangan besar?
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   Semua Operator, rapikan formasi!
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#7", focus=1)]
+[name="Franka"]   Tunggu, sepertinya aku——
+[name="Franka"]   Melihat komandan Reunion yang sebelumnya itu?
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   ……
+[Delay(time=0.6)]
+[name="Skullshatterer"]   ……Rhodes Island.
+[name="Skullshatterer"]   Kalian, menyerahkannya ke Lungmen?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#7",name2="char_106_franka_1",focus=1)]
+[name="Amiya"]   (Franka, kita harus membuat musuh Reunion gentar dulu!)
+[name="Amiya"]   (Selagi mereka tidak berani menyerang lagi, pindah ke lantai bawah!)
+[name="Amiya"]   (Sekarang kita harus memperluas medan pertempuran!)
+[Character(name="char_002_amiya_1#7",name2="char_106_franka_1",focus=2)]
+[name="Franka"]   (Mengerti, kalau begitu kita bertarung sambil lari!)
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Apa hubungannya denganmu?
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]    ……Kau!
+[name="Skullshatterer"]    ……
+[name="Skullshatterer"]    Saudara-saudaraku, serang!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,92 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十二关（后）
+[Background(image="bg_lungmen_r", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   Ugh……
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Hah, hah……
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Iih——!
+[name="Anggota Reunion"]   Skullshatterer, kau tidak apa-apa?!
+[Character(name="char_1002_nsabr_2", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Tch, kelompok ini memang merepotkan!
+[Character(name="char_1002_nsabr_2", name2="char_1500_skulsr", focus=1)]
+[name="Anggota Reunion"]   Skullshatterer, W bilang lewat komunikasi, di sisinya sudah selesai!
+[name="Anggota Reunion"]   Dia sudah berhasil merebut target misi.
+[Character(name="char_1002_nsabr_2", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ……W, dia berhasil?
+[Character(name="char_1002_nsabr_2", name2="char_1500_skulsr", focus=1)]
+[name="Anggota Reunion"]   Ya, serangannya sangat lancar!
+[name="Anggota Reunion"]   Apakah kita juga sebaiknya mundur?
+[Character(name="char_1002_nsabr_2", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ……
+[name="Skullshatterer"]   Kirim sinyal ke Talulah.
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Mengerti!
+[Dialog]
+[CameraShake(duration=0.5, xstrength=2, ystrength=3, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.5, fadetime=0.02, block=true)]
+[PlaySound(key="$d_gen_signalbomb")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[delay(time=1.5)]
+[Blocker(a=0.7, r=1, g=0.1, b=0.3, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   ……Mundur.
+[Dialog(fadetime=0.6)]
+[Delay(time=0.6)]
+[name="Skullshatterer"]   Hmph, para pengecut Rhodes Island……
+[name="Skullshatterer"]   Saat kita bertemu lagi, itulah ajal kalian.
+[Dialog(fadetime=0.6)]
+[Character(fadetime=0.6)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——Reunion——mundur?
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#6", focus=1)]
+[name="Franka"]   Mundurnya sangat cepat, seharusnya sudah direncanakan sebelumnya.
+[name="Franka"]   Mulutnya mengancam, tapi larinya cepat juga.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   ……
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   Situasinya agak…… tidak beres.
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1#7", focus=1)]
+[name="Liskarm"]   Maksudmu——
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1#7", focus=-1)]
+[Decision(options="Tunjukkan bahwa target Reunion mungkin bukan Rhodes Island", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Reunion memang mungkin hanya mengulur waktu kita……
+[name="Amiya"]   Kalau begitu……
+[name="Amiya"]   Gawat, LGD dalam bahaya!
+[name="Amiya"]   ……Kita harus segera pergi membantu Kepala Ch'en!
+[name="Amiya"]   Franka, segera panggil kembali tim pengintai!
+[name="Amiya"]   Liskarm, coba hubungi Kepala Ch'en!
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_010_chen_1#2", name2="char_015_lmg", focus=1)]
+[name="Ch'en"]   Di mana pasukan utama Tim Inspeksi Khusus! Kenapa belum juga datang membantu kami!
+[Character(name="char_010_chen_1#2", name2="char_015_lmg", focus=2)]
+[name="Anggota LGD"]   Komunikasi bilang, mereka ditahan oleh Reunion……!
+[Character(name="char_010_chen_1#2", name2="char_015_lmg", focus=1)]
+[name="Ch'en"]   Mana mungkin, hanya dengan segerombolan Reunion itu!
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="char_010_chen_1#2", name2="char_015_lmg", focus=2)]
+[name="Anggota LGD"]   ……Dan pihak lawan hanya…… satu orang……
+[Character(name="char_010_chen_1#3")]
+[name="Ch'en"]   ……
+[Character(fadetime=0)]
+[Image(image="avg_ep02",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]   Kecuali……
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

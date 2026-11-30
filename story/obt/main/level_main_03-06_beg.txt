@@ -1,0 +1,92 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十八关（前）
+[Background(screenadapt="coverall", image="bg_wild_a", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   ……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Melamun di medan perang itu berbahaya.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   ...Maaf.
+[name="Amiya"]   Aku hanya... belum bisa memahaminya.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Reunion meringkuk di sebuah tambang terbengkalai.
+[name="Ch'en"]   Wanita itu, W, juga kabur ke sana.
+[name="Ch'en"]   ——
+[name="Ch'en"]   Kalau kau mau menyendiri, aku akan memberimu ruang.
+[name="Ch'en"]   Tapi LGD tidak punya waktu untuk disia-siakan.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Ch'en"]   Hoshiguma, kumpulkan yang lain.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   (Misha...)
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Kepala Ch'en——
+[name="Amiya"]   Aku punya satu keraguan.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Keraguan?
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#2", focus=2)]
+[name="Amiya"]   W ahli menggunakan bahan peledak.
+[name="Amiya"]   Besar kemungkinan dia akan memasang jebakan di medan perang.
+[name="Amiya"]   Aku khawatir serangan frontal semata akan menimbulkan kerugian besar bagi kita.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   Aku mengusulkan agar operator Rhodes Island menyusup lebih dulu ke tambang, sementara LGD memasang jaring pengepungan di sekelilingnya.
+[name="Amiya"]   Anggota Reunion mana pun yang kabur dari sana bisa langsung ditangkap oleh LGD——
+[name="Amiya"]   Sedangkan Reunion yang melawan, biar kami yang menangani.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Seberapa yakin kalian bisa menghadapi wanita itu?
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Aku tidak tahu——
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   ——Tapi kami bisa menanggung risiko yang sepadan.
+[name="Amiya"]   Kami sudah bertarung melawannya lebih dari sekali, setidaknya kami cukup memahami gaya bertarungnya.
+[name="Amiya"]   Ada risiko yang tidak bisa ditanggung LGD.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   ——Risiko kehilangan target misi juga tidak bisa ditanggung LGD.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   ……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   PC94172, bawa pasukan LGD untuk mengepung tambang!
+[name="Ch'en"]   Hoshiguma, pilih beberapa orang.
+[name="Ch'en"]   Kita masing-masing memimpin satu regu, dan pergi bersama Rhodes Island.
+[name="Ch'en"]   Hoshiguma, kau dan Rhodes Island bergerak dari dua arah, hancurkan posisi mereka dan kacau-balau-kan pertahanan mereka.
+[name="Ch'en"]   Aku yang menangani titik tembak mereka.
+[name="Ch'en"]   Demi Lungmen, aku harus membawa Misha——
+[name="Ch'en"]   ……
+[name="Ch'en"]   ...kembali.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   ——Mengerti.
+[name="Amiya"]   Aku akan mengumpulkan operator Rhodes Island.
+[Character(name="char_010_chen_1", name2="char_136_hsguma", focus=2)]
+[name="Hoshiguma"]   Ch'en Tua, di tepi tambang——ada sekelompok Reunion yang bergerak ke luar.
+[name="Hoshiguma"]   ——Gerakannya cukup cepat.
+[name="Hoshiguma"]   Aku berangkat duluan, kalau tidak akan ketinggalan.
+[Character(name="char_010_chen_1", name2="char_136_hsguma", focus=1)]
+[name="Ch'en"]   Cepat pergi. Jangan sampai ada yang lolos.
+[Character(name="char_002_amiya_1", name2="char_136_hsguma", focus=1)]
+[name="Amiya"]   Ah, Inspektur Hoshiguma, tunggu sebentar.
+[name="Amiya"]   Dalam penyergapan yang dipasang musuh untuk Rhodes Island, ada Penyihir Reunion yang menyusup.
+[name="Amiya"]   Aku menyarankan agar operator kami, Franka dan Liskarm, mengikuti regu Inspektur Hoshiguma.
+[name="Amiya"]   Mereka punya pengalaman yang sangat kaya dalam menghadapi para penyihir.
+[Character(name="char_002_amiya_1", name2="char_136_hsguma", focus=2)]
+[name="Hoshiguma"]   Tidak masalah.
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Kalau begitu, semoga kerja sama kita menyenangkan?
+[Character(name="char_107_liskam_1")]
+[name="Liskarm"]   Lalu bagaimana denganmu, Amiya?
+[name="Liskarm"]   Dokter Kal'tsit berpesan kepada kami...
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Di sini ada Penguin Logistics yang membantuku, tidak apa-apa.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Kalau begitu, sudah diputuskan.
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Jangan memaksakan diri, kalau tidak kuat segera mundur.
+[Character(name="char_010_chen_1",name2="char_002_amiya_1#7",focus=1)]
+[name="Ch'en"]   Amiya, bagaimana denganmu?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Aku mengerti.
+[name="Amiya"]   Waktu kita sudah tidak banyak.
+[name="Amiya"]   Berbeda dengan Chernobog——sekarang giliran kita yang menghadang Reunion!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,74 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第七关（前）
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Background(screenadapt="coverall", image="bg_cher_1", width=1, height=1, fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]   Apa cuma perasaanku, atau langit memang makin gelap?
+[Character(name="char_130_doberm_ex", name2="char_013_riop", focus=1)]
+[name="Dobermann"]  ……Aku juga berharap itu cuma perasaanmu.
+[name="Dobermann"]  Tapi waktu kita memang tidak banyak.
+[Blocker(a=1,r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_9_2",x=50, y=30,xScale=1.15, yScale=1.15, fadetime=0)]
+[ImageTween(xFrom=50, yFrom=20, xTo=0, yTo=0, xScaleFrom=1.15, yScaleFrom=1.15, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="Dobermann"]  Bentuk awan Catastrophe itu terlihat lebih jelas daripada gumpalan hitam pekat tadi.
+[name="Dobermann"]  Ck, melihatnya perlahan berkumpul dan menampakkan diri tepat di atas kepala dengan mata telanjang, bukan pertanda baik.
+[Blocker(a=1,r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_130_doberm_ex", name2="char_148_nearl_1", focus=1)]
+[Dialog]
+[Image(fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_130_doberm_ex", name2="char_148_nearl_1", focus=1)]
+[name="Dobermann"]  Lagipula, setiap jalan di Kota Bawah bisa saja sudah dipasangi penyergapan Reunion……
+[name="Dobermann"]  Tidak, itu terlalu meremehkan.
+[Character(name="char_130_doberm_ex", name2="char_148_nearl_1", focus=2)]
+[name="Nearl"]  Lebih tepatnya, Reunion berdesak-desakan memenuhi jalanan.
+[Blocker(a=0, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]  Hampir di setiap jalan ada perusuh yang membuat keributan, merampok, membakar kendaraan dan toko……
+[name="Operator Medis"]  Orang-orang ini, apa mereka pikir cuacanya sedang bagus, jadi keluar piknik bersama?!
+[Character(name="char_148_nearl_1#6")]
+[name="Nearl"]  Kalau keluar piknik sekarang, pasti akan dihancurkan tanpa ampun oleh Catastrophe.
+[name="Nearl"]  Itu membuktikan sebagian besar Reunion hanyalah orang-orang bodoh yang kepalanya dipenuhi kebrutalan.
+[Character(name="char_002_amiya_1#6", name2="char_016_medic")]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#6", name2="char_016_medic", focus=1)]
+[name="Amiya"]  ……
+[Character(name="char_002_amiya_1#2", name2="char_016_medic", focus=1)]
+[name="Amiya"]   ……Pfft.
+[Character(name="char_002_amiya_1#2", name2="char_016_medic", focus=2)]
+[name="Operator Medis"]   Mereka bukan benar-benar mau…… piknik……
+[name="Operator Medis"]   A-aku cuma mengeluh, bukan maksudku begitu……
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  ——
+[Character(name="char_148_nearl_1#6")]
+[name="Nearl"]  Bukankah itu cuma kiasan? Atau itu tadi lelucon?
+[Character(name="char_148_nearl_1#2")]
+[name="Nearl"]  Hmm……
+[name="Nearl"]  Maaf, selalu di saat seperti ini……
+[Character(name="char_148_nearl_1#2", name2="char_016_medic", focus=2)]
+[name="Operator Medis"]  Uuuh…… Ti-tidak apa-apa……
+[name="Operator Medis"]  Malah menahan tawa itu yang susah……!
+[name="Operator Medis"]  Ugh, maaf…… Padahal ini saat yang genting, tapi aku……
+[Character(name="char_002_amiya_1#3 ")]
+[Character(name="char_002_amiya_1#1 ")]
+[name="Amiya"]  Tidak apa-apa.
+[name="Amiya"]  Kita mendirikan Rhodes Island bukan supaya semua orang memasang wajah muram.
+[name="Amiya"]  Rhodes Island memang berharap semua orang bisa tersenyum.
+[Character(name="char_002_amiya_1#1 ",name2="char_016_medic",focus=2)]
+[name="Operator Medis"]  A-Amiya……
+[Character(name="char_002_amiya_1#1 ",name2="char_016_medic",focus=1)]
+[name="Amiya"]  Tidak apa-apa, Doctor!
+[Character(name="char_130_doberm_ex",name2="char_014_riope",focus=1)]
+[name="Dobermann"]  Kalau begitu, mari kita berkontribusi untuk pekerjaan pengintaian.
+[name="Dobermann"]  Musuh di arah jam empat, akan kuurus dengan diam-diam.
+[name="Dobermann"]  Asalkan organ mereka yang bermutasi itu bukan semacam alarm atau bahan peledak.
+[Character(name="char_130_doberm_ex",name2="char_014_riope",focus=2)]
+[name="Ace"]  Sekelompok besar Reunion yang berkeliaran di luar markas di sisi lain, serahkan pada kami.
+[name="Ace"]  Asalkan suaranya cukup gaduh, tidak ada yang bisa membedakan suara apa saja yang ada di dalamnya.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Baiklah, bergeraklah masing-masing!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

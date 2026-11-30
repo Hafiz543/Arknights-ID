@@ -1,0 +1,107 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Character]
+[stopmusic]
+[Delay(time=1)]
+[name="???"]  Mulai sekarang kita berteman. Sekarang orang-orang dewasa itu tak akan bisa lagi menindas kita!
+[name="???"]  Jangan takut, mulai hari ini apa pun yang terjadi, aku akan membantumu.
+[Dialog]
+[name="???"]  Kalau aku mengalami hal buruk, kau juga harus membantuku, ya! Itulah teman!
+[Dialog]
+[name="???"]  Hehe, kita tak akan berpisah, kan!
+[Dialog(fadetime=2)]
+[Delay(time=2)]
+[name="???"]  Apa kau masih ingat apa yang kau lakukan saat duke tua itu menculiknya?
+[Dialog]
+[name="???"]  Sejauh apa kau bersedia melangkah demi Lungmen, benarkah kau sanggup melakukan apa saja?
+[name="???"]  Sekarang, Wei Yenwu, siapa lagi—apa lagi—yang akan kau korbankan?
+[Dialog(fadetime=1)]
+[Delay(time=1)]
+[name="Ch'en"]   Ugh……erh……
+[Character(name="char_308_swire_1#4")]
+[name="???"]  Hei, bangun!
+[Character]
+[name="Ch'en"]   Selamatkan dia……
+[Character(name="char_308_swire_1#4",fadetime=0.5,block=true)]
+[Delay(time=0.5)]
+[name="???"]  Inspektur Ch'en, bangun!
+[Character]
+[name="Ch'en"]   ……Biarkan aku lewat! Biarkan aku……
+[Character(name="char_308_swire_1#4")]
+[name="???"]  *umpatan Lungmen*, aku tak punya waktu untuk berlama-lama denganmu begini!
+[Character]
+Byur——
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Image(image="avg_5_1_swire",screenadapt="coverall",fadetime=2)]
+[Blocker(a=0, fadetime=2, block=true)]
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.6, crossfade=1.5, delay=0.5)]
+[Blocker(a=1, r=0,g=0, b=0, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Character(name="char_010_chen_1#6")]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[name="Ch'en"]   Ugh!
+[name="Ch'en"]   Pff, uhuk, uhuk uhuk……
+[Character]
+[Character(name="char_308_swire_1#4")]
+[name="???"]   Sudah bangun?
+[Character(name="char_010_chen_1#6")]
+[name="Ch'en"]   Uhuk.
+[name="Ch'en"]   Bagaimana……
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]   Hoshiguma, cepat! Reunion——
+[Character(name="char_010_chen_1#3")]
+[name="Ch'en"]   ……
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Image]
+[Character]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[Character(name="char_308_swire_1#5",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="???"]   Sudah puas bermimpi di siang bolong? Astaga, wajahmu benar-benar seperti orang kalah.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]   Kenapa kau? Di mana pasukanku?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=1)]
+[name="???"]   Bagaimana kalau kubilang mereka semua sudah musnah?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]   Kalau kau ingin dipukul, sebaiknya antre di belakang Reunion.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=1)]
+[name="???"]   Mulutmu memang selalu tajam, tapi kenapa di medan perang kau tak segarang itu?
+[Dialog]
+[Character]
+[Delay(time=0.3)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_136_hsguma",fadetime=0.5)]
+[Delay(time=1)]
+[name="Hoshiguma"]   Ada apa dengan kalian berdua? Aku baru pergi sebentar, kalian sudah bertengkar sampai seperti ini?
+[Character(name="char_136_hsguma",name2="char_308_swire_1#5",focus=1)]
+[name="Hoshiguma"]   Miss Swire, mengurangi sindiranmu padanya tak akan merugikanmu, sungguh.
+[Character(name="char_136_hsguma",name2="char_308_swire_1#5",focus=2)]
+[name="Swire"]   Hmph.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]   Kau juga, Ch'en tua, baru saja bangun sudah……
+[name="Hoshiguma"]   Tunggu, kenapa kau basah kuyup seperti baru disiram mobil penyiram taman?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Tanya dia.
+[Character(name="char_136_hsguma",name2="char_308_swire_1#5",focus=1)]
+[name="Hoshiguma"]   “Nona”, gelas kosong ini kenapa? Bukankah aku sudah menuangkan segelas air untuk kalian masing-masing?
+[Character(name="char_136_hsguma",name2="char_308_swire_1#5",focus=2)]
+[name="Swire"]   Dia mengigau dalam mimpi.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Ada-ada saja……
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Kita di mana?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]   Salah satu kabin Rhodes Island.
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]   Tiga perempat jam yang lalu, Inspektur Ch'en, kau dan pasukanmu melarikan diri kembali ke Lungmen.
+[name="Swire"]   Kau mungkin merasa kalian menyembunyikan jejak dengan baik, tapi Reunion yang berkeliaran di pinggiran Lungmen tidak berpikir begitu.
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(block=true, fadetime=0.5)]

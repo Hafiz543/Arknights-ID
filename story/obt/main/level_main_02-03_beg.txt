@@ -1,0 +1,174 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十五关（前）
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Background(image="bg_lungmen_b", width=1, height=1, fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_012_misa_1")]
+[name="???"]   Cepat sembunyi!
+[name="???"]   Aku……aku harus pergi.
+[name="???"]   Ini……ini, untuk kalian.
+[name="???"]   Ini jimat pelindung kami, ibuku yang mengajariku membuatnya dengan tangannya sendiri……
+[name="???"]   Yang ini untuk kalian kubuat sendiri.
+[name="???"]   Boneka yang kubuat dengan tangan sendiri, bisa memastikan orang yang penting selamat dan baik-baik saja.
+[Character(fadetime=0)]
+[Dialog]
+[name="Anak-anak"]   Iya, Kak Misha, kami akan menjaganya baik-baik!
+[Character(name="char_012_misa_1#3")]
+[name="Misha"]   Anak baik.
+[Character(name="char_012_misa_1")]
+[name="Misha"]   Sembunyi yang baik! Jangan bersuara.
+[Character(fadetime=0)]
+[Dialog]
+[name="Anak-anak"]   Iya!
+[Dialog]
+[Delay(time=2)]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[PlaySound(key="$d_gen_soldiersrun")]
+[name="Perusuh"]   Mereka lari ke mana?! Kalian, kejar! Lihat seberapa jauh para Terinfeksi itu bisa lari!
+[name="Perusuh"]   Hmm? Di sini……sepertinya masih ada sesuatu?
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Menurut informasi Exusiai, target misi pasti pernah berada di sekitar sini……
+[name="Amiya"]   Aah, medan di sini benar-benar sangat rumit, hanya mengandalkan Rhodes Island, tugas ini memang agak merepotkan……
+[name="Amiya"]   Untung sudah menghubungi Penguin Logistics……
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ……Ada orang?
+[name="Amiya"]   Orang-orang ini adalah……!
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[name="Anak"]   Penjahat! Kalian para penjahat! Lepaskan aku! Le—pas—kan—!
+[name="Perusuh"]   Katakan! Dia lari ke mana?
+[name="Perusuh"]   Jangan tidak tahu diri!
+[name="Anak"]   Kak Long! Kak Long! Kau di mana! Tolong——
+[name="Anak"]   Kak Misha! Kak Misha, tolong aku!!
+[name="Amiya"]   ……
+[Character(fadetime=0)]
+[name="Perusuh"]   Siapa?
+[name="Perusuh"]   Jangan harap bisa pergi!
+[Character(name="char_002_amiya_1#7",fadetime=1)]
+[name="Amiya"]   ……
+[name="Amiya"]   ……Kusarankan kalian, segera pergi.
+[Delay(time=1)]
+[Character(fadetime=0)]
+[name="Perusuh"]   ……?!
+[name="Perusuh"]   Kau——?!
+[name="Perusuh"]   Orang luar dari mana!
+[name="Perusuh"]   Apa kau tidak takut pada kami……
+[Dialog]
+[playsound(key="$p_skill_spiritexplo", volume=0.4)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Kalau tidak——
+[Character(fadetime=0)]
+[name="Perusuh"]   Hah?
+[name="Perusuh"]   Guaa!!
+[name="Perusuh"]   I-itu, itu apa?
+[name="Perusuh"]   Sihir! Dia, dia menggunakan sihir?!
+[name="Perusuh"]   Aaa! Jangan mendekat!
+[blocker(a=0, block=true, fadetime=0.5)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ——Jangan lagi melakukan hal-hal yang menindas yang lemah.
+[Character(fadetime=0)]
+[CameraShake(duration=1, xstrength=3, ystrength=4, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Perusuh"]   Ugh, monster!
+[playsound(key="$d_gen_soldiersrun", volume=0.4)]
+[CameraShake(duration=1, xstrength=5, ystrength=6, vibrato=90, randomness=90, fadeout=true, block=true)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Heh……Monster……ya.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Baiklah, sudah aman, keluarlah semuanya.
+[name="Amiya"]   Di sini berbahaya, cepat pergi ke tempat yang lebih aman.
+[Character(fadetime=0)]
+[name="Anak-anak"]   Terima kasih, Kak Kelinci!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Hati-hati semuanya!
+[Delay(time=0.5)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_106_franka_1", fadetime=1)]
+[name="Franka"]   Amiya, ini situasi apa?
+[Character(name="char_002_amiya_1", name2="char_106_franka_1", focus=1)]
+[name="Amiya"]   Hmm, aku melihat seseorang, sepertinya juga Terinfeksi yang belum terdaftar……
+[Character(name="char_002_amiya_1", name2="char_106_franka_1", focus=2)]
+[name="Franka"]   Orang Ursus?
+[Character(name="char_002_amiya_1", name2="char_106_franka_1", focus=1)]
+[name="Amiya"]   Ya, orang Ursus, dia pergi ke bagian yang lebih dalam dari daerah kumuh.
+[name="Amiya"]   Franka, kumpulkan para Operator di sekitar yang ikut dalam pencarian.
+[Character(name="char_002_amiya_1", name2="char_106_franka_1", focus=2)]
+[name="Franka"]   Ok.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Semakin masuk ke daerah kumuh, situasinya semakin rumit……
+[name="Amiya"]   Warga biasa, penjahat, pengungsi tanpa identitas yang belum terkonfirmasi……terus bermunculan.
+[name="Amiya"]   Harus lebih banyak bersiap.
+[Character(name="char_107_liskam_1")]
+[name="Liskarm"]   Ada komunikasi, Amiya.
+[name="Liskarm"]   Mohon tunggu sebentar.
+[name="Liskarm"]   ——
+[name="Liskarm"]   Ya.
+[name="Liskarm"]   Amiya, ini dari LGD.
+[Character(name="char_002_amiya_1",name2="char_107_liskam_1",focus=1)]
+[name="Amiya"]   Apakah itu Kepala Ch'en?
+[Character(name="char_002_amiya_1",name2="char_107_liskam_1",focus=2)]
+[name="Liskarm"]   Benar.
+[name="Liskarm"]   ——Ya, kami sudah menemukan cukup banyak Terinfeksi yang tidak terdaftar.
+[name="Liskarm"]   ——Ya.
+[name="Liskarm"]   ——Apa?
+[name="Liskarm"]   ——Rambut pendek putih, orang Ursus, perempuan muda, tinggi sekitar satu meter empat lima, bernama Misha?
+[Character(name="char_002_amiya_1",name2="char_107_liskam_1",focus=1)]
+[name="Amiya"]   Ini——?
+[Character(name="char_002_amiya_1",name2="char_107_liskam_1",focus=2)]
+[name="Liskarm"]   ——Mengerti.
+[name="Liskarm"]   Amiya, Kepala Ch'en meminta kita segera mencari Terinfeksi dengan ciri-ciri seperti itu.
+[name="Liskarm"]   Begitu ditemukan, segera serahkan ke LGD.
+[Character(name="char_002_amiya_1",name2="char_107_liskam_1",focus=1)]
+[name="Amiya"]   Tolong berikan perangkat komunikasinya.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Halo, halo……
+[name="Amiya"]   Kepala Ch'en, kau bisa mendengarku?
+[CharacterCutin(widgetID="1", name="char_010_chen_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Ch'en"]   Aku bisa mendengar.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Bisakah aku memastikan keabsahan perintah yang baru saja kau berikan?
+[Character(name="char_002_amiya_1",focus=0)]
+[name="Ch'en"]   Asli dan dapat diandalkan, segera laksanakan.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Mengerti.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[name="Amiya"]   ……
+[name="Amiya"]   Tiba-tiba langsung diputus……
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Kepala Ch'en, temperamennya keras sekali ya.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Kalau begitu, inilah tugas yang harus kita laksanakan selanjutnya.
+[Character(name="char_002_amiya_1",name2="char_107_liskam_1",focus=2)]
+[name="Liskarm"]   Amiya……beberapa Operator Defender mengirimkan komunikasi lain padaku.
+[name="Liskarm"]   Mereka bertemu orang-orang yang menunjukkan kecenderungan menyerang terhadap Operator Rhodes Island.
+[name="Liskarm"]   Dan, para penyerang itu bukan orang biasa, mereka adalah……Terinfeksi.
+[Character(name="char_002_amiya_1#6")]
+[Delay=0.5]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Suruh para Operator Defender mundur ke daerah tempat kita berada sekarang.
+[name="Amiya"]   Regu pengintai! Lacak target misi, gadis Ursus berambut putih, tinggi 1,45 meter, pastikan tetap tersembunyi dan aman!
+[name="Amiya"]   Operator lainnya, ikuti kapten masing-masing dan berpencar.
+[Character]
+[Decision(options="Menunggu dengan santai, bagus sekali.;Ini……memancing musuh masuk ke dalam?;Nona Franka, apakah kita akan menyergap musuh?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Yo——lumayan juga.
+[name="Franka"]   Liskarm, anak ini pintar ya.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   ……Dr.{@nickname} itu komandan taktis, bersikaplah serius.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Bergeraklah.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Terinfeksi yang menyerang Rhodes Island……ya.
+[Dialog]
+[Blocker(block=true)]
+[Image]

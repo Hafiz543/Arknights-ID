@@ -1,0 +1,164 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第四关（后）
+[Background(screenadapt="coverall", image="bg_uptown_2", width=1, height=1, fadetime=2)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Semua Reunion sudah kutangkap. Sama sekali tidak ada yang tahu perintah pastinya, mereka baru saja bilang——
+[name="Hoshiguma"]  ……
+[name="Hoshiguma"]  Ch'en Tua? Kau sedang melihat apa, sampai begitu terpaku.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Apakah tempat ini dulu Jalan Daxue?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Hm? Iya. Belakangan namanya diganti.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ……Sepertinya ini rumahku.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7,block=true)]
+[Image(image="avg_5_4_door",x=20, y=0)]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[ImageTween(xFrom=20, yFrom=0, xTo=0, yTo=0, duration=15, block=false)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Bukankah apartemenmu ada di Taipu?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Ini kediaman keluarga ayah kandungku, sepertinya sudah direnovasi. Sudah begitu lama berlalu, aku bahkan tidak bisa mengenalinya.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Kau tinggal di sini sebelum pergi belajar ke Victoria?
+[name="Hoshiguma"]  Meski sudah lama kudengar kau dan Tuan Wei sama-sama berasal dari bangsawan Yan, tapi, rumah ini memang benar-benar besar.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Bangsawan? Mereka iya, aku bukan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Tapi kediamanmu terpampang di sini……harus kusebut apa?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Hmph, Kediaman Chen……
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7,block=true)]
+[Image]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Masuklah.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Hah?
+[Dialog]
+[Character]
+[Character(name="char_010_chen_1#1")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.4)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Hei, hei, bukankah ini pintu rumahmu sendiri, kau membelahnya begitu saja?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Aku tidak membawa kunci. Reunion juga baru saja membuat lubang di dinding samping, mungkin saja mereka menyebabkan kerusakan yang tak terduga.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Kau bilang begitu——sudahlah, anggap saja begitu.
+[Dialog]
+[Blocker(a=1,fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Background(screenadapt="coverall", image="bg_home",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Tidak usah melepas sepatu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Ini benar-benar boleh? Ch'en Tua, jawab dengan serius, apakah kau agak membenci ayahmu?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Dia tidak pantas menjadi ayahku.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Baiklah.
+[name="Hoshiguma"]  Kalau aku tidak salah ingat, setelah kau lulus dari Victoria, begitu kembali ke Lungmen kau langsung masuk LGD.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Waktu itu aku tinggal di asrama.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Jadi kau tidak pernah sekalipun kembali ke sini.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Aku tidak punya sedikit pun kerinduan pada tempat ini.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Biasanya orang yang berkata begitu, di dalam hatinya justru menyimpan banyak hal.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Apakah kau punya petunjuk soal target bernilai tinggi itu?
+[name="Hoshiguma"]  Ch'en Tua?
+[Dialog]
+[Character(name="char_010_chen_1#1")]
+[Delay(time=2)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  ……
+[name="Hoshiguma"]  Tenggelam lagi dalam duniamu sendiri.
+[name="Hoshiguma"]  Ch'en Tua, aku menunggumu di pintu, panggil aku saat kau pergi.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Background]
+[Blocker(a=0, fadetime=1, block=true)]
+Mainan harus diletakkan dengan rapi.
+Tidak boleh keluar dari rumah.
+Berbicara dengan orang lain harus dengan izin.
+Sebelum mendapat persetujuan, tidak boleh menatap mata orang dewasa.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Background(screenadapt="coverall", image="bg_home",screenadapt="coverall")]
+[Character]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ……
+[name="Ch'en"]  Ternyata selama ini selalu dibersihkan.
+[name="Ch'en"]  Hmph, selalu mengosongkan kamar ini untukku, sungguh pemurah, atau mereka menganggapku pembawa sial?
+[name="Ch'en"]  Tunggu, foto, iya, foto……
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Background]
+[stopmusic(fadetime=1)]
+[Blocker(a=0, fadetime=1, block=true)]
+Kau tidak akan mendapatkan cintaku, sedikit pun tidak.
+Maafkan aku, sangat maaf, tapi aku tidak tahan padamu, hanya dengan melihatmu saja, aku membencimu sampai ingin mencakar lenganku sendiri.
+Kalian semua membuatku tidak tahan. Aku terlalu egois, aku memang tidak bisa bertahan lagi.
+Kalian akan mengerti, suatu hari nanti. Bencilah kalau mau membenci. Aku membencimu, kau juga membenciku. Itulah yang terbaik.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=1)]
+[Image(image="avg_5_photo", tiled=true, fadetime=0, block=false)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[CameraEffect(effect="Grayscale", fadetime=18, amount=0, block=false)]
+[name="Ch'en"]  Di sini.
+[name="Ch'en"]  Kupikir sudah hilang, foto sedini ini……
+[name="Ch'en"]  Tidak benar……mungkinkah mereka sedang mencari ini?
+[name="Ch'en"]  Ada apa ini, sebenarnya apa yang dilakukan Reunion? Mungkinkah otakmu juga bermasalah?
+[name="Ch'en"]  Aku pasti akan membantumu, tapi apa yang kau pikirkan? Kenapa sekarang, kenapa di sini?
+[name="Ch'en"]  Heh……benar juga. Kau tidak akan menjawabku.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Image]
+[Background(screenadapt="coverall", image="bg_uptown_2", width=1, height=1)]
+[Character]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Ah, akhirnya kau keluar.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Ayo pergi.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Sudah dapat petunjuk? Mau main bola benang sebentar lagi atau tidak?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Kau masih sempat bercanda.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Kurasa suasana hatimu sedikit lebih baik dari tadi.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Seperti katamu, mungkin aku sudah punya sedikit petunjuk.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Oh ya, menurut laporan, Reunion di sekitar sini memang sudah tercerai-berai, polisi yang sudah ditugaskan sedang mengusir mereka.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Bagus. Jalan kita jadi lebih lancar, dan kita juga semakin dekat dengan target.
+[name="Ch'en"]  Warga LGD sekalian, bentuk barisan dan berangkat! Mari kita rebut kembali Lungmen!
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

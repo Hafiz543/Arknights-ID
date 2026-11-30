@@ -1,0 +1,230 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[Background(image="bg_rooftop", width=1, height=1,screenadapt="coverall",  fadetime=1)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6, crossfade=3, delay=0.5)]
+[name=""]   04:45 A.M. Cuaca/Cerah
+[name=""]   Lungmen Kota Atas, reruntuhan atap gedung LGD
+[Delay(time=1)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Wei Yenwu"]  Inspektur Ch'en, Nona Amiya di sampingmu itu, bisakah dia mendengar suaraku?
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]  Bisa, Tuan Wei.
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=1)]
+[name="Wei Yenwu"]  Baguslah.
+[name="Wei Yenwu"]  Maaf, pemimpin Rhodes Island. Aku bisa mempertaruhkan LGD untuk masuk jauh ke wilayah musuh, tapi aku tidak bisa mempertaruhkan lebih banyak pemain untuk ikut dalam permainan ini.
+[Decision(options="Yang dimaksud pemain yang lebih banyak itu siapa?;……Apa maksudmu?;Situasinya sudah cukup kacau.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=1)]
+[name="Wei Yenwu"]  Dr.{@nickname}—
+[name="Wei Yenwu"]  Ada sebuah jaring raksasa tak kasatmata yang rumit dan saling terkait, menutupi seluruh daratan.
+[name="Wei Yenwu"]  Tidak ada satu pun kota yang bisa melepaskan diri dari daratan ini dan menjaga dirinya sendiri di tengah intrik dan konspirasi, apalagi tempat ini yang terjepit di antara beberapa raksasa.
+[name="Wei Yenwu"]  Mungkin kau sudah menyadarinya, mungkin juga belum. Tapi setidaknya, akulah orang yang harus mempertimbangkan masalah-masalah ini.
+[Character(name="char_empty",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  Kalau Tuan Wei ingin tugas ini berjalan lebih lancar, seharusnya Anda berbagi informasi dengan kami sejak awal.
+[name="Amiya"]  Setidaknya hal-hal yang diperlukan itu, aku berhak tahu.
+[Character(name="char_empty",name2="char_002_amiya_1#7",focus=1)]
+[name="Wei Yenwu"]  Sekali lagi aku minta maaf, Nona Amiya. Posisiku memaksaku untuk tidak bisa mengungkapkan seluruh informasi.
+[name="Wei Yenwu"]  Kalau kau berada di posisiku, kau juga akan membuat pilihan yang sama.
+[name="Wei Yenwu"]  Operasi di reruntuhan Chernobog memang tidak sepenuhnya berhasil, tapi setidaknya kalian sudah meraih hasil yang sepadan.
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]  Kau menyuruh kami menarik perhatian Reunion.
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=1)]
+[name="Wei Yenwu"]  Salah, LGD Lungmen sejak awal juga bersama kalian.
+[Decision(options="Kau memanfaatkan kami semua sebagai umpan.", values="1")]
+[Predicate(references="1")]
+[name="Wei Yenwu"]  Oh?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[CharacterCutin(widgetID="1",block=true)]
+[Dialog]
+[Background]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[name="Kal'tsit"]  Semua ini sudah sejak lama dirancangnya.
+[name="Kal'tsit"]  Semakin lama, semakin dalam penyusupannya, dia harus bertindak tegas dan cepat.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Background(image="bg_rooftop", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Decision(options="Di saat yang paling krusial, di saat Reunion paling gelisah—", values="1")]
+[Predicate(references="1")]
+[Decision(options="Biarkan Rhodes Island menarik perhatian mereka.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[name="Kal'tsit"]  Sekalian membuat Reunion mengira LGD sendirian di luar—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Background(image="bg_rooftop", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Decision(options="—Membuat pemimpin mereka mengira bagian dalam Lungmen kosong.", values="1")]
+[Predicate(references="1")]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]  Ha, bagus sekali, Dr.{@nickname}! Tuan, kau tentu butuh kami menahan Reunion, semakin banyak semakin baik, kan?
+[name="Blaze"]  Melihat Lungmen dalam keadaan seperti ini, Reunion yang bersembunyi pasti merasa mereka punya kesempatan.
+[name="Blaze"]  Reunion yang keluar berbondong-bondong dari tempat persembunyiannya, yang menunggu mereka, ckck, ternyata pasukan elit Lungmen yang entah dari mana didatangkan.
+[name="Blaze"]  Sejak kapan Lungmen mulai menyembunyikan kekuatannya? Apakah sejak hari insiden Chernobog terjadi, kau sudah menyiapkan semua ini?
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=1)]  
+[name="Wei Yenwu"]  Lungmen menjamin keselamatan kalian, dan juga mendorong kalian kembali ke posisi di mana kalian bisa menunjukkan nilai kalian.
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]  Kau meninggalkan Amiya di kota yang hancur, membiarkan begitu banyak orang Reunion mengepung Rhodes Island kami, apakah itu juga yang kau sebut posisi ini?
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=1)]  
+[name="Wei Yenwu"]  Aku hanya berharap Rhodes Island bisa memahami situasi sulit yang harus kita hadapi bersama.
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]  Nona Blaze, Dr.{@nickname}, tidak perlu.
+[name="Amiya"]  Nona Swire bersama kami mengusir pasukan pengejar Reunion, Lungmen tidak meninggalkan kami.
+[name="Amiya"]  (Kita tidak punya bukti.)
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]  Tch.
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=1)]
+[name="Wei Yenwu"]  Kontrak kita masih berlaku. Apa pun yang terjadi di tengah jalan, hanya hasil yang bisa memuaskanku.
+[name="Wei Yenwu"]  Apa pun yang terjadi di tengah jalan.
+[name="Wei Yenwu"]  Dr.{@nickname} dari Rhodes Island, terakhir kali kita bertemu, aku menyampaikan maksud yang sama dengan cara yang sama.
+[name="Wei Yenwu"]  Pilihanmu tidak banyak. Tapi setidaknya kau bisa memilih cara untuk memusnahkan musuh.
+[Decision(options="Aku tidak percaya padamu dan omong kosongmu.;……;Tidak ada orang yang setelah ditipu masih bisa tersenyum ramah.", values="1;2;3")]
+[Predicate(references="1")]
+[name="Wei Yenwu"]  Itu tentu saja bagus.
+[name="Wei Yenwu"]  Kita semua harus tetap waspada, saat musuh besar ada di depan, tidak boleh ada yang lengah.
+[name="Wei Yenwu"]  Kewaspadaanmu bisa membantumu menghindari jebakan.
+[name="Wei Yenwu"]  Dengarkan aku, Dr.{@nickname}—
+[name="Wei Yenwu"]  —Meski kita belum menjadi teman, setidaknya kita belum menjadi musuh.
+[Predicate(references="2")]
+[name="Wei Yenwu"]  Menjawab dengan diam, ya.
+[name="Wei Yenwu"]  Penilaian yang bagus. Kau menyembunyikan kelemahanmu, dan juga memanfaatkan kelebihanmu.
+[name="Wei Yenwu"]  Rhodes Island adalah mitra yang kuat, hal itu sudah kuakui dalam insiden kali ini.
+[name="Wei Yenwu"]  Dengan syarat, kita memang masih dalam hubungan kemitraan, bukan Terinfeksi ilegal dengan pihak berwenang setempat.
+[Predicate(references="3")]
+[name="Wei Yenwu"]  Aku tidak berniat menipu siapa pun.
+[name="Wei Yenwu"]  Ah, secara hasil objektif, mungkin aku memang menipu Reunion.
+[name="Wei Yenwu"]  Tapi semua ini tidak bisa dibuktikan. Reunion mungkin juga memegang kelemahan kita.
+[name="Wei Yenwu"]  Kita hanya bisa memadamkan mereka sebelum mereka punya cukup kemampuan untuk memahami strategi kita.
+[name="Wei Yenwu"]  Apakah tujuan ini bisa memberimu sedikit motivasi?
+[Predicate]
+[name="Wei Yenwu"]  Nona Amiya, Doctor {@nickname}, kerja sama kalian dengan Lungmen belum berakhir.
+[name="Wei Yenwu"]  Tanduk serangan balasan sudah dibunyikan, Reunion akan menyaksikan kebesaran, kecerdikan, dan persatuan Lungmen.
+[name="Wei Yenwu"]  Kalau memungkinkan, aku juga ingin melihat profesionalisme, keberanian, dan kegagahan Rhodes Island.
+[name="Wei Yenwu"]  Seperempat jam lagi, Inspektur Ch'en akan terus bekerja sama dengan kalian dalam pertempuran.
+[Character(name="char_empty",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  Tuan Wei, jangan lupakan apa yang sudah Anda katakan.
+[name="Amiya"]  Rhodes Island tidak akan lupa.
+[Character(name="char_empty",name2="char_002_amiya_1#7",focus=1)]
+[name="Wei Yenwu"]  Tentu saja.
+[Dialog]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Blaze, Dr.{@nickname}, ayo pergi.
+[name="Amiya"]  Ah, ya, Inspektur Ch'en, bagaimana dengan Inspektur Hoshiguma? Kenapa aku tidak melihatnya di sini, dia… baik-baik saja, kan?
+[Character(name="char_002_amiya_1#1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Hoshiguma memang terluka sedikit, tapi tidak ada masalah besar.
+[Character(name="char_002_amiya_1#2",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]  Begitu ya… Aku mengerti.
+[name="Amiya"]  Inspektur Ch'en, Rhodes Island juga bisa membantu memeriksa lukamu, melakukan penanganan darurat.
+[Character(name="char_002_amiya_1#2",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Tidak perlu.
+[Character(name="char_002_amiya_1#2",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]  Tidak perlu sungkan, pemeriksaan medis Rhodes Island sepenuhnya rahasia.
+[Character(name="char_002_amiya_1#1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Aku tangani sendiri saja secara sederhana.
+[Character(name="char_002_amiya_1#1",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]  Hmm… Aku tidak akan memaksa Inspektur Ch'en, kalau kau memang bersikeras begitu.
+[name="Amiya"]  Kalau begitu, Inspektur Ch'en, sampai jumpa nanti.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ……
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="bg_lungmen_o", width=1, height=1, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=true)]
+[name=""]   05:00 A.M. Cuaca/Cerah
+[name=""]   Lungmen Kota Atas, Kantor Kepala Eksekutif
+[Dialog]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_308_swire_1#5", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Swire"]  Tuan Wei, apakah di tempatmu semuanya lancar?
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Tentu saja, kalau tidak, aku tidak akan punya kesempatan untuk berbincang santai dengan kalian di sini.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Swire"]  Mereka setuju untuk menunda langkah tindakan mereka?
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Tentu, tapi ada batas waktu.
+[name="Wei Yenwu"]  Hari ini, besok. Dua hari lagi, kalau Reunion masih mengamuk di Lungmen, kalian tahu apa akibatnya.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Swire"]  Hanya dua hari?! Terlalu singkat, aku tidak mungkin—
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Dua kali pergantian pagi dan senja sudah bisa dibilang kelonggaran. Sebagai perbandingan, waktu yang kuberikan kepada kalian hanya satu hari.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Swire"]  Satu hari?
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Aku ingin kalian menyelesaikan semua hal dalam satu hari.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Swire"]  Tuan Wei, kalau ada bantuan mereka, bukankah kita bisa menyelesaikan Reunion dalam beberapa jam dan mengurangi kerugian secara menyeluruh?
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Itu tidak penting. Masalah Lungmen, Lungmen sendiri seharusnya bisa menyelesaikannya sekali dan untuk selamanya, itulah tujuan utama kita.
+[name="Wei Yenwu"]  Inilah yang harus kita perlihatkan kepada mereka. Jadi, semuanya, mulailah.
+[name="Wei Yenwu"]  Pergilah, Inspektur Ch'en, sudah saatnya membuat Reunion memahami cara Lungmen menyambut tamu.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_010_chen_1#1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Ch'en"]  Mengerti.
+[name="Ch'en"]  Tuan Wei, aku punya satu pertanyaan. Meskipun kau sekarang tidak bisa memberikan jawaban, aku berharap setelah semua ini berlalu, kau bisa memberiku sebuah dugaan yang masuk akal.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Kau boleh bertanya.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Ch'en"]  Ini jelas serangan besar-besaran Reunion, lalu kenapa pemimpin mereka, Talulah, tidak muncul di Lungmen?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_2005_weiyw_1",fadetime=1,block=true)]
+[name="Wei Yenwu"]  Hmm…
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Wenyue"]  Bukankah semuanya berjalan sangat lancar, kenapa kau di sini bermuram durja?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Pihak Ursus masih belum memberikan tanggapan apa pun?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Wenyue"]  Masih belum ada.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Masih belum bisa menghubungi Ketua Witte?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Wenyue"]  Sayangnya, utusan sampai sekarang belum berhasil bertemu dengannya.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Sepertinya seluruh Kekaisaran Ursus juga diselimuti kabut keraguan.
+[name="Wei Yenwu"]  Wenyue, aku punya firasat. Semua ini mungkin baru permulaan.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Wenyue"]  Terakhir kali kau berkata begitu, sudah bertahun-tahun yang lalu.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Kapan itu? Aku sudah sepenuhnya lupa alasan aku mengatakannya.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Wenyue"]  Waktu itu kita baru saja bertemu belum lama. Apakah kau mau bilang, kau sudah melupakan semua masa lalu di antara kita?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Tidak, tidak mungkin. Mana berani aku. Hanya saja, selain hal bertemu denganmu, hal-hal lain sudah tidak kuingat dengan jelas.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Wenyue"]  Lihat betapa lancarnya mulutmu. Sayangnya, hal ini tidak bisa kau lupakan.
+[name="Wenyue"]  Bagaimanapun kau sendiri yang berkata kepadaku, kalau dua puluh tahun lalu kita kalah, kota ini akan berganti nama, menjadi catatan kaki lain dalam sejarah penaklukan Ursus.
+[name="Wenyue"]  Kalau kita kalah, yang duduk di posisimu sekarang bukan kau, melainkan dia.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ……
+[name="Wei Yenwu"]  Adipati Koschei.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Wenyue"]  Ah, Talulah kecil yang malang, bisakah kau bilang tidak ada bayangannya dalam diri Talulah?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Tapi dia sudah mati.
+[name="Wei Yenwu"]  Dibunuh oleh Talulah dengan tangannya sendiri.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="avg_ep05",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=false)]
+[delay(time=5)]
+[Image(fadetime=2)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

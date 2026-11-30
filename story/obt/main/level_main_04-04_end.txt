@@ -1,0 +1,95 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Ha, ha…… Sial……
+[Character(name="char_259_Jessica_1")]
+[name="Jessica"]   Akhirnya…… selesai……
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   ……
+[name="Meteorite"]   ……Tidak, belum.
+[Character(name="char_259_Jessica_1")]
+[name="Jessica"]   Debu yang melayang turun dari udara itu…… ada apa?
+[Dialog]
+[Character]
+[Delay(time=1)]
+[name="Anggota Reunion"]   Ugh, ugh……
+[name="Anggota Reunion"]   Uh, uaaah!
+[name="Anggota Reunion"]   Sakit…… sakit sekali……
+[name="Anggota Reunion"]   Aaah…… aaah! Gatal, gatal!!
+[name="Anggota Reunion"]   Aaah?!!
+[name="Anggota Reunion"]   Rho…… Rhodes Island!
+[name="Anggota Reunion"]   Musuh…… musuh!!
+[Character(name="char_259_Jessica_1#3")]
+[name="Jessica"]   A-apa……! Bagaimana……
+[name="Jessica"]   Anggota Reunion yang baru saja dijatuhkan berdiri lagi——?
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Kenapa? Sudah tidak sanggup?
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Cahaya itu, dari tongkat sihir orang itu……?
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Aku bahkan belum bergerak, lho.
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   Lagipula…… masih ada lebih banyak bala bantuan musuh……
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Sial……!
+[name="Meteorite"]   Sekarang, hanya bisa mengandalkan satu anak panah busur ini untuk menjatuhkan pemimpin musuh……!
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   Tidak.
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Haha…… dalam situasi seperti ini, kalian masih sempat berdiskusi?
+[name="Mephisto"]   Sungguh percaya diri.
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Heh, biar anak panah ini mengajarimu……
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   Tidak, Meteorite. Jangan.
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Tch……! Kenapa!
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   Cepat mundur.
+[name="Frostleaf"]   Aku merasakannya……
+[name="Frostleaf"]   Mereka. Mereka datang.
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Hm? Tidak menembak?
+[name="Mephisto"]   Sayang sekali.
+[name="Mephisto"]   Setelah ini, kalian tidak akan punya kesempatan lagi, lho.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   Dia mau mundur? Tapi——
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Meteorite! Tembak gedung berbahaya di sisi barat, cepat! Setidaknya bisa mengalihkan perhatian musuh!
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   ……Hanya bisa begitu! Tidak masalah!
+[PlaySound(key="$d_gen_explo_n")]
+[CameraShake(duration=1, xstrength=10, ystrength=8, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=0.7, r=0.93, g=0.7, b=0.2, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1", focus=1)]
+[name="Frostleaf"]   Jessica, lari.
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1#3", focus=2)]
+[name="Jessica"]   Eh?
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1#3", focus=1)]
+[name="Frostleaf"]   ……Para Yeti datang.
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1#5", focus=2)]
+[name="Jessica"]   Tunggu……
+[name="Jessica"]   Di-dingin sekali……
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1#5", focus=1)]
+[name="Frostleaf"]   ………………Pergi.
+[name="Frostleaf"]   Segera.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   ……Jessica.
+[name="Meteorite"]   Dia benar.
+[name="Meteorite"]   Cepat kita pergi……!
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Amiya, bisa kau dengar?
+[name="Frostleaf"]   Halo, halo.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   Cepat pergi! Aku yang melindungi kalian!
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Dengar baik-baik, Amiya.
+[name="Frostleaf"]   ——Jangan datang.
+[name="Frostleaf"]   Kota satelit yang hancur ini adalah——
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

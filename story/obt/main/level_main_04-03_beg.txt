@@ -1,0 +1,92 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_ri_1", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   Mengerti.
+[name="Kal'tsit"]   Baik, tetap berhubungan. Begitu kau mencium baunya, segera beri tahu aku.
+[name="Kal'tsit"]   Tekan saja tombol ketiga. Ya.
+[name="Kal'tsit"]   ——Hm? Dr.{@nickname}?
+[name="Kal'tsit"]   Di mana Amiya?
+[Character(name="char_003_kalts_1", focus=-1)]
+[Decision(options="Amiya pergi ke daerah kumuh.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   ——Kau membiarkannya pergi sendirian.
+[name="Kal'tsit"]   ……Sudahlah, setidaknya ada yang melindunginya.
+[name="Kal'tsit"]   Kalau kau ikut, kemungkinan besar kau hanya akan menjadi beban. Kali ini aku tidak akan menyalahkanmu.
+[name="Kal'tsit"]   Kau juga kembali sendirian?
+[name="Kal'tsit"]   Oh, Penguin Logistics.
+[name="Kal'tsit"]   Kau juga harus lebih memperhatikan keselamatanmu sendiri. Kita tidak selalu bisa menyewa pemandu lokal yang bisa diandalkan.
+[name="Kal'tsit"]   Dr.{@nickname}——
+[name="Kal'tsit"]   Amiya tidak akan tinggal lama di Lungmen, lagipula setelah ini masih ada misi.
+[name="Kal'tsit"]   Kau akan menghadapinya sekali lagi.
+[name="Kal'tsit"]   ——Kalau aku jadi kau, aku akan mengatakan hal yang waktu itu tidak sempat kau katakan.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_lungmen_m", fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Delay(time=0.6)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ah, Doctor?
+[name="Amiya"]   Kau sudah menungguku selama ini……
+[name="Amiya"]   Maaf, sudah membuatmu menunggu lama.
+[name="Amiya"]   Hm? Ekspresiku berbeda dari saat aku pergi?
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   ……
+[name="Amiya"]   Ada beberapa hal yang terjadi.
+[name="Amiya"]   Kurasa……
+[name="Amiya"]   Mungkin Kepala Ch'en, dia juga punya pemikirannya sendiri.
+[name="Amiya"]   Meski ucapannya kasar, meski dia melakukan hal yang sulit kuterima……
+[name="Amiya"]   Tapi mungkin……jarak di antara kami tidak sebesar itu.
+[name="Amiya"]   Dia punya tanggung jawabnya.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   ……Ah……ternyata begitu.
+[name="Amiya"]   Dia juga menanggung banyak hal, ya.
+[name="Amiya"]   Mungkin aku juga……
+[Character(name="char_002_amiya_1#2", focus=-1)]
+[Decision(options="Amiya, kau juga menanggung banyak hal.;……", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Benarkah……
+[name="Amiya"]   Aku……hanya tidak punya pilihan lain.
+[Character(name="char_002_amiya_1", focus=-1)]
+[Decision(options="Setidaknya kau, Amiya, tetap berpegang pada pilihanmu.;……", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Jika itu sampai menimbulkan hasil seperti itu, dan itu pun disebut berpegang teguh.
+[name="Amiya"]   Doctor tidak perlu……menghiburku seperti ini.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Sebenarnya, aku mengerti.
+[name="Amiya"]   Aku tidak tahu……
+[name="Amiya"]   Aku tidak tahu, sampai hari apa kami berjalan, tanah ini baru akan berubah……
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Tapi, aku mengerti.
+[name="Amiya"]   Aku tidak akan menyerah.
+[name="Amiya"]   Aku akan menanggung segala konsekuensinya, karena……ini pilihanku sendiri.
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Doctor……
+[name="Amiya"]   Akankah kau……tetap di sisiku?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Meski……rasa bersalah ini akan selalu ada……
+[name="Amiya"]   Penyesalan karena tidak bisa menggenggam semua orang, penyesalan karena tidak bisa menyelamatkan teman-teman……
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Tapi aku harus menghadapinya dengan lapang dada.
+[name="Amiya"]   Bersama semua orang di Rhodes Island——
+[Delay(time=0.6)]
+[Dialog]
+[PlaySound(key="$phone")]
+[Delay(time=3)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Hm? Ini komunikasi dari Dokter Kal'tsit……
+[name="Amiya"]   Dokter Kal'tsit? Ada apa?
+[Character(fadetime=0)]
+[name="Kal'tsit"]   Amiya, beberapa tim pengintai mengirim pesan.
+[name="Kal'tsit"]   Situasinya menjadi cukup mendesak.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Baik, aku segera datang.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

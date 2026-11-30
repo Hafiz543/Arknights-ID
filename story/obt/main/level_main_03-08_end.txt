@@ -1,0 +1,133 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十关（后）
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[name="Ch'en"]   Amiya.
+[name="Ch'en"]   ——
+[name="Ch'en"]   Semuanya sudah berakhir.
+[name="Amiya"]   ……   
+[dialog]
+[Image(image="bg_0_coma", fadetime=1, screenadapt="coverall")]
+[Delay(time=1.3)]
+[name="Ch'en"]   Manusia selalu melampaui perkiraan.
+[name="Ch'en"]   Para Terinfeksi bahkan lebih lagi.
+[name="Ch'en"]   Kekuatan membuat orang gila, hasrat membuat orang jatuh.
+[name="Ch'en"]   Seperti kanker, sedikit demi sedikit menggerogoti semua hal yang indah.
+[name="Amiya"]   ……
+[dialog]
+[Delay(time=1)]
+[name="Ch'en"]   Bagi dirimu, topeng ini tidak ada artinya sama sekali.
+[name="Amiya"]   Aku rasa……
+[Background(screenadapt="coverall", image="bg_wild_a", width=1, height=1, fadetime=2, block=false)]
+[name="Ch'en"]   Kalau kau ingin menyimpannya, simpanlah.
+[name="Ch'en"]   Suatu hari nanti, topeng-topeng seperti ini akan memenuhi kamarmu.
+[name="Ch'en"]   Semua orang harus menanggung akibat dari pilihan mereka. Terinfeksi atau bukan, tidak ada bedanya.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1.6, block=true)]
+[Delay(time=0.6)]
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   ——————
+[name="Amiya"]   ——Maaf……
+[name="Amiya"]   Inspektur Ch'en……aku……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Ch'en"]   Dengarkan, Amiya.
+[name="Ch'en"]   Reunion, orang-orang ini, jika mereka bersedia mendengarkan kata-katamu, kau boleh membantu mereka semampumu.
+[name="Ch'en"]   Tapi jika mereka menolak mendengarkan suara apa pun, dan hanya ingin mempersembahkan sisa hidup mereka pada kegilaan……jangan ragu lagi.
+[dialog]
+[Delay(time=0.6)]
+[name="Ch'en"]   ——
+[name="Ch'en"]   Dia juga tidak melakukan kejahatan. Dan ini juga bukan akhir yang jahat.
+[name="Ch'en"]   Hanya karena dia memilih hasil ini saja.
+[name="Ch'en"]   Tidak ada yang berhak menghentikannya, tidak ada yang berhak menyalahkannya.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   Tapi, aku……
+[name="Amiya"]   Aku tidak tahu……selama ini, aku merasa kita punya tanggung jawab untuk membantu orang-orang yang seharusnya dibantu.
+[name="Amiya"]   Tapi, kenapa……akhirnya bisa menjadi seperti ini. Kenapa dia harus menanggung akibat seperti ini sendirian……
+[name="Amiya"]   Apa yang dilakukan Rhodes Island, apakah benar-benar benar?
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Ch'en"]   ——
+[name="Ch'en"]   Sejak terjangkit Oripathy, nasib seseorang tidak lagi berada di tangannya sendiri. 
+[name="Ch'en"]   Mungkin menurut Rhodes Island, orang yang tersesat masih bisa diselamatkan——
+[name="Ch'en"]   Tapi bagiku, bagi LGD, tidak demikian. Mungkin, saat diperlukan, harus……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   ……
+[name="Amiya"]   Aku hanya ingin mengubah keadaan yang tak berujung itu……
+[name="Amiya"]   Meski hanya sedikit, sedikit——
+[name="Amiya"]   Tapi……jika semua ini pada akhirnya hanya bisa berakhir seperti ini, maka aku hanya bisa……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Ch'en"]   Amiya.
+[name="Ch'en"]   ……
+[name="Ch'en"]   Kau goyah?
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   Aku……
+[name="Amiya"]   Aku tidak tahu……
+[name="Amiya"]   Para Terinfeksi entah tenggelam oleh permusuhan, atau berjalan sendiri menuju kehancuran.
+[name="Amiya"]   Tragedi hanya akan terulang lagi dan lagi.
+[name="Amiya"]   Dalam lingkaran kebencian yang pahit ini, selain memusnahkan Oripathy, ada satu cara lain agar para Terinfeksi bisa menemukan kembali harapan.
+[name="Amiya"]   ……Yaitu, memadamkan kebencian pada rantai duri ini.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Ch'en"]   ……Amiya.
+[name="Ch'en"]   Memberi belas kasihan membutuhkan harga yang cukup besar.
+[name="Ch'en"]   Rhodes Island tidak akan pernah menjadi seperti LGD, dan juga tidak bisa melakukan apa yang dilakukan LGD.
+[name="Ch'en"]   Berapa banyak Terinfeksi yang bersedia diterima Rhodes Island, berapa banyak orang yang ingin kalian selamatkan dengan cara yang lembut————itu hanya bisa dilakukan oleh Rhodes Island, atau dengan kata lain————
+[name="Ch'en"]   Hal yang hanya akan dilakukan Rhodes Island.
+[dialog]
+[Delay(time=0.6)]
+[name="Ch'en"]   Tapi, hal seperti itu, aku tidak bisa melakukannya.
+[name="Ch'en"]   LGD————apalagi.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   ……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Ch'en"]   ……Setidaknya, selain rekan senegaranya, ada kau yang akan menyimpan topengnya.
+[name="Ch'en"]   ……Jika topeng-topeng seperti ini memang ditakdirkan memenuhi kamarmu, biarkan saja menumpuk.
+[name="Ch'en"]   Ingat, ini urusanmu, bukan urusan orang lain.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   ……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Ch'en"]   ——"Pemimpin" kecil Rhodes Island.
+[name="Ch'en"]   Jika kau benar-benar sudah siap secara mental untuk memikul semua ini.
+[name="Ch'en"]   Buatlah pilihanmu, dan tanggung akibat dari pilihanmu.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   ……
+[name="Amiya"]   Terima kasih……
+[name="Amiya"]   Kepala Ch'en……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Ch'en"]   ……
+[name="Ch'en"]   Setelah LGD membersihkan tempat kejadian, mereka akan beristirahat, setelah itu, aku akan menghubungi dokter itu.
+[dialog]
+[Character(fadetime=0)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=1)]
+[Delay(time=0.6)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Doctor, ayo kita pergi.
+[dialog]
+[Delay(time=0.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, ease="InOutCubic", block=true)]
+[Character(fadetime=0)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_1504_cqbw")]
+[name="W"]   Tch, sepertinya nasib manusia selalu saling terjalin.
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="W"]   Saling mengikat, saling menghalangi. Bahkan pemain catur terbaik pun bisa dikalahkan oleh kejadian tak terduga.
+[name="W"]   Sudahlah, tidak buruk juga.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Image(image="avg_ep03",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[name="W"]   Setidaknya, hal-hal setelah ini……masih layak dinantikan, hehe.
+[Dialog]
+[delay(time=1.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Character(fadetime=1.5)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

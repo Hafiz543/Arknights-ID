@@ -1,0 +1,93 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=2)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1",fadetime=0.3,block=true)]
+[Dialog]
+[name="Amiya"]   Kita sudah sampai.
+[name="Amiya"]   ……Tempat yang benar-benar suram.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Bagaimana dengan kanal diplomatik?
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Tidak ada kabar.
+[name="Hoshiguma"]   Sepertinya tempat ini sudah ditinggalkan Ursus.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Kota mati…… ya.
+[name="Ch'en"]   Jika tempat ini sudah menjadi sarang Reunion, bagi Lungmen situasinya akan semakin sulit ditangani.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Terlalu dekat dengan Lungmen.
+[name="Hoshiguma"]   Jika pergerakan Skullshatterer diperintahkan dari sini, membiarkannya begitu saja memang akan berakibat tak terbayangkan.
+[name="Hoshiguma"]   Hanya saja, apa sebenarnya yang terjadi dengan distrik Chernobog ini?
+[name="Hoshiguma"]   Setelah diterjang Catastrophe, mustahil kota ini bergerak sejauh ini.
+[name="Hoshiguma"]   Kenapa kota ini bisa muncul di sini?
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Dari analisis data pengamatan…… tempat ini terkena dampak sisa Catastrophe.
+[name="Amiya"]   Distrik ini dihancurkan Catastrophe setelah bergerak ke sini.
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=1)]
+[name="Hoshiguma"]   Ha. Ternyata Rhodes Island punya beberapa utusan Catastrophe yang cukup hebat.
+[name="Hoshiguma"]   Bersikap hati-hati adalah pilihan yang tepat.
+[name="Hoshiguma"]   Sepanjang jalan ada penyergapan Reunion yang tersebar……
+[name="Hoshiguma"]   Mereka benar-benar seperti binatang pemakan bangkai yang bercokol di atas kota mati ini.
+[name="Hoshiguma"]   Sungguh membuatku agak tidak nyaman.
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Aku sudah mengonfirmasi koordinatnya, Rhodes Island masih harus terus masuk lebih dalam——
+[name="Amiya"]   Tapi dengan medan seperti ini, menurutku tidak cocok bagi seluruh pasukan untuk bergerak bersama.
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=1)]
+[name="Hoshiguma"]   Selanjutnya adalah zona pertumbuhan Originium, kan?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[name="Talulah"]   ————
+[name="Talulah"]   (Ternyata kau.)
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_010_chen_1#3", name2="char_136_hsguma", focus=2)]
+[name="Hoshiguma"]   Ch'en tua, menurutmu——
+[Character(name="char_010_chen_1#3", name2="char_136_hsguma", focus=2)]
+[name="Ch'en"]   ……
+[Character(name="char_010_chen_1#3", name2="char_136_hsguma", focus=2)]
+[name="Hoshiguma"]   Ch'en tua?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Character(name="char_010_chen_1#3", fadetime=1, block=true)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[name="Ch'en"]   Bagaimana bisa——
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   ——!
+[name="Hoshiguma"]   Ch'en tua, kau mau ke mana!
+[name="Hoshiguma"]   Sial, larinya cepat sekali! Apakah itu——
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ……Aku juga tidak sempat melihatnya dengan jelas!
+[name="Amiya"]   Tapi aku merasa sosok itu memang……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Kita harus mengejarnya——
+[CameraShake(duration=1, xstrength=8, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]   ——
+[name="Anggota Reunion"]   Berhenti!
+[Delay(time=0.6)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Berani-beraninya menghadang kami di saat seperti ini……!
+[name="Hoshiguma"]   Orang itu bukan anggota Reunion biasa——
+[name="Hoshiguma"]   Dan lagi…… dari mana muncul begitu banyak makhluk Originium?
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Makhluk Originium itu…… bisa meledak!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Dr.{@nickname}!
+[name="Hoshiguma"]   Suruh semua orang Rhodes Island berhati-hati!!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

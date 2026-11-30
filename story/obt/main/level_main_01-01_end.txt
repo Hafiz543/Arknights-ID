@@ -1,0 +1,105 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第七关（后）
+[name=""]   Waktu tidak diketahui \ Cuaca tidak diketahui \ Visibilitas rendah 
+[name=""]   Chernobog, Lokasi Tim Operasi E0
+[name=""]   Operasi Penyelamatan Dr.{@nickname} Tahap Ketiga 
+[Background(image="bg_cher_1", width=1, height=1, fadetime=1)]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]  Ah!
+[name="Operator Medis"]  Klinik ini……
+[name="Operator Medis"]  Amiya, bukankah kita pernah datang ke tempat ini dulu?
+[Character(name="char_016_medic",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]  ……Memang……
+[name="Amiya"]  Tapi kenapa…… sudah jadi seperti ini?
+[Character(name="char_016_medic",name2="char_002_amiya_1#1",focus=1)]
+[name="Operator Medis"]  Sudah kosong melompong…… Sepertinya, diserang oleh Reunion……
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  ……
+[Character(name="char_002_amiya_1#4",name2="char_013_riop",focus=2)]
+[name="Operator Pengawal"]  Jangan-jangan ini klinik Terinfeksi itu, Azazel?
+[Character(name="char_002_amiya_1#4",name2="char_013_riop",focus=1)]
+[name="Amiya"]  ……Ya.
+[Character(name="char_002_amiya_1#4",name2="char_013_riop",focus=2)]
+[name="Operator Pengawal"]  Padahal mereka menguasai seluruh jaringan informasi bawah tanah Chernobog, tapi tidak mau bekerja sama dengan kita……
+[name="Operator Pengawal"]  Waktu itu, hubungan mereka dengan Reunion juga sangat ambigu……
+[name="Operator Pengawal"]  Setidaknya, kalau saja waktu itu mereka mau berbagi informasi dengan kita, atau sekadar memberi petunjuk……
+[name="Operator Pengawal"]  Mungkin kita bisa meninggalkan tempat ini lebih cepat.
+[name="Operator Pengawal"]  Akhir seperti ini, mereka yang cari sendiri!
+[Character(name="char_002_amiya_1", name2="char_013_riop", focus=1)]
+[name="Amiya"]  Tidak sepenuhnya begitu……
+[Character(name="char_002_amiya_1", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  Amiya, waktu bernegosiasi dengan mereka kau juga ada di sana, kan?
+[name="Operator Pengawal"]  Sikap mereka yang angkuh dan dingin itu, aku benar-benar……
+[Character(name="char_014_riope" )]
+[name="Ace"]  Tidak bisa menyalahkan mereka.
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]  Bos……
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[Image(image="bg_0_ori",x=-100, y=0, xScale=1.2, yScale=1.2, fadetime=1)]
+[ImageTween(xFrom=-100, yFrom=0, xTo=0, yTo=0, xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1.2, yScaleTo=1.2, duration=10, block=false)]
+[name="Ace"]  Terinfeksi memang sulit percaya pada orang lain.
+[name="Ace"]  Setelah mengalami begitu banyak penderitaan, wajar mereka jadi tertutup dan keras kepala.
+[name="Amiya"]  Setidaknya apa yang mereka lakukan…… aku bisa memahaminya, dan aku bersedia memaafkan mereka. Kalau tidak waspada terhadap orang lain, kau akan disakiti orang lain.
+[name="Amiya"]  Lagipula, bahkan sesama Terinfeksi pun tidak bisa saling percaya dengan mudah. Dan tidak semua orang mau mengambil risiko seperti kita……
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Image]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[Background(image="bg_cher_1", width=1, height=1, fadetime=1)]
+[Decision(options="Klinik Terinfeksi?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Ah…… Mereka itu klinik pasar gelap yang hanya mengobati Terinfeksi.
+[name="Amiya"]  Mengingat status sosial Terinfeksi, mustahil bagi mereka untuk menampakkan diri di jalanan.
+[name="Amiya"]  Beberapa Terinfeksi yang tidak mau dilempar ke zona karantina, masih akan tetap tinggal di kota ini, dengan hati-hati menyembunyikan diri mereka, dan bertahan hidup……
+[name="Amiya"]  Azazel adalah tempat yang menyediakan layanan untuk para Terinfeksi itu.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ……Mereka pasti menolak permintaan kerja sama Reunion.
+[name="Amiya"]  Doctor, dulu pernah kubilang padamu, kami mengidap penyakit, kan?
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  ……Penyakit ini, tidak hanya akan membunuh kami, tapi juga memberi kami kekuatan yang berbeda dari orang biasa.
+[name="Amiya"]  Aku bisa mengeluarkan Originium Arts tanpa tongkat sihir, lho.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Namun, penyakit ini, tidak hanya menggerogoti nyawa kami secara fisik……
+[name="Amiya"]  Ia juga membuat kami tidak bisa lagi hidup seperti orang normal. Masyarakat orang normal akan merampas segalanya darimu.
+[name="Amiya"]  Kota Chernobog ini, sudah menjadi simbol dari semua aturan itu.
+[name="Amiya"]  Mengusir Terinfeksi, membasmi Terinfeksi, meremehkan Terinfeksi, menakuti Terinfeksi……
+[Character(name="char_148_nearl_1#2")]
+[name="Nearl"]  ……
+[name="Nearl"]  Akhirnya, berakhir seperti ini.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Tapi, berapa banyak Terinfeksi yang akan punya kesempatan memilih Reunion, atau organisasi Terinfeksi lainnya, atau Rhodes Island?
+[name="Amiya"]  Kebanyakan Terinfeksi, hanya kehilangan segalanya.
+[name="Amiya"]  Klinik ini, mungkin, dulu juga pernah menjadi rumah yang hangat bagi segelintir Terinfeksi terakhir……
+[name="Amiya"]  Oripathy tidak ada obatnya. Setidaknya saat ini, Terinfeksi hanya bisa kehilangan nyawa dalam keputusasaan…… dengan penuh penderitaan.
+[name="Amiya"]  Dan setelah itu jenazah mereka…… juga akan menjadi sumber penularan baru.
+[name="Amiya"]  Kekuatan istimewa yang berbeda dari orang biasa, penyakit menular mengerikan yang pasti membunuh begitu kau tertular——
+[name="Amiya"]  Terinfeksi…… ditakuti oleh kebanyakan orang di tanah ini.
+[name="Amiya"]  ——
+[name="Amiya"]  Hanya dengan dua tiga kalimat seperti ini, Doctor mungkin tidak akan bisa benar-benar merasakannya.
+[name="Amiya"]  Tapi saat kau menghadapi akibat yang ditimbulkan masalah-masalah ini…… kau akan mengerti.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Kau akan mengerti, betapa nyatanya situasi Terinfeksi itu.
+[Character(name="char_002_amiya_1#4", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Organisasi Terinfeksi seperti Rhodes Island yang tidak membeda-bedakan, atau Reunion yang begitu fanatik membela kelompok sendiri dan memusuhi pihak luar, sangat jarang ditemui.
+[name="Dobermann"]  Aku bisa memahami kemarahanmu, tapi aku juga bisa memahami kesulitan klinik kecil itu.
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]  ……Aku mengerti.
+[name="Operator Pengawal"]  Mungkin, mereka memang benar-benar menemui masalah……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Setidaknya sekarang, kemarahan kita, sama seperti masa lalu klinik ini, seharusnya berubah menjadi debu.
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Semua orang di Rhodes Island adalah orang baik. Mungkin akan ada banyak orang yang karena ketakutan dan permusuhan, saling menimbulkan berbagai kesalahpahaman……
+[name="Amiya"]  Tapi selama di Rhodes Island, semua orang pasti bisa menyelesaikan kesalahpahaman.
+[name="Amiya"]  Azazel…… Bukankah Rhodes Island juga semacam Azazel?
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]  ……Amiya……
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Ayo kita pergi, Doctor.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

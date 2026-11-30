@@ -1,0 +1,158 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十七关（前）
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   {@nickname}Doctor……
+[name="Amiya"]   Aku... aku bukan... aku...
+[Background(image="bg_wild_a", width=1, height=1, fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Kabutnya sudah hilang.
+[name="Hoshiguma"]   LGD mengirim komunikasi, mereka menemukan lebih banyak jejak Reunion.
+[name="Hoshiguma"]   Katanya mereka sedang melacak seorang musuh, wanita, berambut putih——
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#4", name2="char_136_hsguma", focus=2)]
+[name="Hoshiguma"]   Amiya, Ch'en Tua mendesakku, memintamu...
+[Dialog(fadetime=0)]
+[Character(name="char_002_amiya_1#4")]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#4", name2="char_136_hsguma", focus=2)]
+[name="Hoshiguma"]   ……
+[name="Hoshiguma"]   ——Wajahmu terlihat tidak baik.
+[Character(name="char_002_amiya_1#4", name2="char_136_hsguma", focus=-1)]
+[Decision(options="Serahkan padaku.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Kalau begitu...
+[name="Hoshiguma"]   Kalau begitu kuserahkan padamu, {@nickname}Doctor.
+[name="Hoshiguma"]   Sebaiknya berangkat dalam lima menit.
+[Dialog]
+[Character(fadetime=0.6)]
+[Delay(time=0.6)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   ……
+[name="Amiya"]   ——{@nickname}Doctor——
+[Character(name="char_002_amiya_1#5", focus=-1)]
+[Decision(options="Apa kau takut?;...Mungkinkah kau tidak menyukai kekuatan ini?;Amiya, tidak perlu menyesal.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Ah...? Aku...
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Doctor... aku tidak takut pada apa pun...
+[name="Amiya"]   Tentu saja, aku takut, takut kehilangan lagi... makanya...
+[name="Amiya"]   Bukan, aku hanya tidak mau...
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Aku... aku tidak tahu...
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Aku tidak tahu apakah pantas mengatakan ini... tapi aku...
+[name="Amiya"]   Kekuatan ini seharusnya tidak hanya... menyakiti orang lain.
+[name="Amiya"]   Aku tidak mau Doctor melihatku, melihatku sedekat ini...
+[name="Amiya"]   ...merenggut nyawa.
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Aku tidak menyesal.
+[name="Amiya"]   Bukan, maksudku...
+[name="Amiya"]   Aku akan menggunakan kekuatanku demi Doctor, apa pun yang dia pikul, aku tidak menyesal telah membunuhnya.
+[name="Amiya"]   Tapi, tentu saja... seharusnya, ada cara yang lebih baik.
+[name="Amiya"]   Karena tidak bisa menemukan cara itu, dia pun mati.
+[name="Amiya"]   Soal itu... aku sangat menyesal.
+[name="Amiya"]   Aku tidak mau...
+[name="Amiya"]   Tidak mau {@Nickname}kau melihatku yang seperti ini.
+[name="Amiya"]   Padahal aku bilang ingin membebaskan para Terinfeksi di tanah ini dari penderitaan...
+[name="Amiya"]   Tapi di saat genting, aku tetap harus berulang kali meyakinkan diriku sendiri untuk merenggut nyawa para Terinfeksi.
+[name="Amiya"]   Aku ini, sungguh terlalu lemah.
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#4", focus=-1)]
+[Decision(options="Amiya, setidaknya kau telah melindungiku.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ——————
+[name="Amiya"]   ...Itu sudah seharusnya kulakukan.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Aku mengerti.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Aku tidak pernah percaya ada sesuatu yang benar-benar sudah ditakdirkan.
+[name="Amiya"]   Hanya saja, apa pun yang terjadi... ke mana pun langkahku membawaku...
+[name="Amiya"]   Aku akan melindungimu, Doctor.
+[name="Amiya"]   Aku berjanji.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2",focus=1)]
+[name="Anggota Reunion"]   Tidak bisa!
+[name="Anggota Reunion"]   Kalian pergi duluan!
+[name="Anggota Reunion"]   Aku harus pergi... harus pergi menyelamatkan Skullshatterer!
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2",focus=2)]
+[name="Anggota Reunion"]   Kau gila?
+[name="Anggota Reunion"]   Itu sama saja menyerahkan diri... kalau mau pergi, kita pergi bersama!
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2",focus=1)]
+[name="Anggota Reunion"]   Baik!
+[name="Anggota Reunion"]   Aku tidak bisa, tidak bisa membiarkannya di belantara ini...
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2",focus=2)]
+[name="Anggota Reunion"]   Kalau begitu, maju!
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Bagaimana bisa——
+[name="Hoshiguma"]   Reunion... berbalik arah?
+[name="Hoshiguma"]   Apa yang mau mereka lakukan——?!
+[Character(name="char_136_hsguma", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   Inspektur Hoshiguma! Cepat mundur!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   LGD, jangan lengah!
+[name="Hoshiguma"]   Bersiaplah menahan serangan mereka!
+[playsound(key="$p_imp_blunt_h", volume=0.7)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Lindungi aku! Lindungi aku!
+[name="Anggota Reunion"]   Wanita itu...
+[name="Anggota Reunion"]   Tidak bisa, kita tidak akan bisa melewati perisai wanita itu!
+[name="Anggota Reunion"]   Cepat! Memutar! Selagi mereka belum sempat bereaksi...
+[name="Anggota Reunion"]   Rebut dulu Skullshatterer, Skullshatterer——
+[name="Anggota Reunion"]   Rebut dia kembali!!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Rhodes Island! Mereka mengalihkan target, hati-hati!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Gawat!
+[name="Amiya"]   Inspektur Hoshiguma! Hati-hati di kananmu!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   ——Hm——?
+[playsound(key="$p_imp_grenade_n", volume=0.7)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_136_hsguma", name2="char_1504_cqbw", focus=2)]
+[name="W"]   Huhu, ditangkis dengan perisai? Menarik——
+[Character(name="char_136_hsguma", name2="char_1504_cqbw", focus=1)]
+[name="Hoshiguma"]   Ledakan? Serangan mendadak Reunion?!
+[Character(name="char_136_hsguma", name2="char_1504_cqbw", focus=2)]
+[name="W"]   Tentu saja bukan cuma serangan mendadak~
+[name="W"]   Tolong diam saja di sini dengan manis, jangan pergi ke belakang, ya?
+[CameraShake(duration=1, xstrength=14, ystrength=20, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.2, block=true)]
+[playsound(key="$p_imp_grenade_n", volume=0.7)]
+[Blocker(a=0, fadetime=0.3, block=false)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Cih——bajingan dari mana ini!
+[name="Hoshiguma"]   Ledakan lagi!
+[name="Hoshiguma"]   Amiya! Aku ditekan tembakan jarak jauh Reunion!
+[name="Hoshiguma"]   Sisa Reunion bergerak cepat ke arah kalian!
+[Character(name="char_1504_cqbw")]
+[name="W"]   Hmm, perisai ini cukup tebal juga.
+[name="W"]   Sepertinya aku sedikit mencari masalah sendiri...
+[name="W"]   Sudahlah, anggap saja aku membantu Reunion sedikit.
+[name="W"]   Tunjukkan hal menarik padaku, ya. Jangan sampai aku terlalu kecewa~
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Itu W, orang dari Chernobog itu!
+[name="Amiya"]   Jangan-jangan Kepala Ch'en dan yang lain berhasil dikelabui olehnya?!
+[name="Amiya"]   Waspada serangan mendadak musuh! Segera bantu Inspektur Hoshiguma!
+[name="Amiya"]   Masih banyak musuh yang bersembunyi di sekitar!
+[name="Amiya"]   Hanya dengan mengungkap keberadaan mereka kita bisa unggul!
+[name="Amiya"]   Doctor! Tolong perintahkan tiap regu untuk menghadapi serangan musuh!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

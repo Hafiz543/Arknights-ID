@@ -1,0 +1,99 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十二关（前）
+[name=""]   Waktu tidak diketahui \ Cuaca tidak diketahui \ Jarak pandang rendah 
+[name=""]   Chernobog — Lokasi Tim Operasi E0
+[name=""]   Operasi Penyelamatan Dr.{@nickname} — Tahap Penarikan Akhir 
+[dialog]
+[Background(image="bg_cher_3", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[stopmusic(fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Sialan!
+[name="Dobermann"]   Padahal kita sudah sampai di pintu keluar!
+[Character(name="char_1504_cqbw#2")]
+[name="???"]  Kalian pikir bisa meninggalkan Chernobog semudah itu……
+[name="???"]  Mimpi siang bolong kalian itu, sudah seharusnya ada yang membangunkannya, kan?
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Alat komunikasi sudah pulih, aku sudah menghubungi tim cadangan yang menjemput kita, mereka sedang bersiap untuk bergabung dengan kita!
+[name="Dobermann"]   Tapi, orang ini……
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]  Hati-hati dengan bahan peledak di tangannya!
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[character(fadetime=0)]
+[Dialog(fadetime=0)]
+[PlaySound(key="$d_sp_ballista",volume=0.7)]
+[Blocker(a=1, r=100, g=100, b=100, fadetime=0.1,block=true)]
+[CameraShake(duration=1, xstrength=3, ystrength=5, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Tapi, aku masih tidak bisa menghubungi tim pengintai!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ——Siapa sebenarnya kau?
+[Dialog]
+[Character]
+[Character(name="char_1504_cqbw",fadetime=1)]
+[Delay(time=1)]
+[name="???"]  Wajar kalau kau tidak mengenalku——
+[name="???"]  Tapi, aku mengenal orang di sampingmu itu.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Reunion……masih mau terus bertarung?
+[Character(name="char_002_amiya_1#7", name2="char_1504_cqbw", focus=2)]
+[name="???"]  Aduh, aduh, jangan begitu.
+[name="???"]  Aku tidak akur dengan si naga betina Talulah itu. Lagipula aku bukan orang yang tugasnya menjaga pintu. Menyelesaikan pekerjaanku sendiri lalu bergegas ke sini itu melelahkan, tahu!
+[name="???"]  Demi hubungan yang baik, bagaimana kalau kita saling bertukar nama?
+[name="???"]  Kau bisa memanggilku——W.
+[name="W"]  Untuk bertemu orang di sampingmu itu, aku sudah menunggu di sini lama sekali.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ——Doctor?
+[Character(name="char_002_amiya_1#7", name2="char_1504_cqbw", focus=2)]
+[name="W"]  Dr.{@Nickname}……
+[name="W"]  Ada beberapa pertanyaan yang ingin kutanyakan pada {@Nickname}, bolehkah kalian menyerahkan dia……langsung padaku?
+[stopmusic(fadetime=1)]
+[Character(name="char_148_nearl_1#1")]
+[name="Nearl"]  Kau sedang membuang-buang waktumu sendiri.
+[Character(name="char_148_nearl_1#8", name2="char_1504_cqbw", focus=2)]
+[name="W"]  ——Jangan buru-buru. Aku juga punya informasi yang mungkin menarik bagi kalian.
+[name="W"]  Sebenarnya, kami baru saja bertemu beberapa orang yang gerakannya sangat cekatan……penampilannya mirip dengan kalian.
+[name="W"]  Meski mereka menyamar, itu hanya cukup untuk menipu orang Ursus, trik kecil seperti itu tidak akan bisa mengelabuiku~
+[Character(name="char_002_amiya_1#2", name2="char_1504_cqbw", focus=1)]
+[name="Amiya"]  Tim pengintai……?
+[name="Amiya"]  Syukurlah……mereka selamat tanpa——
+[Character(name="char_002_amiya_1#2", name2="char_1504_cqbw", focus=2)]
+[name="W"]  Kelinci kecil, kaulah yang mengatur mereka, kan?
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  ?!
+[Character(name="char_002_amiya_1#1", name2="char_1504_cqbw", focus=2)]
+[name="W"]  Aku sangat penasaran, sebenarnya kau punya sihir apa……sampai mereka semua rela mati untukmu tanpa ragu, tanpa ada nilainya?
+[Character(name="char_002_amiya_1#7", name2="char_1504_cqbw", focus=1)]
+[name="Amiya"]  Apa……apa maksudmu?
+[Character(name="char_1504_cqbw")]
+[name="W"]  Betul, mereka——tidak satu pun dari mereka yang bisa pulang bersamamu.
+[name="W"]  Kau ini……
+[name="W"]  Apakah kau benar-benar……pantas menerima pengorbanan orang lain?
+[PlayMusic(intro="$m_bat_game02_intro", key="$m_bat_game02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ————
+[Decision(options="Abaikan dia, pintu keluar ada di depan!;Amiya……;Apa gunanya perbuatanmu itu, W?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1504_cqbw")]
+[name="W"]  Belum giliranmu.
+[name="W"]  Amiya……
+[name="W"]  ————Kau. Marah?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ……Kau tidak seharusnya mengatakan hal seperti itu.
+[Character(name="char_1504_cqbw")]
+[name="W"]  Bagus, bagus……memang seharusnya begitu.
+[name="W"]  Ayo.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  W dari Reunion, kau tidak seharusnya mengatakan hal seperti itu!
+[name="Amiya"]  Setiap nyawa manusia, punya nilainya……
+[name="Amiya"]  Ini bukan sesuatu yang bisa kau nodai!
+[name="Amiya"]  Doctor!!
+[Decision(options="Rhodes Island, bersiap bertempur!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1504_cqbw")]
+[name="W"]  Hmph……
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

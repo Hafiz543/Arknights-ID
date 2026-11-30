@@ -1,0 +1,187 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[Background(image="bg_emporium", width=1, height=1,screenadapt="coverall",  fadetime=1)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Character(name="char_010_chen_1#2",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Ch'en"]  Tim medis, Pintu Keluar 12 di sisi selatan Plaza Dagu yang lama, satu orang terluka, identitasnya Inspektur Senior LGD, bergerak cepat.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Sudah berhenti berdarah?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Kau masih belum tahu aku? Lukanya sudah sembuh, tapi kalau mengayunkan perisai, dalam waktu dekat masih agak bermasalah.
+[name="Hoshiguma"]  Anak-anak LGD, mereka baik-baik saja, kan?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Hanya kita berdua yang jatuh dari gedung. Untung di tengah kemalangan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Kau benar-benar sudah memutuskan, kali ini tidak membawaku? Yang bersembunyi di dalam LGD itu komandan Reunion, ini pasti akan jadi pertarungan yang berat.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Aku tidak masalah. Tapi untuk kondisimu, ini lebih baik. Kau juga berpikir begitu, kan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Kata-kata itu agak menyakitkan, tapi tidak apa-apa, aku paham.
+[name="Hoshiguma"]  Ingat, hati-hati sekali.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Aku tahu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Dari segi mana pun, Reunion lebih lemah dari yang kita perkirakan. Tapi selemah apa pun mereka, mereka telah menelan Chernobog.
+[name="Hoshiguma"]  Dan lagi, kau punya satu kelemahan. Jangan, jangan, jangan pernah tenggelam dalam satu pikiran. Jangan.
+[name="Hoshiguma"]  Jangan bertindak sendiri hanya karena suatu obsesi. Selain masa kinimu, tidak ada apa pun yang layak kau perjuangkan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Akan kuanggap ini sebagai saran, dan kuterima baik-baik.
+[name="Ch'en"]  Cepat pergi berobat, setelah misi selesai, aku akan menunggumu kembali ke tim.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Aku akan melindungi keselamatan tim medis. Kau cepat pergi.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Baik.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, fadetime=2, block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Komunikasi"]  ……
+[name="Komunikasi"]  Reunion sudah melewati Tongzhong.
+[name="Komunikasi"]  Di Lingkar Bawah juga ada Reunion yang berkumpul, sedang mengatur barisan. Ini laporan misi AU7.
+[name="Komunikasi"]  Tim AO3 telah membersihkan Reunion di Qianwan sesuai rencana yang ditetapkan, dan sedang memaksa sisa pasukan mundur ke arah LGD, selesai.
+[name="Komunikasi"]  Seluruh Reunion di Istana Taijie telah dimusnahkan. Sedang mundur ke Jalan Charles, menuju titik kumpul yang ditetapkan. Laporan Tim AL1 selesai.
+[name="Komunikasi"]  ……
+[name="Komunikasi"]  Di atas adalah laporan pergerakan Reunion dan kemajuan masing-masing tim.
+[name="Komunikasi"]  Laporan selesai.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Mengerti.
+[name="Ch'en"]  Lanjutkan operasi. Tujuannya, giring semua Reunion ke wilayah yang ditentukan.
+[name="Ch'en"]  Jika masih ada kelompok kecil Reunion yang bercokol di wilayah lain, diizinkan untuk langsung dimusnahkan.
+[name="Ch'en"]  Kalau bisa, pancing mereka keluar. Perhatikan agar rasio korban ditekan serendah mungkin. Kita perlu menyimpan kekuatan.
+[Character]
+[name="Komunikasi"]  Yes, Sir.
+[Dialog]
+[Delay(time=1)]
+[Dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Huft……
+[name="Ch'en"]  Hm? Ada komunikasi lagi?
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_308_swire_1#5", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Swire"]  Hei, hei? A-Chen? Kau masih di sana?
+[Character(name="char_empty",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  Kau memanggilku apa?!
+[Character(name="char_empty",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  A-Chen. Kau tamat! Soal Plaza Dagu ini kau pasti mati, aku mendengarnya dengan jelas, kau yang menyuruh mereka bertindak!
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Kau tidak mungkin hanya ingin mengatakan itu.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Kubilang, kau menolak bantuan Rhodes Island, apa karena kau merasa tidak enak hati?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Jangan menebak-nebak isi pikiranku.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Tidak apa-apa, aku akan membantumu menebusnya.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Menebus apa?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Hmph, untuk sementara masih rahasia.
+[name="Swire"]  Tapi soal Plaza Dagu ini, kau benar-benar tamat!
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Ngomong-ngomong, kau masih ingat ada restoran teh di Lingkar Atas?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Hah? Yang mana? Ah, mana pun itu, sekarang sudah tutup!
+[name="Swire"]  ——Apa kau sedang berusaha mengalihkan pembicaraan?!
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Yang sandwich-nya berisi daging yang renyah itu.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Oh? Oh…… Oh! Aku ingat! Restoran teh itu, roti dagingnya sebesar dua telapak tangan, kan!
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Ya.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Dulu saat patroli, aku juga sering mampir ke toko ini…… Berbaring! Siapa yang menyuruhmu bangun!
+[name="???"]  Aaa!!
+[name="Swire"]  Namanya apa ya, “Restoran Teh Liangyin”?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Benar.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Hmph, aku tahu, kau mau mengajakku minum teh, kan? Tapi kenapa kita tidak pergi ke tempat yang lebih mewah?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Mewah menurutmu dan mewah menurutku sangat berbeda.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Ah, aku bisa mentraktirmu.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Nona Shi, apa aku terlihat seperti orang seperti itu?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Coba panggil aku begitu lagi?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Jangan diambil hati, salah ucap.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Kau jelas-jelas sengaja!
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Swire, sebenarnya aku merasa, kalau kali ini kita tidak melakukannya dengan baik, kita akan mengecewakan para tetangga.
+[name="Ch'en"]  Pekerjaan kita bergantung pada Lungmen, dan Lungmen juga bergantung pada kita.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Berkata dari hati juga harus tahu batas, kau cepat habisi Reunion, kita bisa cepat pergi minum teh.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Pertempuran di tempatmu sepertinya sengit?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Ah, tidak apa-apa, aku bisa mengatasinya.
+[name="???"]  Cepat! Mereka mau kabur!
+[name="Swire"]  Menyebalkan! Hei, kalian bergerak lebih cepat! Tidak ada waktu lagi!
+[name="Swire"]  A-Chen! Aku mau burger telur daging tomat!
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Tidak masalah.
+[name="Ch'en"]  Soal terakhir kali aku tidak sengaja menguncimu di dalam brankas, aku minta maaf padamu.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Itu bisa dibilang tidak sengaja?! Sudahlah, kau pasti sengaja! Sudahlah, segelas air yang kusiramkan pagi itu sudah cukup memuaskan, kita impas.
+[name="Swire"]  Hei, A-Chen.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Hm?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Nyawa adalah yang terpenting. Jangan korbankan nyawamu demi hal di depan mata, masih banyak orang yang bisa kau andalkan.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Hmph, begitu ya. Terima kasih atas nasihatmu.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Kau sudah di depan restoran teh ini, itu artinya kau sudah dekat dengan Gedung LGD, kan?
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Benar.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  Semoga beruntung.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Background(image="bg_building_3", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[name=""]   07:40 P.M.  Cuaca/Berawan
+[name=""]   Lungmen, Distrik Atas, Jalan Shangchang, 670 m di timur Gedung LGD
+[Delay(time=1)]
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Ch’en Sir, Tim Bergerak Keempat melapor padamu.
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  Terima kasih atas kerja keras kalian.
+[name="Ch'en"]  Semuanya, kita sekarang telah mengumpulkan pasukan elit. Banyak rekan masih bertarung di tempat yang tidak bisa kita lihat, tapi kita punya tugas sendiri.
+[name="Ch'en"]  Gedung di hadapan kita ini, dulu adalah simbol keamanan Lungmen, wujud hukum, LGD Lungmen.
+[name="Ch'en"]  Tapi sekarang, gedung itu telah dirampas oleh Reunion, jatuh ke dalam api perang dan konspirasi.
+[name="Ch'en"]  Bagi kalian semua, mungkin ini hanya pekerjaan; atau mungkin hal ini menyentuh perasaan kalian; bahkan, ini membuat kalian marah besar.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Image(image="bg_5_6_police", fadetime=0, xScale=1, yScale=1)]
+[ImageTween(image="bg_5_6_police", xScaleTo=1.3, yScaleTo=1.3, duration=20)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Ch'en"]  Tapi bagaimanapun, kita adalah LGD, kita bukan perusuh, bukan penjahat.
+[name="Ch'en"]  Kita merebut kembali LGD, belum tentu demi martabat atau keadilan.
+[name="Ch'en"]  Kita adalah LGD Lungmen, kita mengambil kembali apa yang menjadi milik kita, itu sudah cukup.
+[name="Ch'en"]  Jangan buat Lungmen mengkhawatirkan kita. Ingat itu! Patuh, bertugas dengan baik, teguh!
+[name="Ch'en"]  Sudah waktunya, mari kita hancurkan semua Reunion di dalam LGD!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Yes, Sir!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Berangkat.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]

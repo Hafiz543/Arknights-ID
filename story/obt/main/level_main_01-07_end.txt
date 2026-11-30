@@ -1,0 +1,164 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十关（后）
+[PlayMusic(intro="$chernormal_intro", key="$chernormal_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Background(image="bg_cher_7", fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5,block=true)]
+[Delay(time=0.3)]
+[PlaySound(key="$d_gen_explo_n")]
+[CameraShake(duration=1, xstrength=3, ystrength=5, vibrato=30, randomness=90, fadeout=false)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Ha, ha, ha……
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Berhasil……!
+[name="Nearl"]   Kita tidak hanya berhasil memukul mundur Reunion……
+[name="Nearl"]   Kekuatan bencana juga melemah dengan kecepatan yang terlihat mata!
+[name="Nearl"]   Situasinya terlalu buruk…… semuanya tetap harus berhati-hati!
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]   Catastrophe……
+[name="Amiya"]   Jalanan yang tadinya ada sudah tertutup reruntuhan yang runtuh, bangunan yang hancur, membentuk penghalang……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Originium, sudah mulai tumbuh liar ya……
+[name="Dobermann"]   Jelas sudah di saat terakhir, tapi semua hal malah menghalangi kita!
+[name="Dobermann"]   Andai saja kita bisa——
+[name="Dobermann"]   ……bisa……
+[Character(name="char_014_riope")]
+[name="Ace"]  ——
+[name="Ace"]  Dia datang.
+[Character(name="char_014_riope",name2="char_013_riop",focus=2)]
+[name="Operator Pengawal"]   Apa yang datang?
+[name="Operator Pengawal"]   Reunion? Mereka mengejar kita?!
+[Character(fadetime=0)]
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=1)]
+[Character(name="char_1002_nsabr_2",fadetime=1)]
+[Delay(time=2)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]   Ah……
+[name="Operator Medis"]   Begitu banyak…… Reunion……
+[Character(fadetime=0)]
+[PlaySound(key="$d_gen_soldiersrun",volume=1)]
+[Dialog]
+[Delay(time=2)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Mereka…… bukan mengejar kita.
+[name="Dobermann"]   Mereka……
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   ——Mereka muncul dari segala penjuru.
+[Character(fadetime=0)]
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=1)]
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2",fadetime=1)]
+[Delay(time=2)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Alun-alun, jalan menanjak, bangunan…… reruntuhan di mana-mana.
+[name="Dobermann"]   Jumlah sebanyak ini, heh……
+[name="Dobermann"]   Tidak heran, kecuali orang-orang yang benar-benar akan dihancurkan jadi bubur, mereka sama sekali tidak takut pada Catastrophe.
+[name="Dobermann"]   Meski Catastrophe, katakanlah……
+[name="Dobermann"]   Sudah memusnahkan setengah dari mereka——
+[name="Dobermann"]   Sisanya pun cukup untuk menenggelamkan kita di sini belasan kali.
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   ——
+[name="Nearl"]   Jangan berhenti melangkah! Terus bergerak mengikuti rute penarikan!
+[name="Nearl"]   Berhenti di tempat terbuka sama saja cari mati! Setidaknya rapikan formasi setelah sampai di pintu keluar alun-alun!
+[Character(name="char_148_nearl_1#3",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]   Nearl……
+[Character(name="char_148_nearl_1#3",name2="char_002_amiya_1#7",focus=1)]
+[name="Nearl"]   Kita harus bertarung. Setelah membuka celah untuk menerobos, segera kabur saat barisan lawan kacau.
+[Character(name="char_148_nearl_1#3",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]   Bisa?
+[Character(name="char_148_nearl_1#3",name2="char_002_amiya_1#7",focus=1)]
+[name="Nearl"]   Harapan tipis, tapi kita tidak punya cara lain. Hanya saja……
+[name="Nearl"]   Meski musuh berjumlah puluhan kali lipat, kalau mereka hanya gerombolan perusuh, Rhodes Island masih punya peluang!
+[name="Nearl"]   Tidak perlu panik! Bersiap tempur! Formasi bertahan!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   ……Tch.
+[name="Dobermann"]   Dengan jumlah sebanyak ini, kalau mau merebut Chernobog, mungkin…… memang bisa.
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Terlalu banyak.
+[name="Nearl"]   Sungguh…… terlalu banyak.
+[name="Nearl"]   Reunion sebenarnya…… dari mana mengumpulkan begitu banyak Terinfeksi?
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Jaring pengepungan seperti ini……
+[name="Dobermann"]   Reunion benar-benar sangat menghargai kita ya.
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]   Se, sekelompok besar musuh Reunion…… mengepung alun-alun!
+[name="Operator Pengawal"]   Musuh berhenti bergerak!
+[name="Operator Pengawal"]   ……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Ah……
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(fadetime=0)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[dialog]
+[Character(fadetime=0)]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Background(image="bg_cher_7", fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_011_talula_1#2",fadetime=1,block=true)]
+[Delay(time=2)]
+[character(fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]   Ada satu musuh, sedang mendekati garis Rhodes Island!
+[name="Operator Pengawal"]   Kenapa, orang itu sendirian, berjalan ke arah kita……
+[name="Operator Pengawal"]   Mungkinkah musuh mengirim utusan? Tidak mungkin……
+[Dialog]
+[character]
+[PlaySound(key="$d_gen_walk_n")]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Dia……
+[name="Amiya"]   Dia…… dia itu yang di data, dari Reunion……
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   ——
+[name="Nearl"]   Ada bau tertentu dari tubuhnya.
+[Character(name="char_148_nearl_1#3",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]   ……Nearl……
+[Character(name="char_148_nearl_1#3",name2="char_130_doberm_ex",focus=1)]
+[name="Nearl"]   Aku tidak tahu, tapi……
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Background(image="bg_cher_7", fadetime=0)]
+[Dialog(fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Character(name="char_011_talula_1#2",fadetime=2)]
+[Background(image="bg_cher_7",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=1)]
+[BackgroundTween(xFrom=0, yFrom=0, xTo=0, yTo=0, xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=4, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[character]
+[Background(image="bg_cher_7", fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Itu…… bau besi dan belerang.
+[name="Nearl"]   Ada sesuatu yang terbakar.
+[name="Nearl"]   Kalau itu api……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Para operator Rhodes Island…… status kewaspadaan tertinggi.
+[name="Amiya"]   ……Dia itu……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Tiran Reunion……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ……Talulah.
+[PlaySound(key="$d_gen_thunders_amb")]
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, block=false)]
+[stopmusic(fadetime=2)]
+[character]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, block=true, fadetime=1)]
+[Background]
+[Blocker(a=1, initr=2, r=1, g=1, b=1, block=true, fadetime=0.3)]
+[Blocker(a=0, fadetime=0.3, block=false)]
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   ……
+[name="Talulah"]   …………
+[Blocker(a=1, initr=2, r=0, g=0, b=0, block=true, fadetime=1)]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Mungkin…… itu api yang bisa membakar habis seluruh daratan.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

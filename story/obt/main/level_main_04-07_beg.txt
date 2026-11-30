@@ -1,0 +1,72 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Di sini…… yang tergeletak semuanya anggota Reunion.
+[name="Amiya"]   ……Ini, darah yang mengalir dari lukanya membeku menjadi serpihan es, tapi bagian lainnya masih utuh.
+[name="Amiya"]   Ini memang teknik Frostleaf.
+[name="Amiya"]   ——Reruntuhan di sana itu, seharusnya akibat ledakan.
+[name="Amiya"]   Pasti ulah Meteorite yang meledakkannya.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   (Frostleaf…… Jessica…… Meteorite…… mereka, pasti masih……)
+[Character(fadetime=0.6)]
+[CharacterCutin(widgetID="1", name="char_003_kalts_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Kal'tsit"]   Amiya, semua regu penyelamat sudah tiba di Rhodes Island,
+[name="Kal'tsit"]   Kami sudah menyelamatkan semua regu pengintai kecuali Meteorite dan kawan-kawan.
+[name="Kal'tsit"]   Tidak ada operator yang gugur dalam misi ini. Tapi sebagai gantinya——
+[name="Kal'tsit"]   Semua orang mengalami luka beku dengan tingkat yang berbeda-beda.
+[name="Kal'tsit"]   Kau harus memperhatikan hal ini.
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ……Luka beku?
+[Character(name="char_002_amiya_1#6", focus=-1)]
+[name="Kal'tsit"]   Semua regu pengintai melaporkan, di dalam distrik ini berkeliaran beberapa anggota Reunion yang istimewa.
+[name="Kal'tsit"]   Mereka punya cara bertempur yang istimewa, sama sekali tidak membabi buta seperti anggota Reunion biasa.
+[name="Kal'tsit"]   Berhati-hatilah.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Aku…… aku mengerti.
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Kal'tsit"]   Dr.{@nickname}, kau juga mengerti, kan?
+[Decision(options="Mengerti.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]   Baguslah.
+[name="Kal'tsit"]   Aku juga harus pergi mengurus beberapa hal.
+[name="Kal'tsit"]   Amiya, meskipun Dr.{@nickname} sangat berguna, jangan terlalu bergantung pada satu orang.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Kal'tsit"]   Satu lagi, perhatikan cincinmu.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Aku tahu.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Amiya"]   Sebenarnya Dokter Kal'tsit juga sangat mengkhawatirkanmu.
+[name="Amiya"]   Tanpa disadari——
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Binatang buas yang berbahaya telah menunjukkan cakarnya.
+[Decision(options="Reunion ada di belakang kita.;Jalan mundur kita…… terputus.;Para perusuh Terinfeksi ini, sepertinya punya rencana terhadap kita.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Hmm…… mereka sangat ingin menghalangi kita mundur.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Namun, tujuan kita datang ke sini, dari awal bukanlah untuk melarikan diri.
+[name="Amiya"]   Rhodes Island, terobos pertahanan mereka.
+[name="Amiya"]   Mari kita selamatkan Meteorite dan kawan-kawan!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[name="Kal'tsit"]   Red, kau bisa mendengarku?
+[name="Kal'tsit"]   Ah, ya.
+[name="Kal'tsit"]   Benar. Bertemu di pintu masuk timur kawasan kumuh.
+[name="Kal'tsit"]   Hmm. Hanya kita berdua.
+[name="Kal'tsit"]   Tidak masalah.
+[name="Kal'tsit"]   Untuk menghadapi Reunion, kita berdua sudah cukup.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

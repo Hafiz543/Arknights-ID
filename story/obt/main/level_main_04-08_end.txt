@@ -1,0 +1,172 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_219_meteo_1#2")]
+[name="Meteorite"]   ——！
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(name="char_193_frostl_1")]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[name="Frostleaf"]   Aku tahu kau di balik perlindungan itu, jangan tembak.
+[name="Frostleaf"]   Lihat siapa yang kubawa.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Meteorite, ini kami!
+[Character(name="char_219_meteo_1#4")]
+[name="Meteorite"]   Siapa? Jangan-jangan…… Amiya?!
+[Character(name="char_219_meteo_1#5")]
+[name="Meteorite"]   Amiya! Kau…… kau benar-benar datang!
+[name="Meteorite"]   Senang sekali, senang sekali bisa bertemu denganmu……
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   ——
+[name="Meteorite"]   ——Kau tak seharusnya datang. Ini jebakan besar.
+[name="Meteorite"]   Harga yang harus dibayar agar kau datang menyelamatkan kami terlalu besar.
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1#3", focus=2)]
+[name="Meteorite"]   Ini keputusan yang salah……!
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Menyalahkannya sekarang juga tak ada gunanya.
+[name="Frostleaf"]   Lagipula, semua orang bisa melihat kalian sama sekali tak punya kesempatan untuk kabur…… Amiya takkan meninggalkan kalian.
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1#5", focus=2)]
+[name="Meteorite"]   Aku tidak menyalahkannya! Hanya saja……
+[name="Meteorite"]   Tch. Maafkan aku, Amiya.
+[Character(name="char_002_amiya_1#2", name2="char_219_meteo_1#5", focus=1)]
+[name="Amiya"]   Tidak apa-apa. Melihat kalian selamat saja aku sudah sangat senang.
+[Character(name="char_002_amiya_1#2", name2="char_219_meteo_1#5", focus=2)]
+[name="Meteorite"]   Amiya……
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1#5", focus=1)]
+[name="Amiya"]   Tapi…… ada apa dengan Jessica?
+[Character(name="char_259_Jessica_1#5")]
+[Character]
+[name="Jessica"]   Ugh……
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1#5", focus=2)]
+[name="Meteorite"]   Dia agak…… ketakutan.
+[name="Meteorite"]   Tadinya kupikir menunggu sampai dia pulih, tapi……
+[name="Meteorite"]   Bisa dibilang dia mengalami trauma psikologis…… kurasa.
+[Character(name="char_259_Jessica_1#5")]
+[Character]
+[name="Jessica"]   ……
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Jessica, kau baik-baik saja?
+[Character(name="char_259_Jessica_1#5")]
+[Character]
+[name="Jessica"]   ……
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Hanya bisa……
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Frostleaf, tolong aku. Letakkan tangannya di lenganku, dan genggam jari-jarinya erat-erat.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   ……Tidak masalah.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Baik.
+[name="Amiya"]   ……
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Background(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Background(image="bg_cher_2", fadetime=0)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.15, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——！！
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Background(image="bg_cher_0", fadetime=0)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.15, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Background(image="bg_lungmen_station", fadetime=0)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.15, block=true)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Ugh……
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Background(image="bg_cher_2", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Amiya!
+[Background(fadetime=0.4)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=1, r=0.7, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=0.3, b=0.3, afrom=1, rfrom=14, gfrom=0, bfrom=15, fadetime=0.2, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, afrom=0.8, rfrom=255, gfrom=96, bfrom=15, fadetime=0.3, block=true)]
+[delay=0.5]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[delay=1.5]
+[Blocker(a=1, r=1, g=1, b=1, afrom=1, rfrom=0, gfrom=0, bfrom=0, fadetime=4, block=true)]
+[name="Amiya"]   Aku baik-baik saja! Hanya saja…… ugh……
+[name="Amiya"]   Kesedihan yang begitu kuat……
+[Character(name="char_002_amiya_1#2")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Dialog]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.3, block=true)]
+[Blocker(a=1, r=0.8, g=0.8, b=0.8, fadetime=0.3, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_light")]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.3, rfrom=0.8, bfrom=0.8, gfrom=0.8, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.3, rfrom=0.8, bfrom=0.8, gfrom=0.8, block=true)]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Amiya"]   Sangat samar, tapi……
+[Character(name="char_259_Jessica_1#5")]
+[name="Jessica"]   ……
+[Character(name="char_259_Jessica_1#5", focus=-1)]
+[name="???"]   Jessica!!
+[name="???"]   Tidak apa-apa……
+[name="???"]   Kau harus bangkit, Jessica……!
+[Character(name="char_259_Jessica_1#3")]
+[name="Jessica"]   ……?
+[name="Jessica"]   ……Amiya……?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   ——
+[name="Amiya"]   Ini aku.
+[Character(name="char_259_Jessica_1#5")]
+[name="Jessica"]   Amiya…… Amiya……
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Sudah, sudah…… semuanya sudah baik-baik saja.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_cher_2", width=1, height=1, fadetime=1, block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_219_meteo_1#4")]
+[name="Meteorite"]   Jessica…… kau baik-baik saja……
+[Character(name="char_259_Jessica_1", name2="char_002_amiya_1", focus=1)]
+[name="Jessica"]   Amiya…… aku sedang……
+[Character(name="char_259_Jessica_1#5", name2="char_002_amiya_1", focus=1)]
+[name="Jessica"]   ……Maafkan aku…… aku tak menyangka…… aku tak menyangka……
+[Character(name="char_259_Jessica_1#5", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Tidak apa-apa……
+[Character(name="char_259_Jessica_1#5", name2="char_002_amiya_1", focus=1)]
+[name="Jessica"]   Itu, itu…… hu……
+[Character(name="char_259_Jessica_1#5", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Aku merasakannya.
+[name="Amiya"]   Benar, aku juga pernah mengalaminya——
+[name="Amiya"]   ——Ingin lari, tapi kaki tak bisa bergerak——
+[name="Amiya"]   ——Ingin berteriak, tapi tak ada suara yang keluar——
+[name="Amiya"]   Aku mengerti, Jessica…… aku juga pernah mengalaminya.
+[Character(name="char_259_Jessica_1#5", name2="char_002_amiya_1", focus=1)]
+[name="Jessica"]   ……
+[Character(name="char_259_Jessica_1#5", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Berdirilah, Jessica.
+[name="Amiya"]   Kau tak perlu takut lagi——
+[Character(name="char_259_Jessica_1#5", name2="char_002_amiya_1#2", focus=2)]
+[name="Amiya"]   Karena sekarang kau bersama kami. Kau tidak sendirian, kami akan selalu ada di sisimu.
+[name="Amiya"]   Kita masih harus kembali ke Rhodes Island bersama.
+[Character(name="char_259_Jessica_1#5", name2="char_002_amiya_1#3", focus=2)]
+[name="Amiya"]   Franka dan Liskarm masih menunggumu.
+[Character(name="char_259_Jessica_1", name2="char_002_amiya_1#3", focus=1)]
+[name="Jessica"]   ……
+[Character(name="char_259_Jessica_1#6", name2="char_002_amiya_1#3", focus=1)]
+[name="Jessica"]   ……Ya!
+[Character(fadetime=1)]
+[Delay(time=0.6)]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   ……
+[name="Frostleaf"]   Amiya…… kau…… barusan memakai……
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Kau harus…… merahasiakannya dari Dokter Kal'tsit, ya.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,153 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十三关（前）
+[Background(image="bg_wild_m", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Sepertinya kalian juga tidak baik-baik saja.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Kepala Ch'en, sebenarnya apa yang terjadi?
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Penyergapan Reunion.
+[name="Ch'en"]   Tidak ada bala bantuan, tembakan mereka gencar, formasi LGD cepat tercerai-berai.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Lalu Misha……?
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Diculik oleh seorang wanita berbaju merah.
+[name="Ch'en"]   Seharusnya aku—
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]  ……?
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Tidak apa-apa.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   ——
+[name="Amiya"]   Kepala Ch'en, sebenarnya apa yang ada pada Misha?
+[name="Amiya"]   Kalau terus disembunyikan, kerja sama Rhodes Island dan LGD hanya akan makin sulit.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Aku tidak punya kewajiban memberitahumu.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Tapi Rhodes Island punya kewajiban untuk memahami target dan menyusun strategi.
+[name="Amiya"]   Dalam operasi ini Rhodes Island akan mengikuti perintah LGD—
+[name="Amiya"]   Tapi, sekalipun harus memakai Terinfeksi untuk melawan Terinfeksi, kami tetap butuh informasi.
+[name="Amiya"]   LGD punya informasi, tapi tidak tahu cara melawan Terinfeksi agar kerugiannya sedikit.
+[name="Amiya"]   Rhodes Island punya kemampuan melawan Terinfeksi, tapi tidak tahu apa yang diinginkan Reunion.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ——
+[name="Ch'en"]   Kata-katamu barusan, agak mirip si Dokter itu.
+[Character(name="char_002_amiya_1#6", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Be-benarkah……
+[name="Amiya"]   Kurasa……
+[Character(name="char_002_amiya_1#7", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Itu karena ini sangat penting bagi kita berdua.
+[Character(name="char_002_amiya_1#7", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Aku mengerti.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Kalau harus meminta izin Tuan Wei—
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Kami menyelidiki informasi tentang Misha, dan salah satu informasinya menyebutkan ayahnya adalah salah satu tokoh penting di Chernobog.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Ayah Misha?
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Tentu saja, kami juga tidak tahu seberapa banyak data Chernobog yang dipegang Misha.
+[name="Ch'en"]   Bisa jadi nol, bisa jadi seratus.
+[name="Ch'en"]   Tidak ada yang tahu seberapa banyak—
+[name="Ch'en"]   ——kecuali Misha sendiri.
+[name="Ch'en"]   Dan kami juga tidak tahu persis apa saja isi informasi Chernobog itu.
+[name="Ch'en"]   Karena kalian menduga target Reunion berikutnya adalah Lungmen—
+[name="Ch'en"]   Maka mencegah Reunion memanfaatkan Chernobog adalah hal yang wajar.
+[name="Ch'en"]   Jadi, kami tidak ingin Reunion mendapatkan Terinfeksi ini, Misha.
+[name="Ch'en"]   Termasuk informasi bahwa "ada Terinfeksi seperti ini yang masuk ke Lungmen bersama para pengungsi"—
+[name="Ch'en"]   Sebelum kau menemukan Misha, aku sendiri tidak bisa memastikan kebenaran informasi-informasi ini.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Kalau begitu, kita tidak bisa menunda lagi.
+[name="Amiya"]   Kita harus menghentikan mereka sebelum Reunion kembali ke Chernobog, dan menyelamatkan Misha!
+[name="Amiya"]   Rhodes Island, segera bersiap!
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Memburu Terinfeksi ini adalah tugas kami, LGD.
+[name="Ch'en"]   ——Dan pada saat yang sama, membiarkannya jatuh ke tangan Reunion adalah kelalaian kami.
+[name="Ch'en"]   Daripada memburu bersama, kami butuh Rhodes Island untuk membersihkan ancaman Reunion lainnya.
+[name="Ch'en"]   Ini perintah.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   ——Aku mengerti.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Kuserahkan padamu.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.8, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Ti-tidak, jangan! Jangan, jangan pukul aku……
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Sebelum masuk ke Lungmen, apa kau tidak pernah memikirkan nasibmu?!
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Aduh!
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Tangkap semuanya!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.1, block=true)]
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Bukan kelompok Terinfeksi ini. Sial……
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Bukan kelompok ini. Sial……
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]   Mereka……mundur terlalu cepat……
+[Character(name="char_015_lmg", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Sepertinya Reunion juga punya tingkatan.
+[name="Ch'en"]   Yang ditinggalkan untuk menahan kami ini, semuanya sampah untuk mengulur waktu.
+[name="Ch'en"]   Satu orang menahan seluruh pasukan bala bantuan……
+[name="Ch'en"]   Jangan-jangan itu……
+[Character(name="char_015_lmg", name2="char_010_chen_1", focus=1)]
+[name="Anggota LGD"]   Kepala! Di sana masih ada sisa anggota Reunion!
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Ikut aku!
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]   ——!
+[name="Anggota LGD"]   Kepala Ch'en, hati-hati!
+[name="Anggota LGD"]   Ada penyergapan!
+[Character]
+[CharacterCutin(widgetID="1", name="char_1002_nsabr_2", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.2, offsetx=0, width=200, block=true)]
+[name="Anggota Reunion"]   Ma-matilah!
+[CharacterCutin(widgetID="1", fadetime=0.2, block=true)]
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]   Jangan buat aku marah————!
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]   Kepala Ch'en, kita masih di dalam wilayah kota Lungmen!
+[name="Anggota LGD"]   Fasilitas di sekitar mungkin masih ada gunanya, tolong jangan merusak terlalu parah!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]   Tidak perlu kau yang bilang!
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]   Setidaknya jangan potong-potong lagi ruangan itu!
+[playsound(key="$p_imp_blunt_h", volume=0.9)]
+[Blocker(a=0.7, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=0.3, b=0.3, fadetime=0.10, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$e_atk_blunt_n", volume=0.7, delay=0.1)]
+[delay(time=0.5)]
+[Blocker(a=0.7, r=1, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.05, block=true)]
+[playsound(key="$p_imp_sword_n", volume=0.3, delay=0)]
+[Blocker(a=0, r=1, g=0.3, b=0.3, fadetime=0.05, block=true)]
+[Blocker(a=0.5, r=1, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.05, block=true)]
+[playsound(key="$p_imp_sword_n", volume=0.2, delay=0)]
+[Blocker(a=0, r=1, g=0.3, b=0.3, fadetime=0.05, block=true)]
+[Blocker(a=0.5, r=1, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.05, block=true)]
+[playsound(key="$p_imp_sword_n", volume=0.5, delay=0)]
+[Blocker(a=0, r=1, g=0.3, b=0.3, fadetime=0.05, block=true)]
+[Blocker(a=0.5, r=1, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.05, block=true)]
+[playsound(key="$p_imp_sword_n", volume=0.5, delay=0)]
+[Blocker(a=0, r=1, g=0.3, b=0.3, fadetime=0.05, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Sia-sialan……
+[name="Anggota Reunion"]   Wanita ini sulit dihadapi!
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]   ——Sulit?
+[name="Ch'en"]   Terinfeksi bodoh……
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]   ————
+[name="Ch'en"]   Apa Lungmen tempat yang bisa kalian acak-acak seenaknya?!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]   LGD, serang!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

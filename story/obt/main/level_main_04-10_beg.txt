@@ -1,0 +1,205 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第四十关（前）
+[PlayMusic(intro="$frostnova_intro", key="$frostnova_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Image(image="avg_40_2", fadetime=1, block=true)]
+[CameraShake(duration=-1, xstrength=5, ystrength=5, vibrato=15, randomness=90, fadeout=true, block=false)]
+[name="Jessica"]   Suhunya…… turun drastis?
+[Blocker(a=0.05, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[name="Jessica"]   Tanahnya membeku……
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[name="Jessica"]   Dingin sekali……
+[name="Jessica"]   Bagaimana bisa…… bahkan simbol Reunion itu pun…… bagaimana bisa……!
+[name="Jessica"]   Apinya padam…… awan gelap menutupi langit……
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[name="Jessica"]   Aaah……!
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=1, block=true)]
+[name="Amiya"]   Jangan panik!
+[name="Amiya"]   Operator Blacksteel Jessica!
+[name="Jessica"]   ……
+[name="Jessica"]   Ya!
+[name="Amiya"]   Pertahankan formasi!
+[name="Jessica"]   Mengerti!
+[name="Meteorite"]   Apa yang kau lakukan, Frostleaf!
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Dialog]
+[CameraShake(duration=1, xstrength=5, ystrength=5, vibrato=15, randomness=90, fadeout=true, block=false)]
+[Image(fadetime=1, block=true)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Background(image="bg_cher_6", width=1, height=1, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Dia…… sedang merampas panas dari area ini!
+[name="Amiya"]   Bagaimana bisa jangkauannya seluas ini?!
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   ……Ha, sang putri para Yeti……
+[name="Frostleaf"]   Pertama kalinya aku bertemu…… orang yang suhunya lebih rendah dari suhu tubuhku.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   Frostleaf!
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   Meteorite…… sebenarnya aku…… juga ingin……
+[name="Frostleaf"]   Dengan memutar…… menciptakan ruang untuk kalian……
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1#3", focus=2)]
+[name="Meteorite"]   Kau……
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1#3", focus=1)]
+[name="Frostleaf"]   Tapi…… tubuhku…… sudah membeku.
+[name="Frostleaf"]   Kakiku…… tak bisa bergerak.
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1#3", focus=2)]
+[name="Meteorite"]   Frostleaf!!
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Amiya, bawa mereka menerobos kepungan.
+[name="Frostleaf"]   Dalam waktu kurang dari satu menit, komandan musuh…… mungkin akan membekukan seluruh alun-alun.
+[name="Frostleaf"]   Nyawaku, jangan disia-siakan.
+[CameraShake(duration=1, xstrength=8, ystrength=10, vibrato=30, randomness=90, block=true)]
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1#3", focus=2)]
+[name="Meteorite"]   Amiya…… kita tidak bisa…… aku tidak bisa!
+[Character(name="char_002_amiya_1#7", name2="char_219_meteo_1#3", focus=1)]
+[name="Amiya"]   Aku mengerti.
+[name="Amiya"]   Aku takkan meninggalkan Frostleaf.
+[name="Amiya"]   Aku takkan——meninggalkan siapa pun!
+[name="Amiya"]   Aku akan menghentikan pergerakan pasukan musuh!
+[name="Amiya"]   Meteorite——pergi selamatkan Frostleaf!!
+[Character(name="char_002_amiya_1#7", name2="char_219_meteo_1#3", focus=2)]
+[name="Meteorite"]   Mengerti!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Doctor! Kumohon pimpin setiap regu!
+[Character(name="char_002_amiya_1#7", focus=-1)]
+[Decision(options="Tak perlu kau katakan!;(Mengangguk);Baik!", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   ————
+[name="Frostleaf"]   Kalau dipikir-pikir, mantra ini……
+[name="Frostleaf"]   Aku baru menggunakannya sekali.
+[name="Frostleaf"]   ——“Siapa pun yang berdarah……”
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Delay(time=1)]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   Heh.
+[name="FrostNova"]   Ingin melawan es dengan es…… ya.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Ugh……!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   Lidahmu, apa sudah tak mau menurut?
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Kau……
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   ————
+[name="FrostNova"]   Pasukan Yeti, berpencar dan ambil posisi masing-masing.
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]   Ya.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   Saudara-saudaraku……
+[name="FrostNova"]   Pergilah hancurkan perlindungan mereka, bekukan darah mereka.
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]   Mengerti.
+[Dialog]
+[Character]
+[Delay(time=0.5)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   “——Aku tahu apa yang kau pikirkan.”
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]   Mantra?
+[name="Anggota Reunion"]   Kelinci Rhodes Island……
+[name="Anggota Reunion"]   Benang hitam……? ……Apa itu?
+[name="Anggota Reunion"]   A-apa, mantra apa——
+[name="Anggota Reunion"]   Tunggu, tunggu, benda itu melompati…… perlindungan?!
+[name="Anggota Reunion"]   Jangan——
+[name="Anggota Reunion"]   ——Aaaaaa!!!!
+[CameraShake(duration=1, xstrength=8, ystrength=10, vibrato=30, randomness=90, block=true)]
+[name="Anggota Reunion"]   T-tubuhku! Panas sekali……! Panas sekali!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Meteorite!
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   Aku tahu!
+[name="Meteorite"]   Kuserahkan padamu untuk terus menciptakan celah!
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]   Ti-tidak…… tidak…… dingin sekali……!
+[name="Anggota Reunion"]   Ugh…… sakit, sakit sekali!
+[name="Anggota Reunion"]   ……Krek…… jangan, jangan lagi……
+[Character(name="char_1505_frstar_1",name2="char_1002_nsabr_2",focus=1)]
+[name="FrostNova"]   ——!
+[name="FrostNova"]   Cepat! Jangan biarkan lagi saudara-saudara Reunion biasa terluka!
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Dimengerti!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   Originium Arts seperti ini…… sangat kuat.
+[name="FrostNova"]   ——
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Ugh…… ah……
+[name="Frostleaf"]   Kau ini…… jangan harap…… bisa maju lagi……
+[name="Frostleaf"]   Ugh……
+[name="Frostleaf"]   ……
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   Aku takkan memberimu kesempatan untuk melepaskan mantramu, adik kecil.
+[name="FrostNova"]   Begini saja, tidurlah sebentar.
+[name="FrostNova"]   Nanti aku akan datang mengakhiri penderitaanmu.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   S-sial……!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   ……
+[name="FrostNova"]   Jadi, kaulah Amiya.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ……!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   ——
+[name="FrostNova"]   Tatapan matamu, bagus sekali.
+[name="FrostNova"]   Benar-benar tatapan seorang pejuang.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ……
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   ……Maaf.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Kau…… kenapa……
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   ……♬
+[name="FrostNova"]   ——♪——♬——
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Blocker(a=0.3, r=255, g=255, b=255, fadetime=3, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——!
+[name="Amiya"]   Apa yang terjadi?
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   ——♬——♬——
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ……Salju turun?
+[Character(name="char_1505_frstar_1")]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=3, block=true)]
+[name="FrostNova"]   ……♪
+[name="FrostNova"]   “Tidurlah, tidurlah,
+[name="FrostNova"]   boneka landak dan beruang kecil”……
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Character(name="char_219_meteo_1#3")]
+[name="Meteorite"]   Melodi aneh ini……
+[name="Meteorite"]   ——Dia sedang merapal mantra!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]   “Tenggelamlah ke dalam kegelapan yang sunyi……♩
+[name="FrostNova"]   ……aku, boneka dan patung yang compang-camping♬”
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Blocker(a=0.5, r=255, g=255, b=255, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——
+[name="Amiya"]   Kristal es hitam yang muncul entah dari mana, jumlahnya bertambah lagi?
+[Character(name="char_219_meteo_1#3")]
+[name="Jessica"]   Kristal es perlahan jatuh ke tanah!
+[Character(name="char_219_meteo_1#3")]
+[name="Meteorite"]   Gawat, permukaan tempat kristal es menyentuh tanah…… membeku?
+[name="Meteorite"]   Permukaan es hitam……
+[name="Meteorite"]   Ternyata…… menyebar?!
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Kristal es dengan cepat menggerogoti medan di sekitarnya!
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Jangan biarkan dia menyelesaikan nyanyiannya!!
+[Character(name="char_002_amiya_1#7", focus=-1)]
+[Decision(options="Rhodes Island, serang habis-habisan!", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$flashback", volume=0.7, Delay=0.3)]
+[PlaySound(key="$flashback", volume=0.7, Delay=0.7)]
+[Delay(time=0.2)]
+[Blocker(a=1,r=255, g=255, b=255, fadetime=0.3, block=true)]
+[Image]
+[Blocker(block=true, fadetime=0.5)]

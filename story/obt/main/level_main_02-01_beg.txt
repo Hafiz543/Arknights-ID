@@ -1,0 +1,74 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十三关（前）
+[stopmusic]
+[name=""]   5:57 a.m. \ Berawan \ Jarak pandang 17 km 
+[name=""]   4 km di luar Lingkar Luar Lungmen, gurun 
+[name=""]   4 hari setelah Operasi Penyelamatan Chernobog 
+[dialog]
+[delay(time=1)]   
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[image(image="bg_2_call", fadetime=2)]
+[name="PRTS"]   Dr.{@nickname}, selamat pagi. Anda sudah beristirahat selama 99999999————
+[name="PRTS"]   ———— jam.
+[name="PRTS"]   Meski saya tahu Anda sangat enggan bangun, ada yang membutuhkan Anda segera ke ruang rapat operasi.
+[name="PRTS"]   Selain itu, saran medis dari Dokter Kal'tsit: bukalah jendela agar udara bersirkulasi, dan berjemurlah di dek untuk menyeimbangkan vitamin D.
+[dialog]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0, block=true)]
+[Image(fadetime=0)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[delay(time=1.5)]
+[Background(image="bg_bridge", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.4)]
+[delay(time=1.4)]
+[delay(time=2)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Delay(time=1.4)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Ah, Doctor! Selamat pagi.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Doctor {@nickname}, Anda sudah datang.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Apakah badan Doctor sudah baikan?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Kemarin sepertinya Anda masih kesakitan, bergerak pun kurang leluasa.
+[Decision(options="Aku sudah pulih sepenuhnya. Bagaimana denganmu?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Rasanya hari ini aku penuh semangat, sudah tidak ada masalah!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Lagipula setelah ini, kita masih ada tugas lain……
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Kita harus bersiap lebih awal. Doctor juga harus membiasakan diri menyesuaikan diri dengan cepat, ya.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Doctor.
+[name="Dobermann"]  Dalam operasi kita di Chernobog sebelumnya, meski kita menderita kerugian besar, kita memperoleh banyak informasi tentang Reunion, dan berhasil menyelamatkan Anda, Doctor.
+[name="Dobermann"]  Berdasarkan hasil pembicaraan kemarin, kota bergerak terdekat kita————"Lungmen", telah mengirimkan kerangka perjanjian kerja sama kepada kita, dan setuju bertukar informasi dengan kita.
+[name="Dobermann"]  Dan ada tanda-tanda bahwa "Lungmen" sudah menjadi target operasi Reunion berikutnya.
+[name="Dobermann"]  Untuk hal-hal lainnya, masih perlu persetujuan Dokter Kal'tsit yang masih berada di dalam kota Lungmen, baru bisa diputuskan.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Lungmen untuk sementara menyetujui permintaan kita untuk berlabuh di dekat kota, dan mereka bersedia mengganti sebagian perbekalan yang hilang dalam operasi, serta pasokan yang terpakai.
+[name="Amiya"]   Sebagai gantinya, Rhodes Island perlu membantu Lungmen melakukan beberapa pekerjaan pertahanan sementara di lingkar luar kota.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Tapi alasan kita sepagi ini adalah……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Biar aku yang menjelaskan, Amiya.
+[name="Dobermann"]  Sejak tadi malam, sekelompok penyintas Chernobog lainnya ditemukan di padang gurun. Mereka sedang bergerak menuju Lungmen, diperkirakan tiba sore ini.
+[name="Dobermann"]  Sama seperti beberapa hari sebelumnya, kita tetap perlu melakukan pekerjaan pertahanan di pinggiran Distrik 5 Lungmen, hanya saja kali ini, mungkin lebih banyak anggota Reunion yang menyusup.
+[name="Dobermann"]  Situasi pertempurannya berbeda, jadi sebelum berangkat kami perlu memberi tahu Anda strategi taktis yang baru.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Kalau begitu Doctor, mohon bimbingannya hari ini……
+[name="Amiya"]  Semangat!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Kalau begitu……
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_0_rhodes3", fadetime=0, screenadapt="coverall", screenadapt="coverall")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="Dobermann"]  Silakan masing-masing menyelesaikan persiapan sebelum berangkat. Doctor, tolong sampaikan perintah formasi regu yang sudah disiapkan kepada para Operator lain, agar mereka bersiap.
+[name="Dobermann"]  Berangkat 15 menit setelah latihan selesai.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[dialog]
+[image(fadetime=0)]
+[Delay(time=0.4)]
+[name="Dobermann"]  Kali ini, jangan sampai terlambat.

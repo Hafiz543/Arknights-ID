@@ -1,0 +1,213 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十二关（后）
+[Background(image="bg_cher_3", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_1504_cqbw")]
+[name="W"]  Perasaan ini……sungguh terasa, sangat familiar.
+[name="W"]  Amiya, begitu ya.
+[name="W"]  ——
+[name="W"]  Ah, ah, haha……begitu……ternyata begitu.
+[name="W"]  Aku akan mengingatnya, Amiya.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ……Apa?
+[Character(name="char_1504_cqbw")]
+[name="W"]  Aku sudah mendapatkan apa yang kuinginkan. Kalian boleh pergi, cepatlah pergi.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Kau——!
+[Character(name="char_1504_cqbw",name2="char_1002_nsabr_2",focus=2)]
+[name="Anggota Reunion"]  W……?
+[Character(name="char_1504_cqbw",name2="char_1002_nsabr_2",focus=1)]
+[name="W"]  ——Kalian, mau tinggal untuk mati sia-sia? Aku tidak masalah, terserah kalian mau bagaimana.
+[Character(name="char_1504_cqbw",name2="char_1002_nsabr_2",focus=2)]
+[name="Anggota Reunion"]  ……
+[name="Anggota Reunion"]  ……Mundur ke Kota Bawah. Biarkan mereka pergi. Perintah Talulah.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ……?
+[Character(name="char_1504_cqbw")]
+[name="W"]  Sudahlah, kalau ini berlarut-larut akan jadi membosankan. Aku sangat benci kebosanan, jadi begini saja.
+[name="W"]  Aku cukup menantikan pertemuan kita berikutnya, Amiya.
+[name="W"]  Dan juga——orang itu.
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Apa——?!
+[Character(name="char_1504_cqbw")]
+[name="W"]  Lain kali, aku akan mendapatkan kebenaran darimu, {@Nickname}.
+[name="W"]  Sampai jumpa~
+[PlaySound(key="$d_gen_walk_n", volume=1.1)]
+[Dialog(fadetime=1)]
+[Character(fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ……Kenapa……apa yang……dia lakukan?
+[Delay=0.5]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Reunion……mundur.
+[name="Dobermann"]  ————Kita sudah melewati waktu yang direncanakan.
+[name="Dobermann"]  Segera……kembali ke Rhodes Island.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ……
+[name="Amiya"]  ……Aku……yang akan mengawal operator di belakang.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  Amiya……
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Aku baik-baik saja.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  ……Baik.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Pergilah, Amiya.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[delay(time=1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_cher_7", width=1, height=1, fadetime=0)]
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[Blocker(a=0, fadetime=3, block=false)]
+[name="Operator Pengawal"]  …………
+[name="Operator Pengawal"]  ………………
+[name="Operator Pengawal"]  ……Bos……?
+[name="Operator Pengawal"]  Yang lainnya mana……
+[Character(name="char_014_riope", name2="char_013_riop", focus=1)]
+[name="Ace"]  Nearl dan Dobermann sudah membawa Amiya dan Dr.{@nickname} menembus blokade.
+[name="Ace"]  Sedangkan operator dari regu yang tinggal untuk menahan mereka……
+[name="Ace"]  ……semuanya gugur.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(fadetime=0)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_cher_7", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  ……Apa……
+[Character(name="char_014_riope", name2="char_013_riop", focus=1)]
+[name="Ace"]  Kau dan aku adalah dua orang terakhir yang masih hidup.
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  ……Aku ingat……monster itu……monster Talulah itu……hanya seorang diri……
+[name="Operator Pengawal"]  Para pengawal dalam sekejap berhamburan seperti bidak catur……
+[name="Operator Pengawal"]  Monster itu meremukkan operator Defender seperti meremas mentega……
+[Character(name="char_014_riope", name2="char_013_riop", focus=1)]
+[name="Ace"]  Jangan bersuara. Lukamu parah.
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  Catastrophe……! Dia adalah perwujudan Catastrophe……kalau bukan begitu, bagaimana mungkin regu penembak bisa terbakar menjadi abu dalam sekejap……
+[name="Operator Pengawal"]  Padahal aku sudah pernah melihat Arts-nya, tapi aku……aku tidak bisa percaya……aku……
+[name="Operator Pengawal"]  Jeritan……ugh……hu……
+[Character(name="char_014_riope")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[name="Ace"]  Jangan banyak bicara!
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  ……Maaf……aku……aku tidak bisa……
+[Character(name="char_014_riope", name2="char_013_riop", focus=1)]
+[name="Ace"]  Tenang.
+[name="Ace"]  Aku sudah melakukan penanganan darurat untukmu.
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  ……Bos……tanganmu……?
+[Character(name="char_014_riope", name2="char_013_riop", focus=1)]
+[name="Ace"]  Setidaknya masih ada satu yang bisa dipakai.
+[Character(name="char_014_riope", name2="char_013_riop", focus=-1)]
+[Dialog]
+[Delay(time=0.6)]
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  ……Bos, larilah. Kalau kau, kau pasti bisa menerobos keluar.
+[Character(name="char_014_riope", name2="char_013_riop", focus=1)]
+[name="Ace"]  Kita hanya menahan monster itu beberapa menit.
+[name="Ace"]  Sebelum Dr.{@nickname} dan Amiya aman, aku tidak bisa pergi.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(fadetime=0)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_cher_7", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Character(name="char_014_riope")]
+[name="Ace"]  Aku harus menghentikan monster itu dulu.
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  Bos……aku juga……
+[Character(name="char_014_riope", name2="char_013_riop", focus=1)]
+[name="Ace"]  Nyawamu kutukar dengan satu tanganku yang sudah tidak berguna.
+[name="Ace"]  Bahkan kalau kau hanya bisa hidup satu menit lagi, aku berharap tangan ini, setidaknya sepadan dengan satu menit itu.
+[Character(name="char_014_riope", name2="char_013_riop", focus=2)]
+[name="Operator Pengawal"]  ——
+[Character(name="char_014_riope", name2="char_013_riop", focus=1)]
+[name="Ace"]  Aku pergi sebentar. Jaga dirimu baik-baik.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(fadetime=0)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_cher_7", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]  Bos……aku benar-benar……tidak berguna.
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]  Amiya……
+[Character(fadetime=1)]
+[CameraShake(duration=0.5, xstrength=2, ystrength=3, vibrato=30, randomness=90, fadeout=true)]
+[name="Operator Pengawal"]  Kalian pasti bisa mewujudkan……harapan semua orang……
+[Dialog]
+[name="Amiya"]  ……
+[name="???"]  Mereka……aku……hu……
+[name="Amiya"]  …………
+[name="???"]  …………Amiya?
+[name="???"]  …………Amiya?
+[StopMusic(fadetime=0.1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Background(image="bg_cher_3", width=1, height=1, fadetime=0, block=true, screenadapt="coverall")]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_016_medic", name2="char_002_amiya_1#4" ,fadetime=0, focus=2)]
+[name="Amiya"]  Hah?
+[Character(name="char_016_medic", name2="char_002_amiya_1#4", focus=1)]
+[name="Operator Medis"]  Kau kenapa……
+[Character(name="char_016_medic", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]  ……Ti-tidak apa-apa. Hanya saja tadi tiba-tiba aku merasa……
+[name="Amiya"]  ……Sesak.
+[Character(name="char_016_medic", name2="char_002_amiya_1#4", focus=1)]
+[name="Operator Medis"]  Hu……hm……
+[name="Operator Medis"]  Sesak……ya……
+[name="Operator Medis"]  Hu……
+[Character(name="char_016_medic", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]  ……Jangan menangis.
+[name="Amiya"]  Setidaknya untuk sekarang……tahan dulu.
+[name="Amiya"]  Dulu ada seseorang yang berkata begitu padaku……
+[name="Amiya"]  Air mata……harus disimpan sampai perang ini berakhir.
+[name="Amiya"]  Sekarang……belum saatnya.
+[Character(name="char_016_medic", name2="char_002_amiya_1#4", focus=1)]
+[name="Operator Medis"]  Hm……hu……hm……
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[dialog]
+[character(fadetime=0)]
+[Background(image="bg_0_rhodes3", fadetime=0, screenadapt="coverall", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Amiya"]  Ayo pergi……
+[name="Amiya"]  ……Kita pulang.
+[dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="avg_ep01",x=0, y=0, xScale=1, yScale=1, fadetime=3, screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[delay(time=5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

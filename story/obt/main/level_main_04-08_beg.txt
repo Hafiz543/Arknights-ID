@@ -1,0 +1,146 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Hmm?
+[name="Amiya"]   Di sini……
+[name="Amiya"]   Kita sudah sangat dekat dengan koordinat yang diberikan Frostleaf, tapi……
+[name="Amiya"]   Bau ini agak menjijikkan.
+[name="Amiya"]   Jangan-jangan ini bau gosong……?
+[name="Amiya"]   Reunion memancing kita ke tempat apa?
+[Blocker(a=1, initr=2, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Dialog(time=0.5)]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Cih! Hati-hati ada serangan mendadak!
+[PlaySound(key="$p_imp_grenade_n", volume=0.6)]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[name="Amiya"]   Sial!
+[Dialog(fadetime=0)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_1011_wizard_1#2", name2="char_1002_nsabr_2", focus=1)]
+[name="Penyihir Reunion"]   Ti-tidak kena?!
+[Character(name="char_1011_wizard_1#2", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Tidak apa-apa, di sini kita aman!
+[Dialog(time=0.5)]
+[Character(name="char_1011_wizard_1#2", name2="char_1002_nsabr_2", focus=0)]
+[Blocker(r=0.9, g=0.4, b=0.3, a=1, fadetime=0.1, block=true)]
+[Blocker(r=0.7, g=0.4, a=1, fadetime=0.3, block=true)]
+[Blocker(r=0.2, g=0,b=0, a=0.1, fadetime=0.6, block=true)]
+[Character(name="char_1011_wizard_1")]
+[name="Penyihir Reunion"]   Ugh……
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Ka-kau kenapa?
+[Character(name="char_1011_wizard_1")]
+[name="Penyihir Reunion"]   Gu, gu…… ah……
+[Character(name="char_193_frostl_1#2")]
+[name="???"]   Dia tidak punya kesempatan untuk menjawabmu.
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   A-apa!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Apakah di dalam bangunan itu!
+[name="Amiya"]   Tunggu…… jangan-jangan itu——
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Frostleaf! Frostleaf, apakah itu kau?
+[Dialog]
+[Character(name="char_193_frostl_1", fadetime=0.6, block=true)]
+[Delay(time=0.6)]
+[name="Frostleaf"]   Ini aku. Musuhnya sudah kubereskan.
+[name="Frostleaf"]   Maaf membuatmu khawatir, Amiya.
+[name="Frostleaf"]   Hmm……
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   Kau terluka?
+[name="Amiya"]   Dokter, cepat ke sini!
+[name="Amiya"]   ……Bagaimana bisa? Yang ada di tubuhmu juga luka beku? Kalian……
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   Tidak apa-apa, hanya luka kecil.
+[name="Frostleaf"]   Meteorite dan Jessica masih di alun-alun itu……
+[name="Frostleaf"]   Untuk sementara masih tidak apa-apa, tapi kalau terus dibiarkan akan sulit dikatakan.
+[name="Frostleaf"]   Aku sudah memancing musuh keluar, Reunion belum menemukan mereka.
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   Musuh?
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   Posisi kita sekarang masih cukup tersembunyi, tidak perlu terlalu khawatir.
+[name="Frostleaf"]   Tapi mereka akan segera datang……
+[Dialog]
+[Character(fadetime=0)]
+[Delay(time=0.6)]
+[Character(name="char_1507_Mephisto_1", fadetime=0.6, block=true)]
+[Delay(time=0.6)]
+[name="Mephisto"]   Rubah kecil, kau bersembunyi di mana?
+[name="Mephisto"]   Cepat keluar, permainan petak umpet akan segera berakhir.
+[name="Mephisto"]   Setiap kau bersembunyi satu menit lebih lama, aku akan mematahkan satu jari temanmu——
+[name="Mephisto"]   Meski begitu, kau masih mau melarikan diri?
+[Character(name="char_002_amiya_1#7", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   (Mephisto——!)
+[Character(name="char_002_amiya_1#7", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   (Dia hanya menggertak. Jangan terpancing.)
+[Character(name="char_002_amiya_1#7", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   (Apa yang sedang dia lakukan……)
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   Reunion sudah pindah.
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   Orang itu……!
+[name="Amiya"]   Kita harus menghubungi Meteorite dan kawan-kawan dulu——
+[name="Amiya"]   ……Hmm?
+[name="Amiya"]   Kita jelas sudah melewati zona tercemar, kenapa komunikasi masih tidak tersambung?
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   Ha……
+[name="Frostleaf"]   Lihat ini.
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   Ini komunikatormu?
+[Character(name="char_002_amiya_1#6", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   ——!
+[name="Amiya"]   Kenapa bisa membeku? Jangan-jangan…… rusak karena beku?
+[Character(name="char_002_amiya_1#6", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   Mephisto hanyalah tambahan saja.
+[name="Frostleaf"]   Di kota mati ini……
+[name="Frostleaf"]   Berkeliaran sesuatu yang jauh lebih menakutkan.
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   Sesuatu yang menakutkan?
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   Para Yeti. Kalau bertemu mereka, keadaan jadi sulit.
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   Yeti, maksudmu regu Yeti itu? Mereka sebenarnya……?
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   Dengan waktu sesingkat ini, sulit dijelaskan.
+[name="Frostleaf"]   Tapi suhu rendah di seluruh wilayah ini, dan apa yang dialami tiap regu…… semuanya ulah mereka.
+[name="Frostleaf"]   Regu Reunion ini, sepertinya sudah menandai wilayahnya sendiri di kota mati ini.
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   Langit sudah gelap, ini kesempatan bagus……
+[name="Amiya"]   Kita bisa melewati area terbuka ini dengan lebih tersembunyi.
+[name="Amiya"]   Ayo, selamatkan Meteorite dan kawan-kawan dulu.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Aku yang memimpin jalan.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   ……
+[name="Amiya"]   Yang ada di alun-alun ini…… tidak terlihat jelas.
+[name="Amiya"]   Apa ini…… patung? Bentuknya aneh sekali……
+[name="Amiya"]   Bau ini juga membuat mual……
+[Character(name="char_002_amiya_1", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   ……
+[name="Frostleaf"]   Lewat sini, jangan sampai terpisah.
+[name="Frostleaf"]   Benda-benda itu…… jangan dilihat.
+[name="Frostleaf"]   ——Ada musuh.
+[name="Frostleaf"]   Habisi mereka tanpa suara.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

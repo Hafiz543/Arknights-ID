@@ -1,0 +1,415 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[Background(image="bg_rooftop", width=1, height=1,screenadapt="coverall",  fadetime=1)]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=0.7, r=1, g=0, b=0, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Jalan mundur sudah tertutup.
+[Character(name="char_1507_Mephisto_1#3")]
+[name="Mephisto"]  ……Kau, kau!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Kalian masih mau lari ke mana?
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Hm.
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Turunkan tanganmu!
+[name="Blaze"]  Aku sudah membaca trikmu, bocah bersisik!
+[Dialog]
+[Character(name="char_1508_Faust_1#1")]
+[CameraShake(duration=0.4, xstrength=8, ystrength=6, vibrato=30, randomness=30, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Character(name="char_017_homura_3#1")]
+[playsound(key="$p_imp_blunt_h")]
+[CameraShake(duration=0.4, xstrength=12, ystrength=18, vibrato=30, randomness=30, fadeout=false)]
+[delay(time=1)]
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Sudah kubilang, aku sudah membacanya.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#1",focus=1)]
+[name="Amiya"]  Blaze!
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]  Hmph, bukan apa-apa, daya tembak segini paling cuma setara petasan!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Kau sudah lebih dulu menahan tembakan busur silang itu.
+[name="Faust"]  Kau tahu di mana posisi mereka?
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Tentu saja, aku sudah menemukan mereka semua.
+[name="Blaze"]  Amiya, mundur, aku akan memakai itu!
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#1",focus=1)]
+[name="Amiya"]  Mengerti! Aku akan mengganggu para pengawal Mephisto sekali lagi, cepatlah!
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Sedikit darah ini adalah hadiah perpisahan untuk kalian, para “Penembak Busur Silang Hantu” Reunion!
+[name="Blaze"]  Mendidihlah, ledakkan penyamaran mereka!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.4)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.3, r=1, g=0, b=0, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Image(image="avg_5_8_homura", fadetime=0.3,screenadapt="coverall",block=true)]
+[ImageTween(xFrom=0, yFrom=0, xTo=0, yTo=0, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.15, yScaleTo=1.15,duration=15, block=false)]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="Faust"]  ——!
+[name="Faust"]  Kau memercikkan darahmu sendiri, memakai darah untuk menyalakan api?
+[name="Blaze"]  Ha, memangnya aku kelihatan seperti Caster? Orang-orang yang membakar ke sana kemari itu paling cuma amatir yang terlalu percaya diri.
+[name="Blaze"]  Maaf, ini teknik bertarung. Tunjukkan diri kalian, para penembak, kalian tak punya tempat untuk bersembunyi!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character]
+[Character(name="avg_npc_016",fadetime=1,block=true)]
+[name="Penembak Busur Silang Hantu"]  ……
+[name="Penembak Busur Silang Hantu"]  Faust, penyamarannya hilang.
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Perintah, mundur.
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Itu… apa yang terjadi?! Sejak kapan penembak jitu Reunion bersembunyi di sana?
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Penembak Busur Silang Hantu"]  Sekarang?
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Sekarang.
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Beberapa penembak jitu Reunion tiba-tiba muncul, sebagian besar di lantai dua timur dan lantai tiga selatan gedung LGD!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Awas di bawah kaki kalian, mungkin ada penyergapan di tempat yang lebih rendah!
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Keanehan di dalam gedung ini, apakah mereka juga penyebabnya?
+[Character]
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Membuat tubuh menjadi transparan dengan membiaskan udara, teknik yang bagus.
+[name="Blaze"]  Tapi kau tidak bisa menyembunyikan jejakmu sendiri, atau kalau gerakanmu terlalu besar, Arts Originium itu juga akan gagal.
+[name="Blaze"]  Benar begitu, kan?
+[Character(name="char_017_homura_3#1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ……Kau sangat pintar.
+[Character(name="char_017_homura_3#1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Blaze"]  Itu karena intel Rhodes Island yang bagus. Kau sudah tidak punya harapan, menyerah saja.
+[name="Blaze"]  Kalau kau masih mau bertarung, hmph, ada atau tidak ada bagianmu, kau harus menebus nyawa Ace dan Scout, bocah.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Penembak Busur Silang Hantu"]  Faust, kami masih punya amunisi.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Mundur. Kita sudah kehilangan keunggulan informasi. Aku akan menembaki mereka, kalian segera berpindah.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Penembak Busur Silang Hantu"]  Mengerti.
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  Kenapa kau tidak menembaknya? Faust!
+[name="Mephisto"]  Para pengawalku, cepat pergi! Hanya empat orang, hanya empat orang… dan hanya tiga di antaranya yang bisa melawan kalian!
+[name="Mephisto"]  Bertarunglah! Sobek para pendosa ini sekarang juga!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Kami bertiga, di bawah komando Dr.{@nickname}, lebih kuat dari kalian semua!
+[name="Amiya"]  Apalagi para Terinfeksi yang kau sakiti dan kau rampas akal sehatnya, di dalam kesadaran mereka hanya tersisa pikiran-pikiranmu yang berlebih, mereka bukan lagi manusia yang hidup…!
+[name="Amiya"]  Bahkan bocah bersisik di sampingmu itu belum tentu sehati denganmu, pikirannya dipenuhi kekacauan dan kesedihan…
+[name="Amiya"]  Mephisto, kaulah yang sendirian di medan perang ini!
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  ……
+[Character(name="char_002_amiya_1#7",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Kau membaca hatiku?
+[Character(name="char_002_amiya_1#7",name2="char_1508_Faust_1#1",focus=1)]
+[name="Amiya"]  Aku hanya merasakannya.
+[Character(name="char_002_amiya_1#7",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Jadi kau tidak akan tahu apa yang kupikirkan.
+[Character(name="char_002_amiya_1#7",name2="char_1508_Faust_1#1",focus=1)]
+[name="Amiya"]  ——!
+[Dialog]
+[Character]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=0.25, block=true)]
+[Delay(time=1)]
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Amiya!
+[Character]
+[Dialog]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#7",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Amiya"]  Aku baik-baik saja, tembakan busur silangnya masih bisa kutahan dengan susah payah…! Tapi kalau begini, para pengawal itu…
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_015")]
+[name="Pengawal Mephisto"]  [Suara tidak jelas]
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Kendaliku melemah!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=1)]
+[name="Faust"]  Mephisto, pergi.
+[name="Faust"]  Pasukan bantuan mereka sedang memusnahkan pasukan kita.
+[name="Faust"]  Ada beberapa pasukan yang belum pernah kita lihat. Rencana berubah, kita sudah diperhitungkan.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=2)]
+[name="Mephisto"]  ……Kenapa Reunion, lebih dari dua puluh regu kecil, dua batalion besar, masih belum ada di sini?
+[name="Mephisto"]  Kenapa Crownslayer masih belum ada di sini? Kenapa FrostNova tidak ada di sini?
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=1)]
+[name="Faust"]  Kali ini berbeda dengan Chernobog. Kita tidak memutus komunikasi musuh, musuh punya banyak pasukan bantuan, perlawanannya sangat sengit.
+[name="Faust"]  Mephisto…
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#3",focus=2)]
+[name="Mephisto"]  Kenapa mereka masih belum ada di sini!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#3",focus=1)]
+[name="Faust"]  Kalau mau tahu alasannya, kita harus melihatnya sendiri. Pergi dari sini dulu.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#1",focus=1)]
+[name="Amiya"]  Blaze, aku sudah hampir mencapai batasku, bisakah kalian?
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]  Tidak masalah, aku dan si marga Ch'en itu, seharusnya cukup!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Blocker(a=0, fadetime=0.8, block=true)]
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#3",focus=1)]
+[name="Faust"]  Cepat!
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  Siapa yang mengizinkanmu pergi?
+[Character(name="char_1507_Mephisto_1#3")]
+[name="Mephisto"]  Kau… Para pengawal! Bunuh dia! Bunuh dia!
+[Character(name="avg_npc_015")]
+[name="Pengawal Mephisto"]  Krek… krek!!!
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Tch, belasan bergerak bersama, merepotkan juga.
+[Character(name="avg_npc_015")]
+[CameraShake(duration=1, xstrength=12, ystrength=18, vibrato=30, randomness=90, fadeout=false)]
+[name="Pengawal Mephisto"]  [Raungan]!!!
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Mereka akan menyerang, Ch'en!
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  Terima kasih, Operator Rhodes Island. Sekarang tidak ada yang menggangguku.
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Hah?
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"] (Uhuk, masih belum bisa? Aku bahkan tidak bisa membuatnya bersentuhan sepenuhnya dengan udara… sudahlah, sampai sejauh ini, seharusnya cukup.)
+[name="Ch'en"] (Chixiao, setidaknya saat ini…)
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  “Warnanya meluap merah—”
+[Dialog]
+[Character(name="avg_npc_015",name2="avg_npc_015")]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=0.7, r=1, g=0, b=0, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[Character(name="avg_npc_015",name2="avg_npc_015")]
+[name="Pengawal Mephisto"]  ……Guah!
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  ……Tidak mungkin.
+[Character(name="avg_npc_015",name2="avg_npc_015")]
+[name="Pengawal Mephisto"]  Uh, uh… ugh…
+[name="Pengawal Mephisto"]  (Bahasa Ursus) Te… rima kasih…
+[Character(fadetime=2,block=true)]
+[Delay(time=2)]
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  ……
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Kau baru saja menghunus pedang, kan? Sekali tebas? Belasan makhluk seperti itu? Semuanya musnah?
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Pedang itu…
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Amiya, ada beberapa hal yang sebaiknya tidak kuucapkan sembarangan lagi, ya.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  Hmph.
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  Kau… kau telah… a… pa…
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=0.7, r=1, g=0, b=0, fadetime=0.02, block=true)]
+[Blocker(a=0, r=1, g=0, b=0, fadetime=0.25, block=true)]
+[Delay(time=0.6)]
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Minggir!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Kau juga tidak bisa kabur.
+[Character(name="char_1508_Faust_1#1")]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=0.7, r=1, g=0, b=0, fadetime=0.02, block=true)]
+[Blocker(a=0, r=1, g=0, b=0, fadetime=0.25, block=true)]
+[Character(name="char_1508_Faust_1#1")]
+[CameraShake(duration=2, xstrength=8, ystrength=6, vibrato=30, randomness=20, fadeout=true, block=false)]
+[name="Faust"]  Gu…!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=2)]
+[name="Mephisto"]  Faust, Faust! Kau terluka, kau, ti… tidak… tidak!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=1)]
+[name="Faust"]  ……
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  Sudah berakhir.
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Belum.
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  Kau?!
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=0.25, block=true)]
+[Delay(time=1)]
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  Uhuk, uhuk, kau memancingku mendekat lalu menembak?
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Bukankah kau berhasil menahannya.
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Mereka akan kabur memanfaatkan ledakan itu!
+[Character]
+[Dialog]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Delay(time=1)]
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Wuah, ledakan berantai?
+[name="Blaze"]  Ah, seluruh atap runtuh, rasanya kita tidak bisa mengejar mereka?
+[Character(name="char_010_chen_1#5",name2="char_017_homura_3#1",focus=1)]
+[name="Ch'en"]  Separuhnya karena kau yang membelahnya tadi.
+[Character(name="char_010_chen_1#5",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]  Ya mau bagaimana lagi.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Background(image="bg_uptown_2", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=1)]
+[name="Faust"]  Sekarang, cepat pergi.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=2)]
+[name="Mephisto"]  Tidak, aku akan menunggu di sini, sampai mereka…
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=1)]
+[name="Faust"]  Langkah ini gagal. Kau harus pergi.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#3",focus=2)]
+[name="Mephisto"]  Gagal, gagal? Tidak mungkin!
+[name="Mephisto"]  Bukankah semuanya sudah direncanakan… Bukankah aku sudah sejak lama mengumpulkan Reunion?
+[name="Mephisto"]  Pengkhianatan? Kebocoran? Siapa sebenarnya? Kenapa LGD tahu penyebaran dan rencana kita?
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#3",focus=1)]
+[name="Faust"]  Cepat pergi!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=2)]
+[name="Mephisto"]  Kalau bukan pengkhianat, lalu siapa sebenarnya yang melakukannya!
+[name="Mephisto"]  Kak Talulah tidak mungkin berbuat salah, jadi dia sengaja…
+[name="Mephisto"]  Tidak, tidak mungkin, kenapa dia sengaja merancang begini?
+[name="Mephisto"]  ……Faust, aku tidak mau mengakui ini kegagalan kita. Aku tidak percaya.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#4",focus=1)]
+[name="Faust"]  Lompat! Aku akan menangkapmu!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=2)]
+[name="Mephisto"]  ……Baik.
+[Dialog]
+[Character]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image(image="avg_5_8_ruins",screenadapt="coverall", block=true)]
+[ImageTween(xFrom=0, yFrom=0, xTo=30, yTo=30, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.1, yScaleTo=1.1, duration=20)]
+[Blocker(a=0, fadetime=2, block=true)]
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.6, crossfade=1.5, delay=0.5)]
+[Character(name="char_017_homura_3#3")]
+[name="Blaze"]  Aduh, lihat kehancuran ini, kau harus memperbaiki gedung ini baik-baik, Pak Perwira.
+[name="Blaze"]  Sayang sekali, dua bocah itu tetap berhasil kabur.
+[name="Blaze"]  Sisa orang-orang tak berotak itu menyerbu seperti kawanan binatang yang ketakutan, menundukkan mereka semua ternyata cukup sulit.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Setidaknya kita berhasil merebut kembali LGD.
+[name="Amiya"]  Meski hanya sementara, ini tetap kemenangan kita.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image]
+[Character]
+[Background(image="bg_rooftop", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_010_chen_1#1",name2="char_002_amiya_1#1",focus=1)]
+[name="Ch'en"]  Amiya…
+[Character(name="char_010_chen_1#6",name2="char_002_amiya_1#1",focus=1)]
+[name="Ch'en"]  ——
+[Character(name="char_010_chen_1#5",name2="char_002_amiya_1#1",focus=1)]
+[name="Ch'en"]  Bagaimana Rhodes Island bisa mundur dari Chernobog?
+[Character(name="char_010_chen_1#5",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]  Operator Rhodes Island ini, Nona Blaze, datang tepat waktu untuk membantu kami.
+[name="Amiya"]  Ada juga seorang perwira Lungmen yang suaranya sangat keras menjemput kami di luar kota yang hancur…
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Kalau saja sejak awal LGD tidak tinggal diam, prosesnya akan lebih lancar.
+[Dialog]
+[Character(name="char_010_chen_1#1")]
+[Delay(time=1.6)]
+[Character(name="char_017_homura_3#1",name2="char_010_chen_1#1",focus=1)]
+[name="Blaze"]  Aku masih berpikir apakah kau akan mengatakan sesuatu seperti kau bisa melakukannya tanpa bantuan Rhodes Island, kau lebih memilih mati bersama mereka, dan semacamnya.
+[name="Blaze"]  Lumayan, ternyata kau belum sekolot itu. Ada lagi yang mau kau katakan? Kalau tidak ada, aku mau kembali ke Rhodes Island.
+[Character(name="char_017_homura_3#1",name2="char_010_chen_1#3",focus=2)]
+[name="Ch'en"]  Rhodes Island ternyata punya kendaraan terbang seperti itu.
+[Character(name="char_017_homura_3#1",name2="char_010_chen_1#3",focus=1)]
+[name="Blaze"]  Ah, Rhodes Island masih punya banyak hal yang akan membuatmu terkejut.
+[Character(name="char_017_homura_3#1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Kami sama seperti Rhodes Island, tidak ingin menghabiskan semua kartu di tangan.
+[Character(name="char_017_homura_3#1",name2="char_010_chen_1#1",focus=1)]
+[name="Blaze"]  Jangan-jangan Rhodes Island juga termasuk kartumu?
+[Character(name="char_017_homura_3#1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ——
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Ch'en, Inspektur Ch'en… saluran independen.
+[name="Anggota LGD"]  Ada komunikasi.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Halo.
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Wei Yenwu"]  Inspektur Ch'en, kau bekerja dengan sangat baik.
+[name="Wei Yenwu"]  Apakah Inspektur Swire ada di saluran ini?
+[Dialog]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="2", name="char_308_swire_1#5", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Swire"]  Ada.
+[Dialog]
+[CharacterCutin(widgetID="2",fadetime=0.5,block=true)]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Wei Yenwu"]  Tolong laporkan kemajuan saat ini kepadaku.
+[Dialog]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[CharacterCutin(widgetID="2", name="char_308_swire_1#5", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Swire"]  Rhodes Island juga sudah diselamatkan, semua batalion sudah kuatur. Mengatur dan memimpin, menghabiskan tiga malam penuh, lho.
+[name="Swire"]  Lalu, bagaimana dengan Inspektur Ch'en?
+[Dialog]
+[CharacterCutin(widgetID="2",fadetime=0.5,block=true)]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Aku sudah merebut kembali—
+[name="Ch'en"]  ……
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  ——Dengan bantuan Rhodes Island, aku sudah merebut kembali LGD. Kabar ini akan disampaikan kepada seluruh Reunion melalui mulut komandan Reunion.
+[name="Ch'en"]  Seluruh Reunion yang bersembunyi di Lungmen sudah berkumpul di distrik ini, dan mengikuti semua rute yang kita blokade dan kita siapkan, mereka sudah memasuki setiap titik penyergapan.
+[name="Ch'en"]  Selanjutnya, kita hanya perlu menunggu serangan balasan mereka.
+[name="Ch'en"]  Tugasku sudah selesai.
+[Character(name="char_empty",name2="char_010_chen_1#5",focus=1)]
+[name="Wei Yenwu"]  Beberapa rekan kalian yang lain juga sudah menyerahkan laporan mereka kepadaku, tugas tahap sebelumnya sudah diselesaikan dengan sempurna oleh semuanya. Kalian bekerja dengan sangat baik.
+[name="Wei Yenwu"]  Kalau begitu, kita harus masuk ke tahap berikutnya.
+[Dialog]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

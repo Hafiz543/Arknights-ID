@@ -1,0 +1,189 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十九关（后）
+[Background(image="bg_wild_a", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Blocker(a=0.3, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0,fadetime=0.1, block=true)]
+[playsound(key="$p_imp_blunt_h", volume=0.7)]
+[playsound(key="$p_imp_sword_n", volume=0.3, delay=0.4)]
+[CameraShake(duration=0.6, xstrength=14, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Anggota Reunion"]   Jangan biarkan mereka lewat!!
+[name="Anggota Reunion"]   W pasti sudah membawa Misha pergi——————!
+[name="Anggota Reunion"]   Jangan biarkan orang-orang ini berhasil!!
+[Dialog]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$p_imp_blunt_h")]
+[Character(name="char_136_hsguma")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[name="Hoshiguma"]   ——Minggir! Jangan buru-buru mencari mati!
+[Character(fadetime=0)]
+[Dialog]
+[name="Anggota Reunion"]   Uh, uwaa!!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Oh, ooh……cara bertarung yang sekasar ini mengingatkanku pada seseorang di Rhodes Island.
+[name="Franka"]   Dia dan Inspektur Hoshiguma mungkin, mungkin akan punya banyak bahan obrolan, ya?
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Jangan hanya berdiri di sana, Franka!
+[name="Liskarm"]   Cepat lakukan sesuatu!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Baiklah, baiklah.
+[Character(fadetime=0)]
+[Dialog]
+[Delay(time=0.5)]
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Ha, legenda inspektur Lungmen itu ternyata benar……
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Jangan lengah.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Bukan apa-apa——
+[name="Exusiai"]   Aku sedang melihat orang lain! Dor!
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$p_atk_smg_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(fadetime=0)]
+[Dialog]
+[name="Penyihir Reunion"]   Ugh!
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Kelompok penembak di lantai dua reruntuhan itu, akulah yang menemukannya, lho?
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Hebat.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Hehe.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   ……Ayo pergi.
+[name="Texas"]   Kita tidak bisa membiarkan majikan kita bertarung sendirian.
+[Character(fadetime=0)]
+[Dialog]
+[Delay(time=0.5)]
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Franka, apakah kau menemukan Misha?
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=1)]
+[name="Franka"]   Tidak ada jejaknya di mana pun.
+[name="Franka"]   W mungkin sudah membawanya pergi——
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   ……
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Franka"]   Tch, gerakannya terlalu cepat——
+[playsound(key="$e_skill_skulsrexplo", volume=0.3)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[Character(name="char_002_amiya_1#7")]
+[StopMusic]
+[name="Amiya"]   ……?
+[name="Amiya"]   Di mana terjadi……ledakan?
+[name="Amiya"]   Franka, kumpulkan semua tim, bantu LGD!
+[playsound(key="$e_skill_skulsrexplo", volume=0.5)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[Character(name="char_015_lmg", name2="char_002_amiya_1#7", focus=1)]
+[PlayMusic(intro="$m_bat_game02_intro", key="$m_bat_game02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[name="Anggota LGD"]   Kalian dari Rhodes Island, hati-hati sekali!
+[name="Anggota LGD"]   Musuh ini, dia, dia……
+[name="Anggota LGD"]   Dia……
+[Character(name="char_015_lmg", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   ——Apa yang terjadi? Kenapa kau tidak bicara?
+[name="Amiya"]   Musuh——
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ……Eh?!
+[name="Amiya"]   Itu……?
+[name="Amiya"]   Ba, bagaimana mungkin……!
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   ————Apa?
+[name="Ch'en"]   Tch, trik apa ini?
+[Character(fadetime=0)]
+[Dialog]
+[CameraShake(duration=1, xstrength=14, ystrength=20, vibrato=30, randomness=90, fadeout=true)]
+[name="Anggota Reunion"]   ——
+[name="Anggota Reunion"]   Ini keajaiban, keajaiban!
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ————
+[name="Amiya"]   Kenapa?
+[playsound(key="$e_skill_skulsrexplo", volume=0.7, delay=0.4)]
+[CameraShake(duration=1, xstrength=14, ystrength=20, vibrato=30, randomness=90, fadeout=true)]
+[Character(name="char_010_chen_1#2", name2="char_002_amiya_1#5", focus=1)]
+[name="Ch'en"]   Jangan melamun! Cari perlindungan!
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]   ……
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, initr=2, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[Blocker(r=0.6, g=0.3, a=1, fadetime=0.1, block=true)]
+[Character]
+[Background]
+[Image(image="bg_1_back", fadetime=0.5, xScale=1, yScale=1, )]
+[ImageTween(image="bg_1_back", xScaleTo=1.3, yScaleTo=1.3, xFrom=0, xTo=-100, duration=20, block=false)]
+[Blocker(r=0.6, g=0.3, a=0, fadetime=1, block=true)]
+[Blocker(a=0.3, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0,fadetime=0.1, block=true)]
+[name="Anggota Reunion"]   Keajaiban terjadi!!
+[name="Anggota Reunion"]   ————Apakah itu kau……apakah itu kau!!!
+[delay(time=1)]
+[name="Anggota Reunion"]   ——Dia baik-baik saja!!
+[name="Anggota Reunion"]   Dia, dia baik-baik saja!
+[delay(time=1)]
+[name="Anggota Reunion"]   Skullshatterer masih hidup!!
+[Blocker(a=0.3, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0,fadetime=0.1, block=true)]
+[name="Anggota Reunion"]   Skullshatterer! Benar-benar Skullshatterer!!
+[delay(time=1)]
+[Blocker(a=0.3, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0,fadetime=0.1, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=15, randomness=90, fadeout=true, block=false)]
+[name="Anggota Reunion"]   Hore!!
+[Dialog]
+[Background(screenadapt="coverall", screenadapt="coverall", image="bg_wild_a", width=1, height=1, fadetime=1)]
+[Image(fadetime=0.5, block=true)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]   ……Mungkinkah……
+[name="Amiya"]   ……Tidak……
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Reunion……apakah moral mereka naik karena kemunculan pemimpin mereka.
+[name="Ch'en"]   Akan semakin sulit untuk mengalahkan mereka.
+[Dialog]
+[Character(fadetime=0)]
+[Delay(time=1)]
+[Character(name="char_1500_skulsr", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   ……Situasinya sangat berat, Skullshatterer.
+[name="Anggota Reunion"]   Tapi setidaknya……kau kembali.
+[name="Anggota Reunion"]   ——Bagus sekali……benar-benar……bagus sekali.
+[name="Anggota Reunion"]   Misha seharusnya juga sudah pergi.
+[Character(name="char_1500_skulsr", name2="char_1002_nsabr_2", focus=1)]
+[name="Skullshatterer"]   ……
+[Character(name="char_1500_skulsr", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Dengan begitu, kita bisa bertarung habis-habisan!
+[Character(name="char_1500_skulsr", name2="char_1002_nsabr_2", focus=1)]
+[name="Skullshatterer"]   ——Aku akan tetap di sini, menahan mereka.
+[name="Skullshatterer"]   Kalian, cepat pergi.
+[name="Skullshatterer"]   Aku akan melindungi kalian——
+[Character(name="char_1500_skulsr", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Apa yang kau katakan, Skullshatterer.
+[name="Anggota Reunion"]   Bukankah kita sudah lama bilang, kita akan kembali ke Ursus bersama, dan memberi pelajaran pada orang-orang itu?
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   ……
+[name="Skullshatterer"]   Jaga dirimu baik-baik, jangan mati.
+[Dialog]
+[Character(fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]   ……
+[name="Amiya"]   Ti, tidak mungkin……
+[Delay(time=1)]
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]   Apa yang kau lakukan berdiri terpaku di sana!
+[name="Ch'en"]   Hoshiguma, segera hubungi anggota LGD di sekeliling luar!
+[name="Ch'en"]   Perangkap dan penyergapan sudah hampir semuanya kami singkirkan, dan tidak ditemukan jejak pemimpin musuh W maupun target misi.
+[name="Ch'en"]   Sekarang, ubah target operasi!
+[name="Ch'en"]   Segera rapatkan pengepungan dan serang Reunion bersama-sama!
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]  Kenapa……
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.1, block=true)]
+[name="Amiya"]  ……Kenapa bisa begini……
+[name="Amiya"]  Tidak……
+[Delay(time=1)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

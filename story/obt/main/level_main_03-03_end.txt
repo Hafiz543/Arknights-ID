@@ -1,0 +1,145 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十五关（后）
+[Background(image="bg_wild_a", width=1, height=1, fadetime=1)]
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2,fadetime=1,block=true)]
+[name="Skullshatterer"]   Lihat.
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Hm……
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Ini, pelatuknya.
+[name="Skullshatterer"]   Asal kau pasang amunisinya begini……
+[name="Skullshatterer"]   Bidik musuh, lalu tekan pelatuknya.
+[name="Skullshatterer"]   Setelah itu, amunisinya akan melesat——
+[name="Skullshatterer"]   Lalu, pegang gagangnya.
+[name="Skullshatterer"]   Berkonsentrasilah…… dan gunakan Arts.
+[name="Skullshatterer"]   Dengan begitu, kau bisa meledakkan amunisinya.
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Aku tidak tahu apakah aku bisa……
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Kau pasti bisa.
+[name="Skullshatterer"]   Aku merasakan hal yang sama dalam dirimu seperti yang ada padaku.
+[name="Skullshatterer"]   Bayangkanlah……
+[name="Skullshatterer"]   Nih, pegang batu Originium ini.
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Ugh……
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Berkonsentrasilah.
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   ——
+[name="Misha"]   Telapak tanganku agak…… panas.
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Benar!
+[name="Skullshatterer"]   Benar saja, benar saja……
+[name="Skullshatterer"]   Misha, kau memang, memang…… haha, haha……
+[name="Skullshatterer"]   Kau memang…… milikku……
+[Delay(time=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]   ……Pergi! Skullshatterer, cepat mundur!
+[name="Anggota Reunion"]   Tambang ini tidak bisa ditinggali lagi!
+[Character(name="char_1002_nsabr_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Apa yang terjadi?!
+[Character(name="char_1002_nsabr_1", name2="char_1500_skulsr", focus=1)]
+[name="Anggota Reunion"]   Ini serangan Rhodes Island! Kita diserang!
+[Character(name="char_1002_nsabr_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   —————
+[name="Skullshatterer"]   Bajingan-bajingan ini————
+[name="Skullshatterer"]   Jangan panik, atur semua orang untuk melakukan serangan balasan!
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Skullshatterer……
+[name="Misha"]   Kalau itu Rhodes Island…… kita……
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ——Kenapa? Kau mau aku bernegosiasi dengan Rhodes Island?
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Mereka, mereka pasti akan membantu para Terinfeksi.
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   Begitu banyak saudaraku yang mati di tangan Rhodes Island——
+[name="Skullshatterer"]   Tapi kau memintaku bernegosiasi dengan mereka?
+[name="Skullshatterer"]   Saudara-saudaraku, mereka semua Terinfeksi!
+[name="Skullshatterer"]   Rhodes Island yang mengklaim akan menyelamatkan para Terinfeksi, pernahkah mereka membantu mereka?
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=15, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.3, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0,fadetime=0.1, block=true)]
+[name="Skullshatterer"]   Sebenarnya apa yang telah membutakan matamu?!
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Aku, aku tidak tahu……
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ——Maafkan aku.
+[name="Skullshatterer"]   Aku agak terbawa emosi.
+[name="Skullshatterer"]   Hanya saja, memang——
+[name="Skullshatterer"]   Para Terinfeksi akhirnya memiliki secercah harapan——Reunion.
+[name="Skullshatterer"]   Tapi Rhodes Island, mereka yang juga Terinfeksi, malah datang di saat seperti ini untuk menyakiti dan membantai kami!
+[name="Skullshatterer"]   Bukankah mereka itu pengkhianat?
+[name="Skullshatterer"]   Apa yang kau rencanakan untuk dibicarakan dengan pengkhianat?!
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Apakah para Terinfeksi harus saling membunuh?
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Lalu apa yang harus kulakukan……
+[name="Skullshatterer"]   Apakah aku harus membiarkan saudaraku mati begitu saja?
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   ……
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Tidak apa-apa.
+[name="Skullshatterer"]   Kami akan melindungimu.
+[name="Skullshatterer"]   Kau juga, jaga dirimu baik-baik……
+[name="Skullshatterer"]   Jangan sampai terkena imbas pertarungan.
+[name="Skullshatterer"]   Hati-hatilah……
+[Character(name="char_012_misa_1", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Kau…… harus kembali……
+[name="Misha"]   Aku baru saja……
+[Character(name="char_1500_skulsr")]
+[Background(fadetime=1)]
+[name="Skullshatterer"]   Hm, aku akan kembali untuk mencarimu.
+[name="Skullshatterer"]   Saat itu, kita pulang bersama——
+[Character(name="char_012_misa_1")]
+[name="Misha"]   ……Hm.
+[Dialog(fadetime=0.5)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Background(screenadapt="coverall", image="bg_wild_a", width=1, height=1, fadetime=1)]
+[Character(name="char_1504_cqbw")]
+[name="W"]   Yo.
+[name="W"]   Masih butuh bantuanku, kan?
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Benar.
+[name="Skullshatterer"]   Sebenarnya…… aku merasa situasinya agak berbeda dari yang dikatakan Talulah.
+[name="Skullshatterer"]   Musuh lebih kuat dari yang kami bayangkan.
+[name="Skullshatterer"]   Jadi, kau harus melindungi Misha.
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=1)]
+[name="W"]   Aku tidak punya kewajiban itu, kan?
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Kau punya.
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=1)]
+[name="W"]   Oke, oke.
+[name="W"]   Tapi, hanya melindungi Misha saja tidak cukup, kan?
+[name="W"]   Kalau kita gagal, mereka akan terus mengejar kita.
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ——
+[name="Skullshatterer"]   Apa rencanamu?
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=1)]
+[name="W"]   Skullshatterer, aku sudah pernah memberitahumu, kan?
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ……Aku ingat.
+[name="Skullshatterer"]   ——Asal kita menghabisi target itu, situasi perang bisa berbalik seketika.
+[name="Skullshatterer"]   Dr.{@nickname}……
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=1)]
+[name="W"]   Benar. Membunuh komandan musuh, mudah, kan.
+[name="W"]   Orang berkerudung di samping kelinci itu.
+[name="W"]   Semua pertempuran Rhodes Island dikomandoi oleh orang ini.
+[name="W"]   Asal kita membunuhnya, krek!
+[name="W"]   Otak Rhodes Island akan mati.
+[name="W"]   Semuanya akan jadi gampang~
+[name="W"]   Orang kita tidak banyak lagi, taktik yang bisa dipakai pun sedikit.
+[name="W"]   Di depan tambang ada tempat penyergapan yang bagus.
+[name="W"]   Caster-ku di sini akan membantumu menutupi——kau tahu apa yang harus dilakukan, kan?
+[name="W"]   Bawahanku akan memancing mereka ke sini.
+[name="W"]   Manfaatkan kesempatan ini baik-baik~
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Aku mengerti.
+[name="Skullshatterer"]   ——Tolong jaga Misha untukku.
+[Character(name="char_1504_cqbw", name2="char_1500_skulsr", focus=1)]
+[name="W"]   Tidak masalah~
+[name="W"]   Huh. Kalau begitu…… semoga beruntung.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,151 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_lungmen_m", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Tidak menunggu terlalu lama, kan? Rapat LGD sedikit memakan waktu.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Tidak apa-apa, Inspektur Ch'en.
+[name="Amiya"]  （Inspektur Ch'en, seolah tidak terjadi apa-apa……）
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Bagaimana situasinya?
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Regu pengintai Rhodes Island sudah memberikan beberapa informasi yang berguna.
+[name="Amiya"]   Aku sudah merangkumnya, dan memilih beberapa yang mungkin menarik minatmu.
+[name="Amiya"]   Ah…… Inspektur Hoshiguma……
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Jangan dipikirkan. Aku juga ingin mendengarkan sedikit.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Lanjutkan, Amiya, tidak apa-apa.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Baik. Berdasarkan petunjuk yang didapat Rhodes Island dari sebagian Terinfeksi——
+[name="Amiya"]   Regu pengintai sudah menemukan sebagian sarang Reunion di kawasan warga sipil Lungmen.
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]   Lalu?
+[Character(name="char_010_chen_1#5", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Ada beberapa regu Reunion yang sedang merencanakan serangan terhadap kekuatan pertahanan Lungmen.
+[name="Amiya"]   Kami bahkan menemukan satu jalur yang dipakai Reunion untuk menyusup ke dalam.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Huh, sungguh berani.
+[name="Ch'en"]   LGD Lungmen diremehkan, ya.
+[name="Ch'en"]   Bagaimana dengan reruntuhan kota satelit Chernobog itu?
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Rhodes Island punya beberapa regu pengintai yang sedang bertugas di kota satelit itu secara bersamaan.
+[name="Amiya"]   Di sana memang berkeliaran banyak anggota Reunion, sementara penduduk aslinya hampir semuanya tidak diketahui keberadaannya.
+[name="Amiya"]   Ada satu regu yang bahkan sudah bertempur dengan Reunion lebih dari tiga kali.
+[name="Amiya"]   Hanya saja, dengan jumlah informasi saat ini, kami belum bisa memastikan apa hubungan kota satelit ini dengan aksi Reunion……
+[name="Amiya"]   Tapi aku menyarankan agar kota satelit ini dijadikan salah satu target operasi utama berikutnya.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   ……Begitu, ya.
+[name="Ch'en"]   Hoshiguma, tolong ambilkan laporan itu. Di laci ketiga di sebelah kiri mejaku.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Sekarang? Baiklah.
+[Dialog(fadetime=0.3)]
+[Character(fadetime=0.4)]
+[Delay(time=0.3)]
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Kau lanjutkan.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Ya, jadi kesimpulannya……
+[name="Amiya"]   Rhodes Island menyarankan agar dilancarkan satu operasi gabungan untuk membasmi Reunion di dalam Lungmen sepenuhnya.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Tidak bagus.
+[name="Ch'en"]   LGD tidak akan mengizinkannya.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]   ……Apa? Inspektur Ch'en……?
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#6", focus=1)]
+[name="Ch'en"]   Kubilang, tidak bisa.
+[name="Ch'en"]   Kau adalah Terinfeksi.
+[name="Ch'en"]   Kalau terus menjalankan misi di kawasan kumuh, itu hanya akan menimbulkan kerusuhan yang lebih besar.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   ……
+[Character(name="char_010_chen_1", name2="char_002_amiya_1", focus=1)]
+[name="Ch'en"]   Ini keputusan LGD.
+[Character(name="char_010_chen_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   Tapi——
+[PlaySound(key="$phone")]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ah, sebentar, aku angkat dulu……
+[name="Amiya"]   Ini Amiya.
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="???"]   A-apa ini Amiya?
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ……! Jessica?
+[Character(name="char_002_amiya_1#6", focus=-1)]
+[name="Jessica"]   Ya, ini Jessica……
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Apa kau sedang menjalankan operasi rahasia, suaramu pelan sekali……
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Jessica"]   Kami menemukan di reruntuhan kota satelit……
+[name="Jessica"]   ……pemimpin Reunion.
+[name="Jessica"]   Dan ada…… dua orang.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Apa?!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Anjing yang kehilangan tuannya pulang dengan ekor terjepit seperti ini?
+[Character(name="char_1504_cqbw")]
+[name="W"]  Aku bukan bagian dari ras rendahan seperti kalian, lho.
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   ——Kalau saja kau tidak berhasil menyelesaikan misi, pasti sudah kutambahkan satu atau dua bekas luka di wajahmu itu.
+[Character(name="char_1504_cqbw")]
+[name="W"]  Merepotkan anak kecil yang kehilangan tangan dan kaki karena ledakan untuk merias wajahku dengan mulutnya, sungguh tidak enak hati, ya.
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Heh.
+[Character(name="char_1504_cqbw")]
+[name="W"]  Kita berdua bertengkar mulut——tidak ada gunanya.
+[Character(name="char_1504_cqbw", name2="char_1507_Mephisto_1", focus=2)]
+[name="Mephisto"]   Untuk sementara kuakui.
+[name="Mephisto"]   Jadi, ikannya sudah terpancing?
+[Character(name="char_1504_cqbw", name2="char_1507_Mephisto_1", focus=1)]
+[name="W"]  Pasti. Tinggal lihat apakah si tua Patriot itu bisa membawa barang aslinya pulang.
+[name="W"]  Ngomong-ngomong, kau cukup takut pada kakek tua itu, kan?
+[Character(name="char_1504_cqbw", name2="char_1507_Mephisto_1#3", focus=2)]
+[name="Mephisto"]   Suasana hatiku sudah agak memburuk.
+[Character(name="char_1504_cqbw", name2="char_1507_Mephisto_1#3", focus=1)]
+[name="W"]  Aduh, maaf.
+[name="W"]  Tapi sebelum memancing ikan besar, kan.
+[name="W"]  Bagaimana kalau kita berdua saling bersabar dulu?
+[Character(name="char_1504_cqbw", name2="char_1507_Mephisto_1", focus=2)]
+[name="Mephisto"]   Hmph. Ya.
+[name="Mephisto"]   Aku harus menyelesaikan yang kecil-kecil ini dulu.
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Kalian dari Rhodes Island, keluarlah.
+[name="Mephisto"]   ——Berusaha bersembunyi di hadapanku itu sama sekali mustahil, lho.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   Jessica, jangan!
+[name="Meteorite"]   Ini mungkin jebakan……!
+[Character(name="char_259_Jessica_1#3")]
+[name="Jessica"]   Dia menemukan kita! Kita harus——
+[name="Jessica"]   Kalau kita bisa menjatuhkan pemimpin musuh, kita…… harus……!
+[PlaySound(key="$p_imp_grenade_n")]
+[PlaySound(key="$d_gen_explo_n", delay=0.3)]
+[Delay(time=1)]
+[Character(name="char_1507_Mephisto_1#5")]
+[name="Mephisto"]   Hm, ternyata memang di sana.
+[name="Mephisto"]   Kucing kecil dari mana ini~
+[name="Mephisto"]   Ini bukan tempat untuk bermain-main seenaknya, lho.
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Hei, kalian.
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Ya!!
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   ——Sebelum menikmati mangsa yang berlimpah——
+[name="Mephisto"]   Cicipi dulu yang kecil.
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Ohhh, ohhh!!
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Tch!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

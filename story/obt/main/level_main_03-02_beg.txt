@@ -1,0 +1,65 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十四关（前）
+[Background(screenadapt="coverall", image="bg_wild_m", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Akhirnya kau sampai, Hoshiguma.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Maaf, orang itu menahanku lama sekali.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Kau terluka?
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Tidak.
+[name="Hoshiguma"]   Tapi aku memang terkejut dengan kekuatan Terinfeksi itu.
+[name="Hoshiguma"]   Tim Inspeksi Khusus memperkuat pertahanan distrik utama Lungmen.
+[name="Hoshiguma"]   Yang kubawa ini adalah seluruh regu yang bisa dikerahkan.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ……Tim Inspeksi Khusus, benar-benar ditahan oleh dia sendirian?
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Sebelum melihat sendiri, aku juga tidak percaya.
+[name="Hoshiguma"]   Orang itu memang sekuat itu.
+[name="Hoshiguma"]   Lagipula, dia bahkan agak……tidak fokus?
+[name="Hoshiguma"]   Ngomong-ngomong, orang-orang di sampingmu ini—
+[name="Hoshiguma"]   Apa mereka Rhodes Island?
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Kepala Ch'en, orang ini……?
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Elite Tim Inspeksi Khusus, Hoshiguma.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Kalian Rhodes Island?
+[name="Hoshiguma"]   Eh, anak sekecil ini juga orang Rhodes Island?
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Dia itu pemimpinnya.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Ke-Kepala Ch'en.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Wah……
+[name="Hoshiguma"]   Tidak usah tanya yang lain.
+[name="Hoshiguma"]   Sekarang, kalian punya rencana apa?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Dua personel operasi khusus kami sudah mengetahui ke mana perginya para penculik itu.
+[name="Amiya"]   Mereka sedang mengikuti kelompok Reunion ini, kita bisa bergerak mengikuti petunjuk mereka.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Boleh juga.
+[name="Hoshiguma"]   Ch'en Tua, pujianmu waktu itu memang tepat sasaran.
+[name="Hoshiguma"]   Orang-orang ini sangat ahli.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Kepala Ch'en……memuji kami?
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Heh.
+[name="Ch'en"]   Hoshiguma, kumpulkan semua regu LGD, saatnya bergerak.
+[name="Ch'en"]   Rhodes Island, kalian yang memimpin jalan.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ——Mengerti. Tentu saja, Reunion sepertinya meninggalkan beberapa personel tempur untuk menahan kami.
+[name="Amiya"]   Mereka sedang bersembunyi di sepanjang rute—
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Itu mudah.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ya, asal kita bergerak hati-hati, kita bisa menemukan jejak mereka dan menyerang lebih dulu.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   Bagus!
+[name="Hoshiguma"]   Biar kulihat, apakah Rhodes Island bertarung sama ahlinya!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

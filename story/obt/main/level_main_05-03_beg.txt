@@ -1,0 +1,64 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三关（前）
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Background(screenadapt="coverall", image="bg_uptown_2",fadetime=1,screenadapt="coverall")]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[name=""]   11:11 A.M. Cuaca/Hujan Rintik
+[name=""]   Lungmen, Distrik Tengah, Sanchuangzai, di luar Gudang Muhe,
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Pengintaian kasar sudah selesai. Titik pengamatan kita cukup tersembunyi, sekeliling gudang kosong, tak ada seorang pun.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Bahan bangunan yang ditumpuk banyak-banyak, lokasi konstruksi yang terbengkalai, jejak seretan dan penataan terlihat jelas.
+[name="Ch'en"]  Sudah pasti Reunion sudah memasang penyergapan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Ch'en Tua, informanmu itu Ah Fa.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ……Iya. Jadi kau tetap mendengarnya juga.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Aku sudah berusaha sebisa mungkin untuk tidak mendengarkan.
+[name="Hoshiguma"]  Aku sudah mengenalnya sangat lama, sampai hari ini setidaknya sepuluh tahun. Mustahil aku tidak mengenali suaranya.
+[name="Hoshiguma"]  Sejak kapan kau menjadikannya informan?
+[name="Hoshiguma"]  Dia sudah terinfeksi lebih dari setahun lalu, tiba-tiba menghilang dari bar tempatnya mencari nafkah, meninggalkan gelas yang setiap hari dilapnya sampai bersih itu berdebu di sana.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Mungkin lebih awal lagi.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Setidaknya soal ini, kau seharusnya memberitahuku.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Mungkin sebentar lagi hujan. Segera mulai pemeriksaan, usir musuh keluar dari titik penyergapan mereka.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  ——Hah.
+[name="Hoshiguma"]  Tak ada waktu. Darahnya sudah tak banyak lagi yang bisa mengalir.
+[name="Hoshiguma"]  Aku akan memancing tembakan, menarik semua Reunion keluar. Kalian kepung mereka, akhiri pertempuran ini.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Terlalu berbahaya.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Ini cara tercepat. Kali ini, kau bisa percaya padaku.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Aku selalu percaya padamu.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Kerjakan sesuai perintah Inspektur Hoshiguma. Cepat bergerak.
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Siap!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",fadetime=1,block=true,focus=2)]
+[Delay(time=1)]
+[name="Ch'en"]  Hoshiguma, aku sudah siap.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Nah, begitu baru benar! Aku akan menghancurkan semua titik penyergapan dan memaksa mereka semua keluar. Beri aku tiga menit.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Jangan gegabah, kau mau bertarung sendirian selama tiga menit dan menghancurkan semua titik penyergapan? Jangan sampai kepalamu panas!
+[name="Ch'en"]  Kalau kau sampai membuat kesalahan sekecil apa pun, aku akan langsung memerintahkan serangan!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Tidak. Beri aku tiga menit.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  ……Hanya tiga menit.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Aku berangkat.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

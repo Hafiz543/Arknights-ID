@@ -1,0 +1,197 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十四关（后）
+[Background(screenadapt="coverall", image="bg_wild_a", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Kau Misha, kan?
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=1)]
+[name="Misha"]   ……
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Halo.
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=1)]
+[name="Misha"]   ……?
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   ……Sudah lama mendengar tentangmu dari Skullshatterer, hari ini akhirnya aku bertemu denganmu.
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=1)]
+[name="Misha"]   ……Kau juga……Terinfeksi……?
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Ya.
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=1)]
+[name="Misha"]   Kenapa kau bergabung……dengan Reunion?
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Kenapa?
+[name="Anggota Reunion"]   ————
+[name="Anggota Reunion"]   Istriku, anakku……semuanya mati di tangan orang-orang Chernobog.
+[name="Anggota Reunion"]   Nasib Terinfeksi Ursus lebih buruk daripada hewan ternak.
+[name="Anggota Reunion"]   Menghancurkan Chernobog—? Sebagai balas dendam, itu terlalu ringan, terlalu ringan……
+[name="Anggota Reunion"]   Berapa banyak darah Terinfeksi yang ada di tangan mereka?!
+[name="Anggota Reunion"]   Misha—kami ditakuti orang, dipermainkan, dihina, dianiaya—
+[name="Anggota Reunion"]   ——hanya karena kami Terinfeksi.
+[name="Anggota Reunion"]   Hanya itu saja.
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=1)]
+[name="Misha"]   ……
+[Character(name="char_012_misa_1#2", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   A-aku agak terbawa emosi, lupakan saja.
+[Character(name="char_012_misa_1#4")]
+[name="Misha"]   ……
+[Delay(time=0.4)]
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   Ivan, bantu bawa korban luka.
+[Character(name="char_1500_skulsr", name2="char_1002_nsabr_2", focus=2)]
+[name="Anggota Reunion"]   Baik.
+[Character(name="char_1500_skulsr", name2="char_1002_nsabr_2", focus=1)]
+[name="Skullshatterer"]   Tambang terbengkalai ini hanya markas sementara, semua beristirahat sebentar di sini.
+[name="Skullshatterer"]   Begitu waktunya tiba, kita mundur kembali ke Chernobog.
+[Character(name="char_012_misa_1#4")]
+[name="Misha"]   ……
+[name="Misha"]   ……Alex—
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Tidak.
+[name="Skullshatterer"]   Aku sudah membuang nama itu.
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Kenapa……?
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Orang di masa lalu itu sudah mati.
+[name="Skullshatterer"]   Panggil saja aku Skullshatterer.
+[name="Skullshatterer"]   Kau—apa kau sedikit takut?
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Skull……shatterer?……Kenapa?
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Heh……kau akan mengerti.
+[name="Skullshatterer"]   Setelah semua tahu kau terdampar di Lungmen, mereka semua mengajukan diri untuk menyelamatkanmu.
+[name="Skullshatterer"]   Di Lungmen, kami juga menerima banyak Terinfeksi.
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   ——Tapi kalian……menyakiti orang lain.
+[name="Misha"]   Aku tidak mau……aku tidak ingin……
+[name="Misha"]   Kenapa sesama Terinfeksi harus saling……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Mata ganti mata, itu sudah seharusnya.
+[name="Skullshatterer"]   Orang Ursus bilang, terhadap keluarga, harus sehangat musim semi……
+[name="Skullshatterer"]   Tapi terhadap musuh————
+[name="Skullshatterer"]   ………………
+[Delay(time=0.3)]
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Ada apa?
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ……Tahukah kau?
+[name="Skullshatterer"]   Tidak—kau—kau tidak tahu.
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[name="Skullshatterer"]   Waktu mereka datang menangkapku, aku diseret keluar dari rumah……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Ada apa?
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Kulihat Ibu, menggenggam tanganku……
+[name="Skullshatterer"]   Kau melihatnya.
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   ……Tidak……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Kau pasti—
+[name="Skullshatterer"]   Mereka memukuli Ibu, Ibu tidak mau melepaskan……
+[name="Skullshatterer"]   Mereka menyeretnya di atas salju hingga meninggalkan jejak darah.
+[name="Skullshatterer"]   Kalau Reunion……kalau Terinfeksi bisa……kalau————!
+[name="Skullshatterer"]   Andai saja lebih cepat, lebih cepat lagi!
+[name="Skullshatterer"]   Kami para Terinfeksi tidak perlu menderita sebanyak itu!
+[Blocker(a=0, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Aku……aku……aku tidak berani……
+[name="Misha"]   ……Aku……huu……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Misha……
+[name="Skullshatterer"]   Akan baik-baik saja……semuanya akan baik-baik saja.
+[name="Skullshatterer"]   Aku tidak menyalahkanmu.
+[name="Skullshatterer"]   Waktu itu……siapa yang punya keberanian?
+[name="Skullshatterer"]   Tapi setidaknya sekarang, Reunion memberiku keberanian.
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Alex……
+[name="Misha"]   Skullshatterer……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Kau boleh memilih untuk tidak mempercayai kami.
+[name="Skullshatterer"]   ——Sekalipun kau mempercayai kami, kau juga boleh memilih untuk tidak bergabung dengan kami.
+[name="Skullshatterer"]   Tapi kau adalah seorang Terinfeksi.
+[name="Skullshatterer"]   Reunion……pasti akan berjuang sampai akhir demi kebebasan para Terinfeksi.
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Tapi kalian……menghancurkan Chernobog.
+[name="Misha"]   Ada banyak orang tak bersalah yang mati—
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ——Tak bersalah?
+[name="Skullshatterer"]   Heh, siapa yang tak bersalah?
+[name="Skullshatterer"]   Saat Chernobog memberlakukan sistem isolasi, adakah yang menentangnya?
+[name="Skullshatterer"]   Ketika kami diseret ke tambang, ketika Ursus membuang kami di tambang dan tanah beku, membiarkan kami mati di tengah musim dingin, adakah yang menentangnya?
+[name="Skullshatterer"]   Adakah yang berdiri dan menentang?!
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Aku, aku tidak tahu……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   ……Reunion punya dua pemimpin seperti itu, mereka sudah lama berperang melawan Ursus.
+[name="Skullshatterer"]   Mereka pernah bilang, ada beberapa orang Ursus yang juga berjuang demi Terinfeksi, melawan Ursus.
+[name="Skullshatterer"]   Tapi mereka tidak ada di Chernobog.
+[name="Skullshatterer"]   Chernobog menyaksikan kami mati dengan dingin—
+[name="Skullshatterer"]   Tidak, Chernobog senang melihat kami mati!!
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   ……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Chernobog adalah kota yang memang pantas dihancurkan!
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Aku juga pernah bertemu orang lain yang membantu Terinfeksi……mereka……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Rhodes Island?
+[name="Skullshatterer"]   Jelas-jelas Terinfeksi, tapi membantu Lungmen, menyakiti kami?
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   ……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Membunuh sesama kami, menyiksa saudara-saudara kami?
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Tidak……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Kau tidak bisa melihat kenyataan. Tapi sekarang kau harus melihatnya……
+[name="Skullshatterer"]   ……
+[name="Skullshatterer"]   ……Maaf, aku terlalu marah.
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   Tidak apa-apa……aku……
+[name="Misha"]   ……Aku mengerti perasaanmu……
+[name="Misha"]   Selama ini, kau hidup……sangat menderita, kan?
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Semua orang hidup menderita.
+[name="Skullshatterer"]   Dan sekarang, setidaknya setiap orang memegang harapan.
+[name="Skullshatterer"]   Talulah……dialah yang memimpin para Terinfeksi, melawan segala kekejaman.
+[name="Skullshatterer"]   Reunion adalah harapan kami.
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   ……Ternyata semua orang sudah banyak menderita.
+[name="Misha"]   Kalau Reunion benar-benar bisa melindungi mereka……
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=2)]
+[name="Skullshatterer"]   Tentu saja.
+[name="Skullshatterer"]   Sama seperti Reunion melindungi semua orang……aku juga akan melindungimu.
+[name="Skullshatterer"]   Aku tidak akan membiarkanmu terluka lagi.
+[Character(name="char_012_misa_1#4", name2="char_1500_skulsr", focus=1)]
+[name="Misha"]   ————Skullshatterer……
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.8)]
+[Delay(time=1)]
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Hmm, ketemu—!
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Sepertinya kerugian mereka tidak kecil.
+[name="Exusiai"]   Untung belum pulang ke kantor……kalau tidak, harus muter jauh lagi sebelum keluar untuk misi……
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Perkirakan rute mundurnya Reunion.
+[name="Texas"]   Kirimkan perkiraan rute dan arahnya semuanya ke Amiya.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Sebentar lagi, langsung selesai!
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   ——Ya.
+[name="Texas"]   Kita tidak boleh membiarkan Reunion terlalu santai.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Hmm hmm, kira-kira……begini……di sini……sudah cukup!
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Sudah siap, Exusiai?
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Mau apa? Bagaimana caranya?
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Pemanasan dulu.
+[name="Texas"]   Mulai dari pos jaga mereka.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

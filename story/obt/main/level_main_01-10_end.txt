@@ -1,0 +1,98 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十一关（后）
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_11_2",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Delay(time=0.6)]
+[name="Dobermann"]  Kita sudah berhasil menembus penghadangan Reunion!
+[name="Nearl"]  Tapi——mereka——
+[name="Nearl"]  ……Aku……ah……
+[Background]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_148_nearl_1#3", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Sst.
+[name="Dobermann"]  ……Jangan sampai Amiya dan yang lain mendengarnya.
+[Character(name="char_148_nearl_1#7", name2="char_130_doberm_ex", focus=1)]
+[name="Nearl"]  Amiya sangat memahaminya! Dia jauh lebih dewasa dari yang kita bayangkan……!
+[name="Amiya"]  ……Ugh……
+[name="Amiya"]  ……Hm……?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="char_148_nearl_1#3", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Meski begitu, jangan sampai dia mendengarnya!
+[name="Dobermann"]  Menambah penderitaan di hatinya bukanlah hal yang bijak. Dia sudah memikul……terlalu banyak hal.
+[name="Dobermann"]  ……Jangan biarkan……pengorbanan mereka sia-sia!
+[name="Dobermann"]  Karena mereka membiarkan kita hidup, kita harus memastikan Doctor dan Amiya……kembali dengan selamat.
+[Character(name="char_148_nearl_1#2", name2="char_130_doberm_ex", focus=1)]
+[name="Nearl"]  ……
+[name="Nearl"]  Ya.
+[Character(name="char_148_nearl_1#2", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Ini bukan saatnya untuk putus asa.
+[name="Dobermann"]  Sebagai Radiant Knight, kapan pun itu, kau harus menjadi cahaya yang membimbing semua orang, kan?
+[Character(name="char_148_nearl_1#4", name2="char_130_doberm_ex", focus=1)]
+[name="Nearl"]  ——
+[name="Nearl"]  ——Aku tidak tahu. Tapi, aku akan melakukan apa yang harus kulakukan.
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]  Rapikan barisan! Jangan lengah! Kita hampir sampai!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  ……
+[name="Dobermann"]  Hah……
+[name="Dobermann"]  Orang-orang yang menyuruhku tenang, tak satu pun dari mereka yang benar-benar kembali.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_cher_2", width=1, height=1, fadetime=1, block=true)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  ……
+[name="Amiya"]  Doctor {@nickname}……? Apa……yang terjadi……
+[name="Amiya"]  Tolong, tolong turunkan aku……turunkan aku……
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[CameraShake(duration=2, fadeout=true, xstrength=2, ystrength=5, vibrato=10, randomness=90, block=true)]
+[name="Amiya"]  Hm, tidak apa-apa, aku bisa berjalan sendiri……
+[name="Amiya"]  Aku hanya……kehilangan kesadaran sebentar……aku baik-baik saja.
+[name="Amiya"]  ……Apa kita berhasil kabur?
+[name="Amiya"]  Ace dan yang lainnya……
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Begitu ya.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Tidak apa-apa. Kalau Ace, dia pasti baik-baik saja.
+[name="Amiya"]  Semua orang di Rhodes Island sangat kuat.
+[name="Amiya"]  Kita sudah hampir sampai di pintu keluar selatan. Asal kita keluar dari Chernobog, kita……
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Kita……akan……
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ……
+[name="Amiya"]  Doctor……bolehkah……aku bersandar padamu……
+[name="Amiya"]  Sebentar……sebentar saja……
+[name="Amiya"]  ……
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_cher_10", width=1, height=1, fadetime=1, block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_011_talula_1")]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[name="Talulah"]  ————
+[name="Talulah"]  Menyusahkan.
+[Character(name="char_1507_Mephisto_1#2")]
+[name="Mephisto"]  ……
+[name="Mephisto"]  Tidak disangka……dia bisa, bisa sampai sejauh ini……orang ini……
+[name="Mephisto"]  Setengah blok terbakar menjadi arang, seluruh plaza dilalap api……baja meleleh lalu membeku kembali……
+[name="Mephisto"]  Tapi kenapa dia……masih bisa bertarung?
+[Character(name="char_1505_frstar_1")]
+[name="???"]  Bertarung sampai tak tersisa tulang belulang——luar biasa.
+[Background( fadetime=4, block=false)]
+[Character(name="char_011_talula_1")]
+[name="Talulah"]  Aku akan mengingatnya.
+[Delay(time=0.6)]
+[name="Talulah"]  ……Rhodes Island.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,132 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$chernormal_intro", key="$chernormal_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Character(name="char_1002_nsabr_1",fadetime=1)]
+[name="Reunion"]   Cepat bergerak!……
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1", focus=2)]
+[name="Jessica"]   Kenapa bisa……
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1", focus=1)]
+[name="Frostleaf"]   （Jangan bersuara!）
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1", focus=2)]
+[name="Jessica"]   （Ugh——）
+[Character(name="char_193_frostl_1", name2="char_259_Jessica_1", focus=1)]
+[name="Frostleaf"]   （Mereka masih di sana?）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   （Masih……!）
+[name="Meteorite"]   （Sepertinya mereka sedang mencari sesuatu——）
+[name="Meteorite"]   （——Ada anggota Reunion yang menoleh ke arah kita!Kembali ke balik perlindungan!）
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]   ————
+[name="Anggota Reunion"]   Apa itu cuma perasaanku.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   （Bisakah kita menembak mereka?）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   （Jarak kita dengan musuh terlalu jauh……）
+[name="Meteorite"]   （Sejak mereka muncul, suara ledakan berhenti……）
+[name="Meteorite"]   （Posisi mereka sangat tersebar, aku tidak mungkin menghabisi ketiganya sekaligus.）
+[name="Meteorite"]   （Lagipula gerakan para anggota Reunion itu jelas berbeda dari perusuh biasa.）
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   （Anggota Reunion yang lain sepertinya tidak berpakaian seberat itu.）
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   （Benar. Jadi, kalau kita bertindak gegabah dan satu saja selamat lalu memanggil lebih banyak perusuh, kita dalam bahaya.）
+[name="Meteorite"]   （Ditambah lagi, salah satu dari mereka berpakaian seperti penyihir, dan sepertinya sedang menguji sesuatu.）
+[name="Meteorite"]   （Kalau mereka juga punya Arts pencari musuh……）
+[name="Meteorite"]   （Kalau kita menembakkan satu peluru dari posisi kita, mereka sangat mungkin merasakannya.）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   （Jadi kesimpulannya tidak bisa. Padahal tiga lawan tiga, tapi rasanya seperti kita yang dikepung.）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   （Agak gawat. Aku sangat tidak suka perasaan ini.）
+[name="Meteorite"]   （Rasanya seperti pemburu yang terdesak ke jalan buntu oleh binatang yang jauh lebih besar, dan terpaksa bersembunyi.）
+[name="Meteorite"]   （Tunggu, sepertinya mereka sedang berkomunikasi dengan seseorang——）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   （Dari sini tidak bisa kudengar isinya. Biar aku yang pergi.）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   （Tidak, bergerak sekarang terlalu berisiko.）
+[name="Meteorite"]   （Terlalu sunyi. Kita tidak tahu musuh itu Terinfeksi seperti apa……）
+[name="Meteorite"]   （Kalau ada yang pendengarannya diperkuat, kita bisa celaka.）
+[name="Meteorite"]   （——Apa yang mereka tunggu?）
+[name="Meteorite"]   （Aku merasa——ada yang aneh.）
+[name="Meteorite"]   （Jangan-jangan——）
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   （Jessica, apa kau……）
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   （Aku…… aku juga……）
+[name="Jessica"]   （Suhunya turun lagi……）
+[Character(name="char_259_Jessica_1#5", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   （Aku…… kedinginan……）
+[Character(name="char_259_Jessica_1#5", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   （Jangan-jangan itu ulah mereka……!）
+[Character(name="char_259_Jessica_1#5", name2="char_219_meteo_1#3", focus=2)]
+[name="Meteorite"]   （——!Jessica, kenapa kau menggigit jarimu——）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1#3", focus=1)]
+[name="Frostleaf"]   （Untuk mencegah giginya berbunyi karena gemetar.）
+[name="Frostleaf"]   （Terlepas dari perlu atau tidak, anak yang sungguh hebat.）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   （Di mataku, kau juga masih anak-anak.）
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   （——Ha.）
+[name="Frostleaf"]   （Tidak mau.）
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   （……Suhunya kembali naik. Ketiga anggota Reunion itu juga sudah pergi.）
+[name="Meteorite"]   Apa mereka sedang menguji fungsi sesuatu——
+[name="Meteorite"]   ——Datang tanpa suara membawa hawa dingin, lalu pergi diam-diam membawa pergi suhu itu, hanya menyisakan korbannya gemetar di kegelapan.
+[name="Meteorite"]   Sial, orang-orang ini memang sangat mirip dengan Yeti dalam legenda.
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   Mungkin tebakanku benar.
+[name="Frostleaf"]   Mungkin mereka memang Yeti.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   ……Ketemu.
+[name="Frostleaf"]   Dinding ini juga membeku. Tapi, lihat——
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Di sudut dinding terkubur Originium hitam?
+[name="Meteorite"]   Benar saja. Gelombang dingin dilepaskan dari tempat ini ke luar.
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   Di dinding terlihat pola yang jelas.
+[name="Frostleaf"]   Originium ini adalah pusat penurunan suhu di wilayah ini.
+[name="Frostleaf"]   ——Waktu aku masih jadi tentara bayaran, ada legenda seperti ini yang beredar di barak.
+[name="Frostleaf"]   Di wilayah barat laut Ursus ada satu regu gerilya Terinfeksi yang selalu melawan Ursus.
+[name="Frostleaf"]   Di antara mereka, ada monster setinggi menara besi.
+[name="Frostleaf"]   Konon, tidak ada apa pun yang bisa menghentikan langkahnya.
+[name="Frostleaf"]   Perisai akan remuk, senjata akan patah.
+[name="Frostleaf"]   Setelah monster itu pergi, yang tersisa hanyalah tanah datar, tanah datar yang sudah kehilangan semua kehidupan.
+[name="Frostleaf"]   Dan di dalam regu gerilya itu, ada satu regu kecil seperti ini——
+[name="Frostleaf"]   Mereka seperti musim dingin itu sendiri.
+[name="Frostleaf"]   Tempat yang mereka lewati, semuanya membeku.
+[name="Frostleaf"]   Bangunan runtuh dengan gemuruh, berubah menjadi debu, lalu menyebar di medan perang yang kosong.
+[name="Frostleaf"]   Dan di dalam parit, terbaring penuh tentara Ursus yang membeku menjadi es.
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Maksudmu……
+[Character(name="char_193_frostl_1", name2="char_219_meteo_1", focus=1)]
+[name="Frostleaf"]   Ya. Aku rasa mereka memang legenda itu.
+[name="Frostleaf"]   ——“Regu Yeti”.
+[name="Frostleaf"]   Maju. Kurasa kita hampir menemukan markas Reunion.
+[Character(name="char_259_Jessica_1#4", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   Ugh……
+[Character(name="char_259_Jessica_1#4", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Ada apa?
+[Character(name="char_259_Jessica_1#4", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   Apa kalian mencium bau……
+[name="Jessica"]   Bau hangus?
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

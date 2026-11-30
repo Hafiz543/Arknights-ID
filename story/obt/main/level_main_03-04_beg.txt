@@ -1,0 +1,152 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十六关（前）
+[Background(image="bg_wild_a", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$m_bat_game02_intro", key="$m_bat_game02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Bagaimana Amiya, Penguin Logistics hebat, kan?
+[Character(name="char_103_angel_1",name2="char_002_amiya_1#2",focus=2)]
+[name="Amiya"]   Hm, hebat sekali!
+[Character(name="char_103_angel_1",name2="char_002_amiya_1#2",focus=1)]
+[name="Exusiai"]   Ugh, wah!
+[name="Exusiai"]   Dipuji langsung oleh anak yang lebih muda dariku, rasanya agak malu.
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Dia majikan kita, bersikaplah sedikit lebih sopan.
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Aduh, maaf!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Tidak apa-apa, aku malah harus berterima kasih pada kalian!
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Dengan ini, Rhodes Island juga sudah berkumpul.
+[name="Texas"]   Apa yang harus kita lakukan selanjutnya?
+[Character(name="char_102_texas_1",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]   Mungkin LGD harus menilai dulu, baru aku bisa memberikan pendapat.
+[Character(name="char_102_texas_1",name2="char_002_amiya_1",focus=1)]
+[name="Texas"]   Begitu ya.
+[name="Texas"]   Kalau begitu aku tanyakan pada mereka, suruh mereka datang dan melihat.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2,block=true)]
+[Character(fadetime=0)]
+[Delay(time=1.5)]
+[name="Hoshiguma"]   Medan ini……
+[name="Hoshiguma"]   Reunion sengaja memancing kita ke sini.
+[dialog]
+[Character(fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Pasir kuning, tanah tandus, bebatuan. Semua unsur pertempuran lapangan benar-benar lengkap.
+[name="Franka"]   Satu-satunya yang kurang, mungkin musuhnya, ya?
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Hoshiguma, kau tinggal dan bantu Rhodes Island.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Hah? Baik.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Aku akan membawa LGD pindah posisi.
+[name="Ch'en"]   Kalau kebuntuan ini terus berlanjut, jalur Reunion bisa lepas dari kendali kita.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Mengerti.
+[name="Hoshiguma"]   Kau sendiri juga hati-hati.
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   ——Wah, angin tadi besar sekali.
+[name="Exusiai"]   Hmm, jarak pandangnya buruk sekali, agak sulit bergerak……
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Kita tidak bisa maju lagi.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Reunion mungkin akan menunggu sampai kita semua masuk ke dalam kepungan, baru menyerang kita.
+[name="Liskarm"]   Kita harus menghindari situasi seperti itu.
+[Character(name="char_106_franka_1",name2="char_002_amiya_1",focus=1)]
+[name="Franka"]  Begini saja, Amiya.
+[name="Franka"]  Aku dan Liskarm akan bergerak memutar dulu, sambil mengintai musuh, sambil mencoba merebut dataran tinggi di area ini.
+[name="Franka"]  Sebelum kami memberi kabar, sebaiknya Rhodes Island bertahan di posisi dulu.
+[name="Franka"]  Jangan tiba-tiba menyerbu keluar hanya karena pertempuran kami terlalu sengit, ya, Amiya.
+[Character(name="char_106_franka_1",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]  Aku tahu, aku akan menilai situasinya sendiri.
+[Character(name="char_106_franka_1")]
+[name="Franka"]  Doctor, kau juga harus menahannya, ya!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Tetap berhubungan.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Reruntuhannya kosong, dataran tingginya juga tidak dijaga siapa pun.
+[name="Franka"]   Menarik, jangan-jangan Reunion tidak punya komandan?
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Franka, ada masalah?
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Padahal ini medan yang sangat mudah dipertahankan dan sulit diserang.
+[name="Franka"]   Reunion pasti akan menyergap kita——————
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Mati kau, pengkhianat Terinfeksi!
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Ck, benar-benar tidak sopan.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ——Franka!! Hati-hati, ada juga dari samping!!
+[name="Amiya"]   Aku melihat ada Reunion dari bawah bangunan——
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$p_imp_sword_n", volume=0.7)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[delay(time=1)]
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Uhuk…… pedang cepat……?!
+[name="Anggota Reunion"]   Bagaimana…… bisa……
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Hehe.
+[name="Franka"]   Kau pikir bersembunyi di bawah reruntuhan, kau bisa menyerang kami dari bawah kaki?
+[name="Franka"]   Kau terlalu meremehkanku, bukan?
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   ……Blacksteel……!
+[Dialog(fadetime=0)]
+[Character(fadetime=0)]
+[PlaySound(key="$d_gen_soldiersrun", volume=0.7)]
+[name="Reunion"]   Mundur! Cepat mundur!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Aku benar-benar mengira akan ada banyak Reunion yang bersembunyi di sini, sampai-sampai aku berjalan berjinjit sepanjang jalan.
+[name="Franka"]   Ternyata hanya sekelompok pengecut, benar-benar mengecewakan.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Jangan berkecil hati karena hal kecil seperti itu!
+[name="Liskarm"]   Kita tidak boleh membiarkan mereka kabur begitu saja, kita harus mengejar musuh!
+[name="Liskarm"]   Amiya, bagaimana menurutmu?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Menurutku, kita tetap tidak boleh gegabah!
+[name="Amiya"]   Lebih baik biarkan dua orang dari Penguin Logistics membantu kalian menstabilkan situasi dulu, baru kita putuskan langkah selanjutnya.
+[name="Amiya"]   Exusiai, bisakah kau mengamankan dataran tinggi dulu?
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Siap! Aku berangkat, ya?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Baik, tekan musuh semaksimal mungkin, jangan beri Reunion sedikit pun kesempatan untuk menyerang balik!
+[Character(name="char_102_texas_1")]
+[name="Texas"]   ——
+[name="Texas"]   Setelah Reunion berlari sebentar, mereka mengatur ulang formasi di sana.
+[name="Texas"]   Mereka sepertinya…… masih membawa sesuatu keluar.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Hati-hati.
+[name="Amiya"]   Preman Reunion itu……
+[name="Amiya"]   Bukan petarung biasa!
+[name="Amiya"]   Orang-orang Reunion ini, kenapa masih berhubungan dengan……
+[Character(name="char_106_franka_1",name2="char_107_liskam_1",focus=1)]
+[name="Franka"]   Jangan-jangan……
+[Character(name="char_106_franka_1",name2="char_107_liskam_1",focus=2)]
+[name="Liskarm"]   Dengan apa?
+[name="Liskarm"]   ……
+[name="Liskarm"]   Memang, anggota Reunion ini, jangan-jangan, adalah iblis……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Jangan-jangan……
+[Character(name="char_002_amiya_1#7",name2="char_107_liskam_1",focus=1)]
+[name="Amiya"]   (Liskarm, kita sedang bekerja sama dengan LGD, hari ini mungkin…… kurang tepat membicarakan masalah sensitif seperti ini!)
+[Character(name="char_002_amiya_1#7",name2="char_107_liskam_1",focus=2)]
+[name="Liskarm"]   (Ah, mengerti.)
+[Character(name="char_002_amiya_1#7",name2="char_107_liskam_1",focus=1)]
+[name="Amiya"]   (Lain kali aku akan membicarakan dugaanku denganmu!)
+[Character(name="char_102_texas_1")]
+[name="Texas"]   ……Wah.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Semuanya, bersiaplah!
+[name="Amiya"]   Mungkin…… ini akan menjadi pertempuran yang sangat berat!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

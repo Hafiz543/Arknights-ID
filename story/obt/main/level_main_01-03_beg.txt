@@ -1,0 +1,74 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第八关（前）
+[name=""]   Waktu tidak diketahui \ Cuaca tidak diketahui \ Visibilitas rendah 
+[name=""]   Chernobog, Lokasi Tim Operasi E0
+[name=""]   Operasi Penyelamatan Dr.{@nickname} Tahap Ketiga 
+[dialog]
+[Background(image="bg_cher_1", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$chernormal_intro", key="$chernormal_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Tersisa kurang dari satu jam, tidak ada waktu untuk memutar lewat wilayah lain……
+[name="Dobermann"]  Semakin banyak waktu yang kita buang, semakin besar kemungkinan Catastrophe terjadi tepat di atas kepala kita.
+[name="Dobermann"]  Kita harus langsung melewati wilayah ini.
+[name="Dobermann"]  Dengan ukuran kita sekarang, aksi tim pasti akan ketahuan.
+[name="Dobermann"]  Bergerak di gang-gang sempit, mudah sekali disergap dan dikepung……
+[Character(name="char_148_nearl_1", name2="char_130_doberm_ex", focus=1)]
+[name="Nearl"]   Bagaimana?
+[Character(name="char_148_nearl_1", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   Pilihan tidak banyak……
+[name="Dobermann"]  Dr.{@nickname}, bagaimana menurutmu?
+[Decision(options="Terobos saja langsung!;……Mungkin, mereka juga tidak bisa menghentikan kita……;Musuh juga butuh waktu untuk mengorganisir serangan balasan.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Kekuatan individu Reunion tidak bisa dibandingkan dengan kita.
+[name="Dobermann"]  Dalam kebanyakan kasus, mereka hanya mengandalkan taktik keroyokan untuk mengepung kita.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]   Mengandalkan kecepatan, terus maju, dan sebisa mungkin mengurangi jumlah orang yang kita hadapi sekaligus——
+[Predicate(references="2")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Mereka tidak membangun benteng pertahanan.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]   Kalau kita menyergap garis blokade mereka……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Meski terlihat jumlahnya banyak, penempatan Reunion yang longgar seperti ini tidak akan bisa menghentikan kita.
+[Predicate(references="3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Cara komunikasi Reunion, dilihat dari pertempuran sebelumnya, sangatlah primitif.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]   Saat kita menerobos halangan musuh, dan mereka mulai berkumpul untuk mencoba mencegat kita……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Saat Reunion akhirnya selesai berkumpul, kita sudah lama tiba di wilayah berikutnya.
+[Predicate]
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]   Bagus.
+[name="Nearl"]   Serang dengan dahsyat, acak-acak formasi mereka, hancurkan titik tembak mereka, lalu mundur dengan cepat.
+[name="Nearl"]   ……Dobermann, kau sedang mengujiku, atau menguji——
+[Character(name="char_002_amiya_1#1", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Ancaman yang terlihat jelas jauh lebih mudah dihadapi daripada situasi serba salah.
+[name="Dobermann"]  Bolehkah kuanggap ini perintah dari Dr.{@nickname}, Amiya?
+[Character(name="char_002_amiya_1#1", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]  Situasinya sudah sangat jelas. Aku percaya pada pilihan Doctor……
+[Character(name="char_002_amiya_1#1", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   ——Yang namanya kepercayaan, bukan sesuatu yang bisa dibangun dengan mudah hanya lewat satu pertempuran.
+[name="Dobermann"]   Aku sangat menghargai Dr.{@nickname}, tapi Amiya……
+[name="Dobermann"]   Jangan lengah. Kau tentu boleh memanfaatkan kebijaksanaan Doctor, tapi tidak boleh sepenuhnya bergantung padanya.
+[Character(name="char_002_amiya_1#7", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]  ——Aku tahu.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Jangan tersinggung, Doctor, aku tidak bermaksud mempersulitmu.
+[name="Dobermann"]   Hanya saja, kuharap kau bisa memahami——Amiya masih perlu banyak belajar dan bertumbuh.
+[name="Dobermann"]   Dari sudut pandangku, kau juga tidak akan membiarkan Amiya terlalu bergantung pada orang lain.
+[name="Dobermann"]   Tapi, aku sudah mengakui kemampuan komandumu.
+[Decision(options="Terima kasih……", values="1")]
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Jangan terlalu kaku, kita sudah jadi rekan seperjuangan yang melewati susah senang bersama.
+[name="Dobermann"]   Setidaknya di medan perang, nyawaku sudah kupercayakan padamu.
+[name="Dobermann"]   Obrolan sampai di sini saja, kejar waktunya.
+[Character(name="char_148_nearl_1#1", name2="char_130_doberm_ex", focus=1)]
+[name="Nearl"]   Ya.
+[name="Nearl"]   Kazimierz punya pepatah: “Saat kau berhenti untuk bernapas, kematian akan menyusulmu.”
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

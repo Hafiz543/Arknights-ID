@@ -1,0 +1,115 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十七关（前）
+[Background(image="bg_indoor_2", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_102_texas_1")]
+[name="Texas"]   ……
+[name="Texas"]   Rhodes Island, lambat sekali.
+[name="Texas"]   ——Oh——
+[Delay(time=0.6)]
+[Character(fadetime=0.3)]
+[PlaySound(key="$d_gen_soldiersrun")]
+[Character(name="char_1002_nsabr_2")]
+[name="Reunion"]   Sebentar lagi sampai di titik penyergapan!
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Ck, akhirnya…… padahal baru saja dibuka kemasannya.
+[name="Texas"]   Sayang sekali.
+[PlaySound(key="$d_gen_soldiersrun")]
+[Character(name="char_1002_nsabr_2")]
+[name="Reunion"]   Cepat! Yang di belakang, ikuti terus!
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Orang bertopeng di sana.
+[Character(name="char_1002_nsabr_2")]
+[name="Reunion"]   Siapa?!
+[name="Reunion"]   Kau mau apa?
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Majulah bersama, aku sedang terburu-buru.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_indoor_2", width=1, height=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_002_amiya_1", name2="char_106_franka_1", focus=2)]
+[name="Franka"]   Amiya, Texas dari Penguin Logistics sudah kembali bergabung.
+[Character(name="char_002_amiya_1#2", name2="char_106_franka_1", focus=1)]
+[name="Amiya"]   Ah…… bagus sekali!
+[Character(name="char_002_amiya_1#2", name2="char_102_texas_1", focus=2)]
+[name="Texas"]   Ada situasi baru.
+[name="Texas"]   Aku sudah menghabisi cukup banyak dari mereka yang disebut Reunion itu.
+[name="Texas"]   ——Tapi di belakang mereka, masih banyak lagi yang mengikuti.
+[name="Texas"]   Reunion sudah meninggalkan penyamaran awal mereka, dan mulai bergerak secara berkelompok.
+[Character(name="char_002_amiya_1", name2="char_102_texas_1", focus=1)]
+[name="Amiya"]   ……Benar seperti itu, ya……
+[name="Amiya"]   Reunion sudah menyusup ke Lungmen lewat daerah kumuh……
+[name="Amiya"]   Dan…… target mereka sama dengan kita.
+[name="Amiya"]   Kalau tidak, mereka tidak punya alasan mengejar kami, Rhodes Island.
+[Character(name="char_002_amiya_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Nona Misha menyimpan rahasia yang hanya diketahui Lungmen dan Reunion.
+[name="Liskarm"]   Ini sangat merugikan Rhodes Island.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Situasinya agak tidak menggembirakan, ya.
+[name="Franka"]   Nanti harus kutusuk-tusuk wajah cantik inspektur itu untuk bertanya sampai jelas.
+[Character(name="char_102_texas_1")]
+[name="Texas"]   ……Ada hal lain?
+[name="Texas"]   Kalau tidak ada, aku yang akan memandu jalan. Aku tahu betul harus lewat mana!
+[name="Texas"]   Exusiai sudah menentukan rute mundur, aku akan membawa kalian ke sana.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Franka, kumpulkan semua tim, kita——
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Kita? Kita harus mencari perlindungan dulu.
+[name="Franka"]   Reunion sudah sampai.
+[Character(fadetime=0)]
+[Dialog]
+[name="Reunion"]   Di sini! Jangan biarkan mereka kabur!
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Masalah yang mengejar dari belakang itu paling menyebalkan.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ——Tidak.
+[name="Amiya"]   ——Tidak——!
+[name="Amiya"]   Mereka…… punya pemimpin!
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Ah……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Hati-hati!
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Reunion"]   Skullshatterer, mereka ada di sini—— itu dia, benar dia!
+[name="Reunion"]   Para Caster, pergilah, cabik-cabik orang-orang ini sampai hancur!
+[Character(name="char_002_amiya_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Omong besar……
+[name="Liskarm"]   Hati-hati! Musuh mengerahkan banyak Caster, perhatikan cara menghadapinya!
+[Character(name="char_002_amiya_1", name2="char_107_liskam_1", focus=1)]
+[name="Amiya"]   Target lawan adalah——
+[name="Amiya"]   ——Misha!
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Image(image="bg_1_firstcontact", fadetime=2, xScale=1.5, yScale=1.5, x=-300, y=200)]
+[ImageTween(xScaleTo=1, yScaleTo=1, duration=10, xTo=0, yTo=0, ease="InOutCubic", block=false)]
+[Blocker(a=0, block=true)]
+[Delay(time=0.5)]
+[name="Misha"]   Ah…… kau……
+[dialog]
+[Delay(time=0.5)]
+[name="Skullshatterer"]   ——
+[name="Skullshatterer"]   Akhirnya……
+[name="Skullshatterer"]   Aku……
+[PlaySound(key="$d_gen_walk_n")]
+[name="Misha"]   ……
+[dialog]
+[Delay(time=0.5)]
+[name="Skullshatterer"]   Aku akhirnya…… menemukanmu.
+[dialog]
+[Delay(time=0.5)]
+[name="Misha"]   Kau……?!
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, block=true)]
+[Character(fadetime=0)]
+[Image(fadetime=0)]
+[Blocker(a=0, block=true)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

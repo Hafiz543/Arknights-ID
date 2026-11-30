@@ -1,0 +1,79 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Reunion berhasil dipukul mundur!
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=1)]
+[name="Hoshiguma"]   Huh, sebagai penghalang jalan, orang ini terlalu brutal!!
+[name="Hoshiguma"]   ……
+[name="Hoshiguma"]   Ch'en tua sudah lari entah ke mana.
+[Character(name="char_136_hsguma", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   Gawat……
+[Character(name="char_136_hsguma", name2="char_002_amiya_1#4", focus=1)]
+[name="Hoshiguma"]   Komunikasi juga tidak dijawab! Cih, sifat menyebalkan itu memang tidak pernah berubah!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   LGD! Semuanya, bersiap ikut denganku masuk——
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Tidak, Inspektur Hoshiguma.
+[name="Amiya"]   Serahkan pada kami.
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Selanjutnya adalah wilayah pertumbuhan Originium yang ditinggalkan Catastrophe……
+[name="Amiya"]   Jika kalian yang sehat terus masuk lebih dalam, kalian bisa tertular Oripathy.
+[name="Amiya"]   Itu akibat yang sangat serius.
+[name="Amiya"]   Dan lagi, sebagai Terinfeksi, kami——
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=1)]
+[name="Hoshiguma"]   Ha. Melihat tubuh kecilmu berusaha bicara resmi seperti itu, sungguh menggemaskan.
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   ……
+[Character(name="char_136_hsguma", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]   Eh, eh?!
+[Character(name="char_136_hsguma", name2="char_002_amiya_1#6", focus=1)]
+[name="Hoshiguma"]   Hahaha, jangan dipikirkan.
+[name="Hoshiguma"]   Tapi kau memang tidak perlu bersusah payah membujukku, aku mengerti maksudmu.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]   LGD! Kita jadi perisai Rhodes Island!
+[name="Hoshiguma"]   Jaga pintu masuk, jangan biarkan satu pun anggota Reunion masuk, dan jangan biarkan satu pun keluar!
+[name="Hoshiguma"]   Biarkan para ahli masalah Terinfeksi yang menangani masalah Terinfeksi!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Inspektur Hoshiguma……
+[Character(name="char_136_hsguma", name2="char_002_amiya_1", focus=1)]
+[name="Hoshiguma"]   Lagipula, panggil aku Hoshiguma saja.
+[name="Hoshiguma"]   Pergilah. Ch'en tua kuserahkan pada kalian.
+[name="Hoshiguma"]   Kau harus mengembalikannya ke LGD hidup-hidup, ya.
+[Character(name="char_136_hsguma", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   Baik, Hoshiguma……! Kami pasti akan membuat Kepala Ch'en kembali dengan selamat……!
+[Character(name="char_136_hsguma", name2="char_002_amiya_1#7", focus=1)]
+[name="Hoshiguma"]   Kalian sendiri juga harus hati-hati.
+[Character(name="char_136_hsguma", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   Ya!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Doctor, tolong ikuti aku.
+[name="Amiya"]   Rhodes Island, berangkat!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Amiya"]   (Tunggu aku, Kepala Ch'en……)
+[name="Amiya"]   (Frostleaf, Meteorite, Jessica……)
+[name="Amiya"]   (Kalian harus bertahan!)
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_cher_3", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_016_medic", name2="char_003_kalts_1", focus=1)]
+[name="Operator Medis"]   Regu pengintai terakhir yang berhasil dihubungi sudah diamankan!
+[name="Operator Medis"]   Keadaannya…… sangat buruk……
+[Character(name="char_016_medic", name2="char_003_kalts_1", focus=2)]
+[name="Kal'tsit"]   ——
+[name="Kal'tsit"]   Kulit membengkak dan memerah, seluruh tubuh kehilangan panas, jaringan mati——
+[name="Kal'tsit"]   Ada apa ini?
+[Character(fadetime=0)]
+[name="Operator Rhodes Island yang Terluka Parah"]   Guh……
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]   Semuanya luka beku?
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

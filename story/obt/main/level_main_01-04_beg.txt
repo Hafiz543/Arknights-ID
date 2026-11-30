@@ -1,0 +1,76 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第九关（前）
+[Background(image="bg_cher_1", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Hah…… kita berhasil melepaskan diri dari mereka.
+[Character(name="char_014_riope", name2="char_130_doberm_ex", focus=1)]
+[name="Ace"]  Dengan kecepatan ini, kita akan segera meninggalkan Distrik Tengah dan mencapai pintu keluar selatan.
+[Character(name="char_014_riope", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Suara di sekitar juga makin lama makin riuh……
+[name="Dobermann"]  Mungkin warga Chernobog yang ingin melarikan diri dari kota malah bentrok dengan Reunion.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ……
+[Character(name="char_014_riope", name2="char_130_doberm_ex", focus=1)]
+[name="Ace"]  Sepertinya beberapa distrik sudah dievakuasi.
+[name="Ace"]  Tapi warga lokal yang tidak sempat melarikan diri dari Chernobog masih ditahan di sini oleh Reunion.
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   ……
+[Character(name="char_014_riope", name2="char_130_doberm_ex", focus=1)]
+[name="Ace"]  ——
+[name="Ace"]  Area terbuka ini dulunya sebuah alun-alun besar, kan. Sekarang…… yang tersisa hanya reruntuhan.
+[name="Ace"]  Kota yang menindas para Terinfeksi, kini dibalas oleh para Terinfeksi?
+[Character(name="char_014_riope", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Kau sepertinya——
+[name="Dobermann"]  Sangat tersentuh.
+[Character(name="char_014_riope", name2="char_130_doberm_ex", focus=1)]
+[name="Ace"]  Heh, dulu……
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Langit…… makin lama makin gelap.
+[name="Amiya"]  Seolah-olah bahkan udara pun…… dipenuhi bau…… terbakar.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(fadetime=0)]
+[name="Warga Sipil"]  Apa yang kalian lakukan!
+[name="Anggota Reunion"]  ……
+[Character(fadetime=0)]
+[name="Warga Sipil"]  ……Aaaah!!
+[Character(name="char_014_riope")]
+[name="Ace"]  ————!
+[name="Ace"]  Warga sipil?
+[Character(name="char_014_riope", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Tidak terdengar lagi.
+[name="Dobermann"]  ——Dari jarak ini, tidak bisa memastikan identitasnya.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ——!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Reunion menyerang mereka——!
+[Character(name="char_014_riope")]
+[name="Ace"]  Di medan seperti ini kita tidak punya keunggulan. Kita tidak mampu menjaga keselamatan orang lain.
+[name="Ace"]  Nyawa itu berharga, Amiya. Nyawa setiap orang, semuanya berharga.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  ————
+[name="Dobermann"]  Bagaimanapun juga sudah terlambat.
+[name="Dobermann"]  Lagipula masalah yang lebih besar sudah datang menghampiri kita.
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   ……
+[name="Nearl"]   Hal buruk itu akhirnya terjadi juga.
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]  ————
+[Delay(time=0.5)]
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2")]
+[name="Anggota Reunion"]  ——————Bunuh mereka.
+[Character(name="char_148_nearl_1#1")]
+[name="Nearl"]   Sejumlah besar Reunion muncul serentak di semua pintu keluar area terbuka!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Bersiap bertempur!
+[Dialog]
+[Blocker(block=true)]
+[Delay(time=0.6)]
+[Image]

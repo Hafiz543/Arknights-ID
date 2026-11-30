@@ -1,0 +1,70 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Hanya untuk memanjat ke titik pengamatan saja, harus membereskan begitu banyak anggota Reunion……
+[name="Amiya"]   Eh……
+[name="Amiya"]   Itu…… apakah Kepala Ch'en?
+[name="Amiya"]   Kepala Ch'en!
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——
+[name="Amiya"]   (Kenapa ada begitu banyak mayat……)
+[name="Amiya"]   (Begitu banyak anggota Reunion…… apakah semuanya dikalahkan Kepala Ch'en sendirian?!)
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]   ——!
+[Character(name="char_010_chen_1#3")]
+[name="Ch'en"]   Kalian……
+[Character(name="char_010_chen_1#6")]
+[name="Ch'en"]   Aku bertindak gegabah. Maaf.
+[name="Ch'en"]   Aku mungkin terjebak perangkap musuh……
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Tidak…… tidak apa-apa, tidak terlalu menyimpang dari rencana, hanya saja————
+[name="Amiya"]   Sebelumnya, yang muncul itu…… Talulah?
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ……
+[name="Ch'en"]   ……Tidak. Lupakan saja. Seharusnya itu hanya ilusiku, bagaimanapun tempat ini tidak terlihat seperti ada orang itu di sini.
+[name="Ch'en"]   Tetap saja, misi harus diutamakan.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ……Jika bukan aku yang memimpin, LGD akan sulit melaksanakan misi pencarian.
+[name="Ch'en"]   Apalagi dalam situasi sekarang……
+[Character(name="char_002_amiya_1", name2="char_010_chen_1#5", focus=2)]
+[name="Ch'en"]   Lebih rumit dari yang kubayangkan.
+[name="Ch'en"]   Melihat keadaan sekarang, harga untuk masuk sendirian terlalu besar.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1#5", focus=1)]
+[name="Amiya"]   Kepala Ch'en, Rhodes Island juga berharap kau bisa kembali sementara ke pasukan LGD.
+[name="Amiya"]   Tempat ini bagaimanapun adalah wilayah pertumbuhan Originium sisa Catastrophe, sangat tidak menguntungkan bagi orang sehat.
+[name="Amiya"]   Barang perlindungan yang disiapkan sebelumnya juga belum tentu bisa bertahan lama……
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Kalau kalian?
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Melindungi Lungmen, membersihkan ancaman terhadap Lungmen terlebih dahulu, tentu saja itu tugas kami——
+[Character(name="char_002_amiya_1#7", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Tapi di antara alasan kami datang ke sini, yang paling penting adalah menyelamatkan anggota Rhodes Island.
+[name="Amiya"]   Rhodes Island tidak akan meninggalkan siapa pun.
+[name="Amiya"]   Karena itu, rencana operasi Rhodes Island juga tidak akan berubah.
+[Character(name="char_002_amiya_1#7", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ……
+[name="Ch'en"]   Aku akan memimpin pasukan untuk bergabung dengan kalian——jika keadaan memungkinkan.
+[Character(name="char_002_amiya_1#7", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Baik.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Kepala Ch'en! Rhodes Island bisa mengirim satu regu untuk mengawalmu——
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Tidak perlu.
+[Dialog(fadetime=0.6)]
+[Character(fadetime=0.6)]
+[Delay(time=0.6)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[name="Amiya"]   ……Kepala Ch'en, benar-benar keras kepala.
+[name="Amiya"]   Hmm? Doctor?
+[name="Amiya"]   ……Tidak apa-apa.
+[name="Amiya"]   Aku tahu…… Rhodes Island harus berjuang sendirian lagi.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Tapi sekarang bukan waktunya untuk murung.
+[name="Amiya"]   Lagipula, Jessica dan kawan-kawan masih menunggu kita.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

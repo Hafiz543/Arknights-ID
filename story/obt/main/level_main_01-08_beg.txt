@@ -1,0 +1,488 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十一关（前）
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Background(image="bg_cher_7", fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5,block=true)]
+[Delay(time=0.3)]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Amiya, bawa Doctor pergi.
+[name="Nearl"]   ……Segera!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Tidak bisa! Aku tidak……
+[Character(name="char_002_amiya_1#4", name2="char_148_nearl_1#3", focus=2)]
+[name="Nearl"]   Kau juga merasakannya! Dia…… kalau begini terus, seluruh tim penyelamat akan terkubur di sini!
+[name="Nearl"]   Talulah itu……
+[name="Nearl"]   Dia monster yang hidup! Amiya!
+[Character(name="char_002_amiya_1#7", name2="char_148_nearl_1#3", focus=1)]
+[name="Amiya"]   Kalau kita bertarung bersama, tidak akan ada masalah!
+[Character(name="char_002_amiya_1#7", name2="char_148_nearl_1#3", focus=2)]
+[name="Nearl"]   Lalu bagaimana dengan Doctor? Bisakah kau menjamin keselamatan Doctor?
+[Character(name="char_002_amiya_1#4", name2="char_148_nearl_1#3", focus=1)]
+[name="Amiya"]   ……Ugh……
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Tim E4, kita tinggal di sini untuk menahan mereka!
+[name="Nearl"]   Kita harus memastikan Amiya dan Dr.{@nickname}, serta semua tim medis bisa mundur dengan aman!
+[Character(name="char_014_riope")]
+[name="Ace"]   Tidak, serahkan padaku dan timku.
+[Character(name="char_014_riope",name2="char_148_nearl_1#3",focus=2)]
+[name="Nearl"]   Ace! Apa sekarang saatnya bicara begitu!
+[Character(name="char_014_riope",name2="char_148_nearl_1#3",focus=1)]
+[name="Ace"]   Aku sangat tenang.
+[Character(name="char_014_riope",name2="char_148_nearl_1#3",focus=2)]
+[name="Nearl"]   Apa kau tidak melihat, semua yang ada di sekitarnya meleleh!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Aku tidak akan meninggalkan kalian bertarung sendiri.
+[name="Amiya"]   Rhodes Island…… tidak akan pernah meninggalkan kalian!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Amiya, waktu sangat berharga! Kau harus mundur!
+[Character(name="char_014_riope")]
+[name="Ace"]   ——Kau seharusnya mempercayai kami.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Aku tidak bisa melihat siapa pun dari Rhodes Island berkorban!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Pikirkan tujuan misi, pikirkan tujuan kita!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Bukan saatnya bicara begitu!
+[Character(name="char_011_talula_1")]
+[name="Talulah"]  ——
+[Dialog]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.5)]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.2, Delay=0.7)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=10, randomness=20, block=false)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=0.4, b=0.1, afrom=1, rfrom=1, gfrom=0.4, bfrom=0.4, fadetime=0.2, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[Blocker(a=0, fadetime=3, block=true)]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   ——? Panas…… di…… tangannya…… berkumpul?
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]   Pemandangan di sekelilingnya…… terdistorsi?
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Tidak, itu dia…… memanaskan udara di sekitarnya!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Hati-hati, Arts yang akan dia gunakan……
+[name="Amiya"]   Tidak…… tidak! Nearl!! Cepat kembali!!
+[name="Amiya"]   Itu bukan…… Arts itu akan membuatmu——
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_cher_7", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[Character(name="char_011_talula_1",block=true)]
+[name="Talulah"]  ——Diam.
+[Dialog]
+[Character(fadetime=1)]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Ugh……!
+[Dialog]
+[Character]
+[Character(name="char_011_talula_1",block=true)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.5)]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.2, Delay=0.7)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=0.4, b=0.1, afrom=1, rfrom=1, gfrom=0.4, bfrom=0.4, fadetime=0.2, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[Blocker(a=0.1, fadetime=2, block=false)]
+[delay(time=1)]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Ha, ha……
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Nearl!
+[Character(name="char_148_nearl_1#3",name2="char_130_doberm_ex",focus=1)]
+[name="Nearl"]   Uhuk…… Mundur! Aku baik-baik saja……
+[name="Nearl"]   Hanya saja…… agak panas saja……
+[Character(name="char_148_nearl_1#3",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]   Bicara apa…… baik-baik saja?
+[name="Dobermann"]   Tidak ada satu pun bagian armor di seluruh tubuhmu yang utuh, di mana letak baik-baik sajanya?!
+[name="Dobermann"]   Kau tidak boleh lagi bertarung melawannya!
+[Character(name="char_148_nearl_1#3",name2="char_130_doberm_ex",focus=1)]
+[name="Nearl"]   Sudah kubilang——mundur!
+[Character(name="char_148_nearl_1#3",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]   Nearl! Keras kepalamu itu……!
+[Dialog]
+[Character(fadetime=1)]
+[Character(name="char_011_talula_1",block=true)]
+[name="Talulah"]   ——Oh?
+[Character(name="char_014_riope")]
+[name="Ace"]   Menunduk!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.5)]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.2, Delay=0.7)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=0.4, b=0.1, afrom=1, rfrom=1, gfrom=0.4, bfrom=0.4, fadetime=0.2, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[Blocker(a=0.1, fadetime=2, block=false)]
+[delay(time=1)]
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Uhuk, uhuk…… trik apa lagi ini!
+[Character(name="char_148_nearl_1#3",name2="char_014_riope",focus=2)]
+[name="Ace"]   ……Api tak terlihat menyapu di atas kepala kita.
+[name="Ace"]   Mundur. Seluruh blok kota sedang meleleh……
+[name="Ace"]   Jangan berkorban sia-sia!
+[Character(name="char_148_nearl_1#3",name2="char_014_riope",focus=1)]
+[name="Nearl"]   ……
+[name="Nearl"]   Aku sedang bertarung melawan apa?
+[Character(name="char_148_nearl_1#3",name2="char_014_riope",focus=2)]
+[name="Ace"]   Kita harus mengganggu proses dia merapal Arts……
+[name="Ace"]   Operator Sniper! Bidik musuh target!
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Dialog]
+[Character(fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[Background(fadetime=2)]
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   ——
+[name="Talulah"]   Perlawanan akan membawa harapan bagi daratan.
+[name="Talulah"]   Tapi perlawanan, tidak akan mengubah nasib kalian.
+[Character(name="char_014_riope")]
+[name="Ace"]   Tembak!!
+[Character(fadetime=0)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   Chernobog sudah dibebaskan.
+[name="Talulah"]   Pekerjaan kami sudah selesai, dan aku mulai sedikit tertarik pada kalian.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Apa——
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   Tapi, hanya sebatas itu saja.
+[name="Talulah"]   Kalian membuat pilihan yang salah.
+[name="Talulah"]   Rhodes Island, kalian seharusnya benar-benar berdiri di pihak para Terinfeksi.
+[Dialog]
+[Character(fadetime=1)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.5)]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.2, Delay=0.7)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=0.4, b=0.1, afrom=1, rfrom=1, gfrom=0.4, bfrom=0.4, fadetime=0.2, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[Blocker(a=0.1, fadetime=2, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Background(image="bg_cher_8", width=1, height=1, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]   Bagaimana…… ini?
+[name="Operator Medis"]   Kenapa seluruh alun-alun…… hangus terbakar?
+[name="Operator Medis"]   Baru saja…… terjadi…… apa……?
+[name="Operator Medis"]   Hah…… napas…… panas sekali…… aku……
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]   Batu, anak panah ballista, anak panah……
+[name="Operator Pengawal"]   Semuanya hilang.
+[name="Operator Pengawal"]   Dalam sekejap…… semua yang ada di sekitarnya, semuanya terbakar habis……
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   Kalian punya ketangguhan yang layak dimiliki seorang pembebas.
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]   ……Bahkan abunya pun tidak tersisa.
+[Character(name="char_148_nearl_1#3",name2="char_002_amiya_1#7",focus=1)]
+[name="Nearl"]   Amiya. Kau sangat paham.
+[Character(name="char_148_nearl_1#3",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]   ——
+[Character(name="char_148_nearl_1#3",name2="char_002_amiya_1#7",focus=1)]
+[name="Nearl"]   Harus ada seseorang yang menahannya.
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   ——Tapi aku sudah bosan.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ……
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Amiya!!
+[PlaySound(key="$d_gen_thunders_amb", volume=0.3)]
+[PlaySound(key="$b_char_defboost", volume=0.3, Delay=0.4)]
+[Blocker(a=1, initr=2, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Dialog(time=0.5)]
+[Delay(time=1)]
+[Blocker(r=0.9, g=0.4, b=0.3, a=1, fadetime=0.1, block=true)]
+[Character]
+[Image(image="avg_11_1",x=0, y=-50,xScale=1.3, yScale=1.3, fadetime=0)]
+[ImageTween(xFrom=-100, yFrom=-50, xTo=0, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1, yScaleTo=1, duration=35, block=false)]
+[Blocker(r=0.7, g=0.4, a=1, fadetime=0.3, block=true)]
+[Blocker(r=0.2, g=0,b=0, a=0.1, fadetime=1.5, block=true)]
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   Kalian harus membayar harga karena membunuh sesama.
+[name="Talulah"]   Aku akan menganugerahkan sebuah akhir yang sangat kusukai untuk kalian.
+[name="Talulah"]   ——Kehancuran.
+[Dialog]
+[Character(fadetime=0)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Gawat!!
+[name="Dobermann"]   Pergi, pergi…… cepat pergi!!
+[name="Dobermann"]   Panas dan skala seperti itu…… tidak bisa, tidak bisa!
+[name="Dobermann"]   Lindungi Amiya dan Doctor! Cepat!!
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Sudah terlambat——!
+[name="Nearl"]   Biarkan aku yang menahannya!!!
+[Character(name="char_016_medic")]
+[name="Operator Medis"]   Aaaa!!
+[stopmusic(fadetime=1)]
+[Blocker(r=0.9, g=0.4, b=0.3, a=1, fadetime=0.1, block=true)]
+[Image(fadetime=0)]
+[Dialog]
+[Character(fadetime=0)]
+[Background(image="bg_light")]
+[CameraShake(duration=6, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.3, block=true)]
+[PlaySound(key="$p_skill_chimera", volume=1)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.2, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]   ……
+[name="Operator Medis"]   ……Eh???
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[name="Operator Medis"]   A…… Amiya?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Aku tidak akan membiarkanmu menyakiti mereka.
+[Delay=1]
+[Character(name="char_011_talula_1")]
+[name="Talulah"]  ……
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Image(image="bg_1_reflect",fadetime=0,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[name="Amiya"]   Aku tidak akan…… membiarkanmu melakukan itu!
+[PlayMusic(intro="$m_bat_game02_intro", key="$m_bat_game02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Dialog]
+[CameraShake(duration=6, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[character(fadetime=1)]
+[Character(name="char_011_talula_1", fadetime=1, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.3, rfrom=0.8, bfrom=0.8, gfrom=0.8, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[image(fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.3, rfrom=0.8, bfrom=0.8, gfrom=0.8, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.2, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.2, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.2, block=false)]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Talulah"]   ————Oh?
+[Delay(time=0.6)]
+[Dialog]
+[Character(fadetime=0)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.5)]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.2, Delay=0.7)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=0.4, b=0.1, afrom=1, rfrom=1, gfrom=0.4, bfrom=0.4, fadetime=0.2, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[Blocker(a=0.1, fadetime=2, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[CameraShake(duration=6, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.3, block=true)]
+[PlaySound(key="$p_skill_chimera", volume=1)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.2, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#8")]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#8")]
+[Blocker(a=0.8, r=1, g=0.4, b=0.5, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.2, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.2, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.2, block=false)]
+[name="Amiya"]   Ugh……
+[name="Amiya"]   Harus…… membuat semua orang……!
+[CameraShake(duration=6, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#8")]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Character(name="char_148_nearl_1#8")]
+[Delay=1]
+[Character(name="char_148_nearl_1#3",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]   Amiya sendirian…… menahan Arts musuh……?
+[Character(name="char_148_nearl_1#3",name2="char_130_doberm_ex",focus=1)]
+[name="Nearl"]   Tidak bisa…… kekuatan itu terlalu besar……!
+[name="Nearl"]   Bahkan Amiya sekalipun……
+[name="Nearl"]   Bahkan Amiya pun tidak akan bertahan lama!
+[Character(name="char_016_medic")]
+[name="Operator Medis"]   Amiya!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Tidak apa-apa…… aku tidak apa-apa……
+[name="Amiya"]   Aku tidak apa-apa——!
+[name="Amiya"]   Aku mau…… aku harus…… melindungi kalian!
+[Dialog]
+[Character(fadetime=1)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.5)]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.2, Delay=0.7)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, afrom=1, rfrom=1, gfrom=0.4, bfrom=0.4, fadetime=0.2, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=true)]
+[Blocker(a=0, fadetime=2, block=true)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Character(name="char_016_medic")]
+[name="Operator Medis"]   Kegelapan…… menyegel Arts musuh di alun-alun……
+[Character(name="char_002_amiya_1#9")]
+[name="Amiya"]   Ugh…… uwaa…… ugh……!
+[Character(name="char_013_riop")]
+[name="Operator Pengawal"]   Amiya…… dia, dia memasang penghalang, dan penghalang itu terbakar!
+[Character(name="char_130_doberm_ex",name2="char_002_amiya_1#9",focus=1)]
+[name="Dobermann"]   Amiya, tidak boleh!! Kalau begitu, cincinmu——!
+[Character(name="char_130_doberm_ex",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]   Meski…… walaupun……
+[name="Amiya"]   Doctor, maafkan aku——
+[name="Amiya"]   Meski itu akan membawa bencana, meski aku akan……!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Aku tidak bisa…… melihat orang penting lagi……
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   Heh————
+[name="Talulah"]   Bagus.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Ah…… aaaa……!!
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   Amiya!
+[name="Nearl"]   Sial…… kalau begini terus, Amiya akan……!
+[Character(name="char_130_doberm_ex",name2="char_148_nearl_1#3",focus=1)]
+[name="Dobermann"]   Apa yang mau kau lakukan?
+[Character(name="char_130_doberm_ex",name2="char_148_nearl_1#3",focus=2)]
+[name="Nearl"]   Menghancurkan Arts wanita naga itu!
+[Character(name="char_130_doberm_ex",name2="char_148_nearl_1#3",focus=1)]
+[name="Dobermann"]   Kau……
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]   ——“Cahaya Kazimierz, Radiant Knight mempersembahkan dirinya untukmu—”
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Doctor! Cepat pergi! Kami akan membantu Amiya, kau harus……
+[Character(name="char_011_talula_1")]
+[name="Talulah"]   ————!
+[Dialog]
+[Character(fadetime=1)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.5)]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.2, Delay=0.7)]
+[Character(name="char_002_amiya_1#7")]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#8")]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=0.4, b=0.1, afrom=1, rfrom=1, gfrom=0.4, bfrom=0.4, fadetime=0.2, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[Blocker(a=0.1, fadetime=1, block=true)]
+[CameraShake(duration=6, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#8")]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#8")]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[name="Amiya"]   Aaaaaaaa!!
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[stopmusic(fadetime=1)]
+[name="Amiya"]   Ugh————?
+[name="Ace"]   Sudah cukup, Amiya.
+[name="Amiya"]   ——?!
+[character(fadetime=0)]
+[Image]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_014_riope")]
+[name="Ace"]   Kau sudah sangat hebat.
+[name="Ace"]   Bagikan juga bebanmu kepada kami.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Aku———
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Amiya!
+[Character(name="char_014_riope")]
+[name="Ace"]   Dobermann, bawa mereka pergi dulu, aku akan segera menyusul.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   ……Ace……
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Ace…… tidak…… Ace……!
+[name="Amiya"]   Pasti…… harus…………
+[Character(fadetime=1.5)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[name="Ace"]   ——
+[name="Ace"]   Maaf, Dr.{@nickname}, kau mungkin tidak mengingatku.
+[name="Ace"]   Tapi aku mengingatmu, dan aku tahu orang seperti apa dirimu.
+[name="Ace"]   ……Suatu hari nanti, kau harus bersama Amiya menghadapi daratan yang kejam ini.
+[name="Ace"]   Jadi, lindungi dia, Doctor.
+[name="Ace"]   Pergilah.
+[name="Ace"]   Semoga jalan kalian tanpa rintangan.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

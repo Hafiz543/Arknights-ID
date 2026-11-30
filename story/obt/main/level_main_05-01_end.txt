@@ -1,0 +1,52 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（后）
+[name=""]   07:55 A.M. Cuaca/Berawan
+[name=""]   Lungmen, area dermaga, Luoti, Kabin Rhodes Island No. 7
+[Dialog]
+[Character]
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.6, crossfade=1.5, delay=0.5)]
+[Background(image="bg_corridor",fadetime=1,screenadapt="coverall")]
+[Delay(time=1)]
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",fadetime=1,focus=1)]
+[Delay(time=1)]
+[name="Swire"]   Dengan bantuan nona ini dan Rhodes Island, Reunion yang menghalangi kalian sudah tercerai-berai, sementara pasukanmu relatif tetap utuh. Hmph, akhirnya kau bisa kembali ke Lungmen.
+[name="Swire"]   Tepat saat kau mengira semuanya sudah selesai, kau terkena ledakan tepat di depanmu dan pingsan.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]   ……Benarkah?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=1)]
+[name="Swire"]   Kau mau bertanya apakah benar “kau pingsan karena diserang diam-diam”, atau apakah benar “kau terlempar ke tanah oleh ledakan dari depan tapi hanya pingsan”?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]   Sudahlah, jangan berbelit. Bagaimana keadaan Lungmen secara keseluruhan sekarang?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]   Berantakan, detailnya baca sendiri di laporannya.
+[name="Swire"]   Apa pun yang terjadi sebelumnya, kau sudah memperlambat keseluruhan kemajuan serangan balik kita.
+[name="Swire"]   Sekarang, Tim Inspeksi Khusus seharusnya mengumpulkan sisa pasukan LGD dan berangkat bersama Rhodes Island menuju markas LGD.
+[Character(name="char_136_hsguma",name2="char_308_swire_1#5",focus=1)]
+[name="Hoshiguma"]   Menyusup jauh ke kawasan kota atas? Operasi bergerak? Sepertinya memang bisa berhasil.
+[name="Hoshiguma"]   Hanya saja, apa gunanya operasi seperti itu?
+[Character(name="char_136_hsguma",name2="char_308_swire_1#5",focus=2)]
+[name="Swire"]   Hancurkan semua markas Reunion di sepanjang jalan. Kami akan mengambil alih keunggulan yang kalian bangun.
+[Character(name="char_136_hsguma",name2="char_308_swire_1#5",focus=1)]
+[name="Hoshiguma"]   Pertempuran penyerbuan.
+[Character(name="char_136_hsguma",name2="char_308_swire_1#5",focus=2)]
+[name="Swire"]   Benar, selagi Reunion belum sempat berpijak.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]   Tapi setelah markas dihancurkan, sisa-sisa Reunion di sekitar persimpangan jalan utama akan cepat bergabung kembali.
+[name="Ch'en"]   Kau sama sekali tak bisa menjamin kau bisa bertahan sampai kita merebut kembali markas LGD, apalagi membersihkan Reunion yang tersebar di mana-mana setelah itu.
+[name="Ch'en"]   Kami tidak butuh apa yang kau sebut “membangun keunggulan” itu, dan aku juga tidak butuh kau mengajariku menyusun rencana.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]   Itu bukan keputusanmu, Inspektur Ch'en. Sekalipun kau ketua Tim Inspeksi Khusus, dengan wewenang pengerahan khusus dan wewenang eksekusi lapangan di masa perang, kau tak mungkin bisa lari dari semua tanggung jawab.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]   Dari nada bicaramu, kau ingin menantangku. Itu tentu boleh, tapi bukan sekarang.
+[name="Ch'en"]   Kita memikul misi yang berbeda, yang harus kita lakukan hanyalah melaksanakannya.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=1)]
+[name="Swire"]   Inspektur Ch'en, markas LGD sudah jatuh, seluruh gedung LGD dikuasai Reunion, dan itu salahmu.
+[name="Swire"]   Saat Lungmen membutuhkanmu, kenapa kau tidak ada di Lungmen?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]   ……
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]   Apakah ini juga perintah yang kau terima?
+[name="Swire"]   Tanpa kau meninggalkan tugasmu tanpa izin, Lungmen tidak akan jatuh.
+[name="Swire"]   Aku malu padamu, Inspektur Ch'en. Kau seharusnya segera mengundurkan diri, dan aku akan mengambil alih Tim Inspeksi Khusus.
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]

@@ -1,0 +1,103 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十一关（后）
+[Background(image="bg_lungmen_r", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Ini rombongan terakhir Reunion yang mengejar kita!
+[CameraShake(duration=0.5, xstrength=8, ystrength=10, vibrato=30, randomness=90, block=false)]
+[Character(name="char_1002_nsabr_2")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$b_char_rockexplo", volume=0.6)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[name="Reunion"]   ……Argh!
+[Character(name="char_107_liskam_1")]
+[name="Liskarm"]   Aman!
+[name="Liskarm"]   Pastikan semuanya aman!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Di mana komandan musuh?
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   ——Tidak ada di antara rombongan ini.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Terus bersembunyi…… mengamati, dan membuntuti kita.
+[name="Franka"]   Apa mereka ingin menguras stamina kita, lalu menyerang saat sudah yakin menang?
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Musuh Reunion sangat pandai melancarkan serangan mendadak.
+[name="Amiya"]   Hal itu sudah kita rasakan sendiri di Chernobog.
+[name="Amiya"]   Mundur sementara——
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1", focus=1)]
+[name="Liskarm"]   Aku tidak bisa menjamin keamanan jalur mundur kita.
+[name="Liskarm"]   Kalau mereka merusak bangunan untuk menutup jalan, kita dalam bahaya.
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1#7", focus=2)]
+[name="Amiya"]   ——Segera cari jalur lain! Semakin tersembunyi semakin baik!
+[Character(name="char_107_liskam_1")]
+[name="Liskarm"]   Amiya, arah jam empat, bagaimana dengan tangga yang menuju ke jalan di bawah itu?
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Di sana tidak mudah dilewati.
+[Character(name="char_1002_nsabr_2")]
+[name="Reunion"]   Aaa! Rhodes Island!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Ini penyergapan! Hati-hati!
+[Dialog(fadetime=0.5)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_soldiersrun")]
+[Character(name="char_1500_skulsr")]
+[name="Skullshatterer"]   Terus kejar mereka.
+[name="Skullshatterer"]   Jangan beri mereka kesempatan untuk bernapas.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……Komandan.
+[name="Misha"]   ——Di kawasan kumuh…… ada beberapa anak yang terinfeksi.
+[name="Misha"]   Kalau boleh……
+[name="Misha"]   Kuharap kau bisa…… menjaga mereka.
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=1)]
+[name="Ch'en"]   Melindungi Lungmen adalah tugas LGD.
+[name="Ch'en"]   Terinfeksi bukanlah warga Lungmen.
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=1)]
+[name="Ch'en"]   ……
+[name="Ch'en"]   Tapi para Terinfeksi di Lungmen tetaplah bagian dari Lungmen.
+[name="Ch'en"]   Aku tidak punya alasan untuk memberimu jaminan, tapi aku akan menjalankan tugasku.
+[name="Ch'en"]   Lagi pula——
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]  Mereka bilang, dulu juga——
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=1)]=
+[name="Ch'en"]   Ini yang selalu kami lakukan.
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……
+[name="Misha"]   Terima kasih……
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=1)]
+[name="Ch'en"]   ……
+[name="Ch'en"]   ——Apa kau tahu alasan kami mencarimu?
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……Aku tidak tahu.
+[name="Misha"]   Aku tidak bisa memikirkan alasan apa pun kenapa kalian memburuku.
+[name="Misha"]   Tapi kurasa, mungkin……
+[name="Misha"]   Alasannya bukan padaku, tapi pada——
+[name="Misha"]   ——Ayahku.
+[Character(name="char_010_chen_1", name2="char_012_misa_1", focus=1)]
+[name="Ch'en"]   ————Ya.
+[name="Ch'en"]   Ayahmu adalah ilmuwan paling terkenal di Chernobog.
+[name="Ch'en"]   Pada saat yang sama, dia juga salah satu tokoh politik penting di Chernobog.
+[name="Ch'en"]   Mungkin, ada sesuatu padamu……
+[name="Ch'en"]   ——
+[name="Ch'en"]   Mungkin tidak ada.
+[name="Ch'en"]   Tapi kami tidak bisa membiarkanmu jatuh ke tangan Reunion.
+[Character(fadetime=1)]
+[Background(screenadapt="coverall", time=2)]
+[Dialog]
+[Character(name="char_1504_cqbw#2", fadetime=0.2)]
+[Delay(time=1)]
+[name="W"]   Hehe, ketemu kalian, LGD Lungmen.
+[name="W"]   Meski aku tidak punya dendam dengan kalian——
+[name="W"]   Tapi di tanganku ada sebuah naskah yang sangat menarik.
+[name="W"]   Supaya semuanya jadi lebih seru, kalian perlu ikut serta di dalamnya.
+[name="W"]   Mari kita mulai.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

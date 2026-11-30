@@ -1,0 +1,70 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(image="bg_lungmen_m", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Sudah sampai sejauh ini…… kita sudah tidak punya pilihan lain. Kalau Inspektur Ch'en menolak——
+[name="Amiya"]   Maka Rhodes Island akan bergerak sendiri.
+[name="Amiya"]   Lagipula tindakan ini tidak melanggar perjanjian antara Rhodes Island dan Lungmen.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   LGD tentu saja akan pergi.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   ……Be-benarkah……
+[name="Amiya"]   ……
+[name="Amiya"]   Kalau begitu, atas nama Rhodes Island aku berterima kasih kepada Inspektur Ch'en——
+[name="Amiya"]   Aku tahu, Terinfeksi bagi Lungmen……
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Ini hal kecil.
+[name="Ch'en"]   Hanya saja, aku masih ragu apakah tiap regu LGD bisa menembus ke dalam kota satelit.
+[name="Ch'en"]   Kami akan bertindak sesuai situasi.
+[name="Ch'en"]   Kalau memungkinkan, kami pasti akan membantumu.
+[name="Ch'en"]   Tapi LGD tetap akan mengutamakan misi menangani Reunion.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=1)]
+[name="Amiya"]   Begini…… begini saja sudah cukup.
+[name="Amiya"]   ……Terima kasih, Inspektur Ch'en.
+[Character(name="char_002_amiya_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Maaf, aku punya misiku sendiri.
+[name="Ch'en"]   Dokter di ujung perangkat itu, kau dengar?
+[name="Ch'en"]   Aku akan bertindak bersama Rhodes Island.
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Kal'tsit"]   Amiya, hati-hati.
+[name="Kal'tsit"]   Masalah ini tidak sederhana.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Aku akan berhati-hati.
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Kal'tsit"]   Ngomong-ngomong, aku sudah menyusun sejumlah informasi gabungan.
+[name="Kal'tsit"]   Rhodes Island sudah mengirim regu penyelamat untuk membantu regu pengintai lain yang bertugas.
+[name="Kal'tsit"]   Hanya saja tempat Meteorite dan kawan-kawan berada, kami tidak bisa menjangkaunya, kami tidak berdaya.
+[name="Kal'tsit"]   Ini terserah padamu.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Hanya Meteorite dan mereka……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Aku mengerti. Aku akan mencari mereka.
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Kal'tsit"]   Aku akan mengirimkan koordinatnya padamu.
+[name="Kal'tsit"]   Ingat, utamakan keselamatan di atas segalanya.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Aku mengerti.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Jadi, kapan berangkat?
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Sekarang.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=1)]
+[name="Hoshiguma"]   Aku pergi bersiap. Kau beri tahu anggota LGD yang lain.
+[Character(name="char_136_hsguma", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Baik.
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Amiya, sepuluh menit lagi, kita berangkat bersama.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Baik.
+[Background(fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Kalian harus selamat……
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,136 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二十五关（前）
+[Background(image="bg_wild_a", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$p_imp_sword_n", volume=0.7)]
+[CameraShake(duration=1, xstrength=10, ystrength=8, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=0.7, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Sial——!
+[name="Anggota Reunion"]   Musuhnya cuma dua! Serang semuanya!
+[name="Anggota Reunion"]   Apa yang kalian takutkan!
+[PlaySound(key="$p_imp_sword_n", volume=0.7)]
+[CameraShake(duration=1, xstrength=10, ystrength=8, vibrato=30, randomness=90, fadeout=false)]
+[Character(fadetime=0)]
+[Dialog]
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Kita sudah kehilangan lebih dari dua puluh prajurit!
+[name="Anggota Reunion"]   Dua bajingan itu, jelas bukan orang biasa……!
+[Dialog]
+[Delay(time=0.6)]
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]  Hati-hati, kanan!
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]  Bantu aku.
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Tahan dia! Aku yang akan menghabisinya!
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]  Aku belum sempat mengurus orang yang menyerang itu.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Lain kali traktir aku minuman dingin, ya?
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]  Oke, cepat.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Oke!
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Hei, anggota Reunion di sana?
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Hah?
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Peluru ini untukmu, terimalah dengan baik~
+[Character(name="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Peluru? Peluru itu……
+[PlaySound(key="$p_atk_smg_h", volume=0.7,block=true)]
+[name="Anggota Reunion"]   Ugh…… huk.
+[Character(fadetime=0.2)]
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Ha, sudah kuberesi untukmu~
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]  Terima kasih banyak.
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background(fadetime=0)]
+[Character(fadetime=0)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[name="Anggota Reunion"]   Sial, sialan!
+[name="Anggota Reunion"]   Dia, pedangnya itu……
+[name="Texas"]  Oh, maaf.
+[name="Texas"]  ——Biasanya, aku memakai dua pedang.
+[PlaySound(key="$p_imp_sword_n", volume=0.7)]
+[CameraShake(duration=1, xstrength=10, ystrength=8, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=0.7, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[name="Anggota Reunion"]   Ugh, argh!!
+[Background(screenadapt="coverall", image="bg_wild_a", width=1, height=1, fadetime=1,block=true)]
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Nah, semuanya sudah beres.
+[name="Exusiai"]   Kerja sama kita benar-benar mulus!
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   ……Ya.
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_wild_a", width=1, height=1, fadetime=1)]
+[Delay(time=1)]
+[name="Anggota Reunion"]   Jangan lari!
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Pasukan besar musuh datang.
+[name="Texas"]   Sepertinya keributan yang kita buat menarik perhatian mereka.
+[Character(name="char_1002_nsabr_2",name2="char_1002_nsabr_2")]
+[name="Anggota Reunion"]   Argh!!! Sial!!
+[name="Anggota Reunion"]   Bagaimana bisa…… kalian, sebenarnya kalian melakukan apa?!
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Hmm, aku sebenarnya tidak punya dendam dengan kalian.
+[name="Exusiai"]   Tapi, kontrak tetap kontrak, ya?
+[name="Exusiai"]   Memenuhi kontrak itu aturan dasar industri logistik!
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Kiri.
+[PlaySound(key="$p_imp_sword_n", volume=0.7)]
+[CameraShake(duration=1, xstrength=10, ystrength=8, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=0.7, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.93, g=0.75, b=0.32, fadetime=0.2, block=true)]
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Hah?
+[Character(name="char_1002_nsabr_2")]
+[Character(fadetime=1)]
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Ah, aduh?
+[name="Exusiai"]   Te-terima kasih.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Musuh di sebelah kananku, tolong kau yang urus.
+[name="Texas"]   Ayo lari, kita harus pindah.
+[Character(fadetime=0)]
+[PlaySound(key="$p_atk_smg_h", volume=0.7)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2,block=true)]
+[Delay(time=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[CharacterCutin(widgetID="1", name="char_002_amiya_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Amiya"]   Exusiai, kami hampir sampai di posisimu!
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Perhatian musuh sekarang tertuju pada kami berdua, kalian atur sendiri!
+[Character(fadetime=0)]
+[CharacterCutin(widgetID="1", name="char_002_amiya_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Amiya"]   Kalian berdua, hati-hati!
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Franka, apakah kalian sudah sampai di titik yang ditentukan?
+[CharacterCutin(widgetID="1", name="char_106_franka_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Franka"]   Aku sudah siap.
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[CharacterCutin(widgetID="1", name="char_107_liskam_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Liskarm"]   Liskarm dan Operator Defender lainnya sudah berada di posisi.
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Perhatian semua Operator, penembak jitu musuh mungkin memanfaatkan medan untuk bersembunyi.
+[name="Amiya"]   Pastikan kalian memperhatikan posisi kalian, dan prioritaskan untuk menghabisi penembak jitu.
+[name="Amiya"]   Selanjutnya…… semuanya, bersiap untuk menyerbu.
+[name="Amiya"]   ……Hati-hati dengan targetnya, jangan berlebihan.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,168 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十四关（后）
+[Background(image="bg_lungmen_o", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   ——Itulah seluruh jalannya pertempuran kali ini.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=1)]
+[name="Wei Yenwu"]   Penilaianmu?
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Kekuatan mereka memang sudah memenuhi syarat.
+[name="Ch'en"]   Tapi Kepala Wei, baik dari segi strategi maupun soal identitas mereka, menurutku……
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ……LGD Lungmen sepenuhnya mampu menangani tugas selanjutnya.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=1)]
+[name="Wei Yenwu"]   Melawan kejahatan dan invasi, LGD lebih dari cukup.
+[name="Wei Yenwu"]   Meski Rhodes Island juga bisa memberikan lebih banyak kemungkinan. Tapi……
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=1)]
+[name="Wei Yenwu"]   Di antara "hal" yang diminta Rhodes Island ada satu yang tidak bisa ditukar dengan syarat yang diberikan Rhodes Island saat ini.
+[name="Wei Yenwu"]   Bahkan sekadar kerja sama pertahanan sementara pun sama sekali tidak sebanding. Sebagai perbandingan, "harga" yang diminta Rhodes Island agak terlalu tinggi.
+[name="Wei Yenwu"]   Kurasa Nona Kal'tsit dan Nona Amiya sangat paham, kan.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Tuan Wei, sekadar bertahan tidak cukup. Reunion masih punya banyak informasi yang tidak kau ketahui.
+[name="Kal'tsit"]   Berdasarkan perkiraan dari situasi pertempuran kita, jika tidak diambil tindakan proaktif, Reunion akan menyerbu Lungmen dalam beberapa minggu ke depan.
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]   ……Omong kosong yang menakut-nakuti. Tidak ada bukti yang bisa menunjukkan——
+[Character(name="char_003_kalts_1", name2="char_010_chen_1#4", focus=1)]
+[name="Kal'tsit"]   Inspektur Ch'en, ingin tahu penyebab sebenarnya Chernobog jatuh dalam semalam?
+[Character(name="char_003_kalts_1", name2="char_010_chen_1#4", focus=2)]
+[name="Ch'en"]   ……
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=2)]
+[name="Wei Yenwu"]   Silakan katakan.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Amiya.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ah……Baik.
+[name="Amiya"]   Rhodes Island tidak hanya mengalami langsung insiden Chernobog, tapi juga……kami mengalami Catastrophe, dan selamat dari bencana itu.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=2)]
+[name="Wei Yenwu"]   Sungguh, sungguh, mengagumkan.
+[name="Wei Yenwu"]   Selain beberapa orang gila yang tidak takut mati, aku sungguh belum pernah melihat banyak orang yang bisa selamat dari Catastrophe. Nona Amiya, silakan lanjutkan, aku mendengarkan.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Kami pernah berhadapan langsung dengan pemimpin Reunion.
+[Character(name="char_010_chen_1#6")]
+[name="Ch'en"]   ——
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]   Hmm? Siapa namanya?
+[name="Wei Yenwu"]   Aku tidak begitu ingat……
+[Character(name="char_2005_weiyw_1", focus=-1)]
+[Decision(options="Talulah", values="1")]
+[Predicate(references="1")]
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=1)]
+[name="Wei Yenwu"]   Oh, benar, Talulah.
+[name="Wei Yenwu"]   Inspektur Ch'en, bagaimana menurutmu?
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=2)]
+[name="Ch'en"]   ————
+[name="Ch'en"]   Aku——tahu.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……Itulah pengalaman Rhodes Island di Chernobog. Meski Chernobog yang dilanda Catastrophe sudah lepas dari kendali Ursus————
+[name="Amiya"]   Tapi mereka akan perlu berekspansi, dan saat ini masih kekurangan banyak perbekalan. Sedangkan Lungmen adalah batu loncatan mereka berikutnya.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Meski Lungmen memang bisa menghentikan serangkaian aksi sabotase, jika di masa depan tidak bisa menyerang secara proaktif, serangan Reunion terhadap Lungmen akan terus berlanjut——
+[name="Amiya"]   Dan……yang paling sulit dipahami, sebenarnya adalah sikap Kekaisaran Ursus yang telah kehilangan Chernobog terhadap hal ini……
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]   Hehe……Nona kecil, katamu benar.
+[name="Wei Yenwu"]   Mengingat situasi yang tegang, dan personel LGD Lungmen yang terbatas, aku bisa mempertimbangkan rencana konkret kalian berdasarkan perjanjian sementara sebelumnya.
+[name="Wei Yenwu"]   Tapi seperti yang kubilang tadi——
+[Dialog]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]   ……
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   ……Harga yang diminta Rhodes Island terlalu tinggi, begitu?
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]   Tepat sekali.
+[name="Wei Yenwu"]   Untuk menutupi pengeluaran Lungmen, syaratku juga sangat sederhana, hanya dua.
+[name="Wei Yenwu"]   Pertama, Rhodes Island harus membantu LGD menghilangkan ancaman Reunion terhadap Lungmen. Termasuk memastikan ancaman di dalam Lungmen serta menangani masalah terkait Chernobog.
+[name="Wei Yenwu"]   Dan juga soal penyusupan para Terinfeksi dan sebagainya. Pokoknya, informasi bermanfaat apa pun, aku butuh kalian membagikannya ke Lungmen secara bersamaan.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   ——Lalu, syarat kedua?
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=2)]
+[name="Wei Yenwu"]   Yang kedua, tunggu sampai kalian menyelesaikan tugas utama dulu baru dibicarakan.
+[name="Wei Yenwu"]   Tentu saja, permintaanku tidak akan melampaui kemampuan dan lingkup bisnis Rhodes Island.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Aku tidak begitu mengerti. Aku harap Tuan Wei menjelaskannya lebih rinci.
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]   Begini saja. Jika Reunion menimbulkan kerusakan yang melebihi perkiraan Rhodes Island——
+[name="Wei Yenwu"]   Aku harap Rhodes Island bisa membantu LGD, menanganinya dengan baik, bahkan ikut serta dalam sebagian penanganan pasca-kejadian. Tentu saja, masih dalam batas kemampuan kalian. Kurang lebih begitu isinya.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   ……
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=2)]
+[name="Wei Yenwu"]   Soal ini, aku belum bisa menjelaskan rinci. Tapi jangan lupa, Rhodes Island tidak punya pilihan.
+[name="Wei Yenwu"]   Jika tidak bisa diterima, maka kurasa semua syarat yang kita bicarakan sebelumnya, dan semua yang kalian inginkan……
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   Amiya?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dokter Kal'tsit……
+[name="Amiya"]  Tuan Wei, aku harap klausul ini juga ditulis dalam kontrak……
+[name="Amiya"]  "Dalam menafsirkan ketentuan, kedua belah pihak ikut serta dalam pembahasan."————Bolehkah begitu?
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]   Oh, oh……Tentu saja bisa. Ini bentuk penghormatan terhadap Lungmen, Nona Amiya.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=1)]
+[name="Wei Yenwu"]   Inspektur Ch'en, apa pendapatmu?
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ——Aku menyetujui operasi ini.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=1)]
+[name="Wei Yenwu"]   Heh.
+[name="Wei Yenwu"]   Sepertinya Inspektur Ch'en juga sudah punya tujuannya sendiri.
+[Character(name="char_010_chen_1#6")]
+[name="Ch'en"]   ……
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]   Kalau begitu——selamat, Lungmen mempercayai kalian. Inspektur Ch'en akan sepenuhnya bertanggung jawab atas urusan koordinasi dengan kalian.
+[name="Wei Yenwu"]   Tapi, Terinfeksi yang bergerak bebas akan menimbulkan kepanikan di kalangan warga.
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[name="Wei Yenwu"]   Kuharap saat menjalankan tugas, kalian bisa mematuhi LGD Lungmen————
+[name="Wei Yenwu"]   Terutama perintah Inspektur Ch'en.
+[delay(time=1)]
+[stopmusic(fadetime=4)]
+[name="Wei Yenwu"]   Gerbang Lungmen akan terbuka bagi Rhodes Island, selama semua tindakan kalian berada di jalur yang benar.
+[Dialog]
+[Character(fadetime=0)]
+[Background(image="bg_lungmen_station", width=1, height=1, fadetime=0, screenadapt="coverall")]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1, delay=0.5)]
+[delay(time=1)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#5", focus=2)]
+[name="Amiya"]   Ugh……Ah……! Paman itu sulit sekali dihadapi……
+[name="Amiya"]   Bicaranya pelan-pelan dan teratur, rasanya dia sama sekali tidak terpengaruh……
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#5", focus=1)]
+[name="Kal'tsit"]   Amiya, kau harus belajar bernegosiasi sendiri dengan mereka.
+[name="Kal'tsit"]   Pada akhirnya, kau melakukannya dengan cukup baik.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#3", focus=2)]
+[name="Amiya"]   Hehe……
+[Dialog]
+[Delay(time=0.6)]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]   Ngomong-ngomong——
+[Delay(time=0.6)]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]   ……
+[Dialog]
+[Delay(time=0.4)]
+[name="Kal'tsit"]   ……Kau……
+[Delay(time=0.4)]
+[Character(name="char_003_kalts_1#3", focus=-1)]
+[Decision(options="Apakah aku mengenalmu, Kal'tsit?;……Halo, Dokter Kal'tsit.;Senang bertemu denganmu, Dr. Kal'tsit.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]   …………
+[Delay(time=0.6)]
+[Character(name="char_003_kalts_1#3", name2="char_002_amiya_1#2", focus=2)]
+[name="Amiya"]   Dokter Kal'tsit, tolong jangan menyulitkan Doctor——
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Kal'tsit"]   Sst——
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   ……
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   ……Heh.
+[name="Kal'tsit"]   Semoga pengorbanan kita sebelumnya……bisa membuahkan hasil.
+[Delay(time=0.6)]
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]   Halo, Dr.{@nickname}.
+[name="Kal'tsit"]   Selamat datang kembali.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,76 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十六关（后）
+[Background(image="bg_indoor_2", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_106_franka_1")]
+[name="Franka"]  Sudah dibersihkan!
+[name="Franka"]  Benar juga…… kelompok Terinfeksi ini, persiapannya ternyata cukup lengkap!
+[name="Franka"]  Kalian juga cepatlah berjalan!
+[Character(name="char_012_misa_1")]
+[name="Misha"]   ……Hah…… sebenarnya mereka itu siapa…… ah……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Semuanya, tolong percepat langkah!
+[Character(name="char_002_amiya_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Amiya, ada pengejar di belakang kita.
+[name="Liskarm"]   Sempatkah kita melawan balik?
+[Character(name="char_002_amiya_1", name2="char_107_liskam_1", focus=1)]
+[name="Amiya"]   Untuk sementara jangan……
+[name="Amiya"]   Sebaiknya aku melepaskan diri dari mereka, menghindari pertarungan yang tidak perlu……
+[Character(name="char_107_liskam_1")]
+[name="Liskarm"]   Belum lagi soal keamanan……
+[name="Liskarm"]   Aku butuh rute yang bisa membawa kita keluar dari daerah kumuh secepat mungkin, dan bertemu dengan Inspektur Ch'en.
+[name="Liskarm"]   Reunion sudah menemukan jejak kita……
+[name="Liskarm"]   Semakin lama kita menghabiskan waktu di jalan, semakin berbahaya posisi Rhodes Island!
+[Character(name="char_103_angel_1", name2="char_107_liskam_1", focus=1)]
+[name="Exusiai"]   Itu gampang, aku punya rute yang tidak akan terpikirkan musuh.
+[Character(name="char_103_angel_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Kau sudah punya ide?
+[Character(name="char_103_angel_1", name2="char_107_liskam_1", focus=1)]
+[name="Exusiai"]   Tentu saja~
+[name="Exusiai"]   Tapi soal bisa diandalkan atau tidak, aku harus pergi melihat sendiri ke tempatnya.
+[Character(name="char_103_angel_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Semangat, ya.
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Oke~ Aku pergi dulu, segera kembali!
+[name="Exusiai"]   Kalau ada apa-apa, silakan hubungi petugas Penguin Logistics yang lain!
+[Character(fadetime=1)]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……
+[name="Misha"]   ……Bolehkah aku bertanya—— kita mau ke mana?
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Kita akan bertemu dengan LGD.
+[name="Amiya"]   LGD Lungmen akan bertanggung jawab melindungimu.
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……Eh?
+[name="Misha"]   ……LGD Lungmen?
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Tugas kami sekarang adalah menyerahkanmu dengan aman kepada LGD, agar mereka melindungimu sementara.
+[Character(name="char_002_amiya_1", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……
+[name="Misha"]   ……Aku hampir mengira, kalian benar-benar datang untuk menyelamatkanku.
+[Character(name="char_002_amiya_1#4", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   Tidak, kami benar-benar datang untuk menyelamatkanmu……
+[name="Amiya"]   Kami semula berencana langsung meminta Lungmen menerima sebagian Terinfeksi……
+[name="Amiya"]   Hanya saja LGD, setelah mendengar laporan kami, tiba-tiba meminta Rhodes Island menyerahkanmu, Nona Misha, kepada mereka.
+[name="Amiya"]   Lagipula…… di Lungmen, perlindungan LGD terhadapmu akan menjadi yang paling aman.
+[name="Amiya"]   Kalau kami tidak bertindak, kau akan menghadapi bahaya yang lebih besar.
+[name="Amiya"]   Banyak Terinfeksi yang mencoba merebutmu memakai tanda Reunion——
+[Character(name="char_002_amiya_1#4", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   Aku tidak tahu apa itu Reunion…… aku tidak ingat……
+[name="Misha"]   Tapi aku tahu LGD, dan aku pernah melihat bagaimana LGD memperlakukan Terinfeksi. Kalau kalian memang hanya ingin menangkapku, katakan saja terus terang.
+[Character(name="char_002_amiya_1#4", name2="char_012_misa_1", focus=1)]
+[name="Amiya"]   ……Maaf, tapi…… kami tidak berpikir begitu. Ada kesalahpahaman yang belum bisa dijelaskan sekarang.
+[name="Amiya"]   Seberapa buruk pun kau menganggap kami——maaf…… tolong bersabar dulu.
+[name="Amiya"]   Dibandingkan perasaanmu, keselamatanmu lebih penting.
+[name="Amiya"]   Kalau ada kesempatan, aku akan menjelaskan semuanya.
+[name="Amiya"]   Dan ada beberapa hal yang juga ingin kuketahui……
+[Character(name="char_002_amiya_1#4", name2="char_012_misa_1", focus=2)]
+[name="Misha"]   ……
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

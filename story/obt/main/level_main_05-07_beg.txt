@@ -1,0 +1,108 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Background(image="bg_emporium", width=1, height=1,screenadapt="coverall",  fadetime=2)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=2)]
+[Character(name="char_010_chen_1#1",fadetime=2,block=true)]
+[Delay(time=2)]
+[name="Ch'en"]  Ugh……
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Ini ketiga kalinya kau bangun hari ini, selamat pagi, Ch'en Tua.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Sudah berapa lama aku pingsan?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Belasan detik.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ——Hoshiguma, minggir. Biar aku yang memecah reruntuhan batu ini.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Maaf, aku tidak bisa minggir. Kalau aku minggir sedikit saja, kau dan aku mungkin akan tamat. Aku tidak apa-apa.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Lenganmu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Tidak apa-apa.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ……Kau tidak akan bisa bertahan lama! Setidaknya ada reruntuhan dua lantai yang menekan perisaimu!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Aku tidak perlu bertahan lama. Sekarang kau sudah sadar, jadi gampang, berjongkoklah, kau harus siap berlari keluar kapan saja.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ——
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Seberat apa pun——
+[Character(name="char_136_hsguma")]
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=50, fadeout=true, block=true)]
+[name="Hoshiguma"]  ——selama aku bisa mengangkatnya——
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=50, fadeout=true, block=true)]
+[name="Hoshiguma"]  ——maka itu tidak berat!! Aaa!!
+[CameraShake(duration=2, xstrength=8, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Kau……
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Hah, hah…… aduh, setelah mendorong seperti itu, lengan ini ternyata benar-benar tidak bisa lagi.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Kau menyelamatkanku lagi.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Hoshiguma"]  Aneh ya, memangnya masih sedikit berapa kali aku menyelamatkanmu? Jangan mengatakannya dengan serius begitu, aku tidak nyaman mendengarnya.
+[name="Hoshiguma"]  Biarkan aku istirahat sebentar, rasanya seluruh tulangku remuk…… sesekali aku juga harus diizinkan tidak bisa bergerak, kan.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[name="Anggota Reunion"]  ……Sial, bahkan ini pun tidak bisa menghabisi LGD!
+[PlayMusic(intro="$epic_intro", key="$epic_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Tapi musuh tidak mengizinkan.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Kalau begitu tidak ada pilihan. Sepertinya aku tetap harus memaksakan diri bangun dan bergerak.
+[name="Hoshiguma"]  Cepat pergi dan kumpulkan pasukan, cepat. Jangan sampai orang-orang ini menahan langkahmu, memang itu tugas mereka.
+[Dialog]
+[Character(name="char_010_chen_1#5")]
+[playsound(key="$e_skill_skulsrsword", volume=0.5, delay=0)]
+[Delay(time=1)]
+[name="Ch'en"]  Kurasa tidak terlambat untuk membereskan mereka dulu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Tidak bisakah kau pergi memeriksa dulu siapa lagi yang terluka?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Lalu meninggalkanmu yang penuh luka sendirian menghadapi Reunion?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=1)]
+[name="Hoshiguma"]  Ch'en Tua. Kau pikir sedang apa kau ini?
+[name="Hoshiguma"]  Dua tahun lalu di selokan, kau sendiri yang mengejar pemimpin bandit itu. Kakiku terluka, tapi kau sangat percaya padaku, kau meninggalkanku bertarung sendirian. Kau masih ingat?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Waktu itu berapa lama aku mengejarnya?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Tiga jam. Kau bisa percaya padaku.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Sekarang juga sama.
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Kalian, Reunion! Maju semuanya!
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Sial, berani-beraninya dia memprovokasi kita!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#2",focus=1)]
+[name="Hoshiguma"]  Aku masih bisa bertarung. Kenapa kali ini kau malah tinggal di sini, kenapa tidak memimpin pasukan untuk merebut kembali LGD? Bukankah itu seharusnya tugas utama?
+[name="Hoshiguma"]  Sekarang tidak ada bedanya dengan tiga tahun lalu, kau masih memikul hal yang hanya bisa kau lakukan!
+[name="Hoshiguma"]  Tadi di Gudang Muhe juga begitu, sejak kapan kau jadi cerewet seperti ini? Ch'en Tua!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Aku tidak merasa ada yang salah dengan melindungi rekan kerjaku dari serangan para perusuh.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Kau berubah. Dulu kau orang yang lebih tangguh.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Meninggalkanmu di sini? Tentu saja bisa. Hanya saja dulu aku menimbang untung dan rugi, tapi sekarang, seperti yang kau katakan——
+[name="Ch'en"]  Meninggalkan Amiya dan yang lainnya di kota yang hancur itu, aku juga merasakan hal yang sama…… tidak nyaman.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Kalian akan merasakan amarah para Terinfeksi! Serang!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_5_5_chen", fadetime=0, xScale=1, yScale=1)]
+[ImageTween(image="avg_5_5_chen", xScaleTo=1.15, yScaleTo=1.15, duration=20)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Ch'en"]  Mungkin aku memang berubah. Seiring berjalannya waktu, ketidakpuasanku terhadap Lungmen semakin berkurang, dan orang-orang yang percaya padaku semakin banyak.
+[name="Ch'en"]  Kau juga bukan lagi sekadar Inspektur Hoshiguma, kau adalah temanku, partnerku, Hoshiguma.
+[name="Ch'en"]  Perisaimu, kau sudah menopangnya untukku begitu lama; sesekali kau juga harus mengizinkanku menjadi perisaimu, Hoshiguma.
+[name="Hoshiguma"]  Wah. Kau mengatakan itu tanpa malu sedikit pun?
+[name="Ch'en"]  *Umpatan Lungmen*.
+[name="Hoshiguma"]  Hahaha.
+[name="Hoshiguma"]  Sudahlah, baiklah. Baik, Ch'en Tua, semuanya terserah padamu.
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]

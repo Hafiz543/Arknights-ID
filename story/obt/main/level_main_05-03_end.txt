@@ -1,0 +1,206 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三关（后）
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Kenapa semuanya kabur!
+[name="Anggota Reunion"]  Serang dia dengan Arts! Kenapa malah kabur?!
+[name="Anggota Reunion"]  Ja—jangan kabur! Dia, dia datang ke sini! Hadang dia!
+[name="Anggota Reunion"]  Yang lain pada ke mana? Kenapa……
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_136_hsguma",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Hoshiguma"]  Tinggal kau saja.
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Eh, eh……
+[name="Anggota Reunion"]  Hantu……to—tolong……
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  ……Dengan begini kau pikir bisa menghalangiku?
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Ti—tidak, aku, ti—tidak……
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Dengan begini——kau pikir bisa menghalangiku?
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Ampuni aku, ampunilah aku!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Kau tidak layak dinikmati oleh topeng Hannya ini.
+[Character(name="char_1002_nsabr_1")]
+[name="Anggota Reunion"]  Iih, iiih!!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Background(screenadapt="coverall", image="bg_uptown_2")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_015_lmg")]
+[name="Anggota LGD"]  Astaga, kami bahkan belum sempat melancarkan serangan.
+[name="Anggota LGD"]  Sendirian, dua setengah menit, dia benar-benar menyelesaikan semua Reunion sendirian.
+[name="Anggota LGD"]  Benar-benar iblis.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Bersyukurlah kau tidak bertemu dengannya lima tahun lalu. Aku juga sudah lama tidak melihatnya seperti ini.
+[name="Ch'en"]  Bagaimana dengan Reunion lain yang kabur?
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Anggota LGD"]  Sudah ditangkap oleh masing-masing regu secara terpisah.
+[name="Anggota LGD"]  ……Ch'en Sir, Inspektur Hoshiguma sepertinya sedang melambaikan tangan ke arahmu.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Delay(time=0.3)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Doctor, ikut aku!
+[Character(name="char_010_chen_1#1",name2="char_136_hsguma",focus=1)]
+[name="Ch'en"]  Hoshiguma, apa lagi yang kau tanyakan pada para Reunion itu tadi?
+[Character(name="char_010_chen_1#1",name2="char_136_hsguma",focus=2)]
+[name="Hoshiguma"]  Kutanya apakah gudang itu jebakan.
+[Character(name="char_010_chen_1#1",name2="char_136_hsguma",focus=1)]
+[name="Ch'en"]  Kalau isinya semua bahan peledak——
+[Character(name="char_010_chen_1#1",name2="char_136_hsguma",focus=2)]
+[name="Hoshiguma"]  Akan kulempar mereka satu per satu ke dalam.
+[Character(name="char_010_chen_1#1",name2="char_136_hsguma",focus=1)]
+[name="Ch'en"]  Lalu?
+[Character(name="char_010_chen_1#1",name2="char_136_hsguma",focus=2)]
+[name="Hoshiguma"]  Bukan. Ah Fa kabur ke dalam setelah disergap. Reunion memang sudah bersembunyi di sekitar sini sejak awal.
+[name="Hoshiguma"]  Ch'en Tua, kau tarik pintu kanan. Aku tarik yang kiri.
+[Dialog]
+[CameraShake(duration=0.5, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=1)]
+[Character(name="char_010_chen_1#1",name2="char_136_hsguma",focus=1)]
+[name="Ch'en"]  ……Sepertinya macet, ditarik bagaimana pun tidak ada reaksi. Biar kubuat celah dulu.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Sudahlah, biar kurobek saja.
+[name="Hoshiguma"]  (Raungan)!
+[Character]
+[Dialog]
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Terbuka!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Background(screenadapt="coverall", image="bg_storehouse",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  XR02, beri tahu aku posisimu! XR02!
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  !
+[name="Ch'en"]  XR02!
+[Character]
+[name="Informan"]  Ch'en Sir……aku mendengar suara pertempuran, pintu besar gudang sepertinya juga……rusak. Mungkin Reunion. Aku akan mengurus diriku sendiri……
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  Bukan, itu aku! Jangan putuskan sambungannya!
+[Character]
+[name="Informan"]  Ch'en Sir? Baguslah……aku ada di……paling dalam.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Image(image="bg_5_3end1",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[ImageTween(xFrom=0, yFrom=0, xTo=0, yTo=0, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.15, yScaleTo=1.15, duration=15, block=false)]
+[name="Ch'en"]  Lukamu……ada apa dengan matamu?
+[name="Informan"]  Tidak sengaja terkena Arts. Tidak apa-apa, tidak mengganggu, aku, uhuk, memberimu sesuatu.
+[name="Ch'en"]  Doctor, hentikan pendarahannya!
+[name="Informan"]  Tidak. Ch'en Sir, tidak usah. Aku tahu……
+[name="Ch'en"]  Jangan banyak bicara!
+[name="Informan"]  Sungguh. Kau lihat aku kena beberapa anak panah? Aku buta, dan tidak mau bergerak lagi. Sakit, aku sudah cukup. Aku sangat lelah.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Image]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_010_chen_1#4",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Pegang baik-baik, Ch'en Sir……S249TA, F106.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  49. Posisinya sudah kuingat.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Detailnya ada di kertas. Informasi soal Reunion yang menyusup ke permukiman Terinfeksi, tidak dikirim ke kepala lainnya, disampaikan lewat jalur tunggal……pasti target istimewa. Kau harus melihatnya, secepat mungkin.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Baik.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Uhuk……aku, aku sudah bersusah payah untuk mendapatkannya……sudahlah, Ch'en Sir, aku tidak menyangka akan ada hari seperti ini.
+[name="Informan"]  Meski aku akhirnya berguna, aku tidak menyangka caranya akan seperti ini.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Tidak ada dari kita yang menyangka. Berkat usahamu, kita punya kesempatan untuk menghentikan musuh.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Haha, uhuk, aku tidak pernah menyukai Lungmen, dan Lungmen juga tidak pernah menyukaiku.
+[name="Informan"]  Tapi sekarang, aku ternyata sudah melakukan sesuatu untuk seluruh Lungmen, seorang anak jalanan bisa sampai sejauh ini, itu sudah sepadan.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Tiga Pendekar Zhongshui juga dihitung anak jalanan?
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Selama ada Kakak Hantu, aku selamanya anak jalanan.
+[name="Informan"]  ……
+[name="Informan"]  ……Ch'en Sir, apakah Kakak Hantu baik-baik saja? Masih bertugas?
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Masih. Aku sudah lama menjadi rekannya.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Ch'en Sir, Kakak Hantu itu……terlalu lurus. Saat dia masih di perkumpulan, tidak ada orang, uhuk, yang berani menyentuhnya.
+[name="Informan"]  Tapi dia tidak bisa melawan para petinggi Lungmen. Kau harus menjaganya baik-baik.
+[name="Informan"]  Kakak Hantu sama sekali tidak boleh kehilangan muka, para orang kaya Lungmen yang angkuh itu jangan harap bisa menindasnya karena asal-usulnya!
+[name="Informan"]  Hanya ini yang kuminta darimu. Hanya ini. Uhuk……
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Tidak akan terjadi. Hoshiguma sangat kuat, tidak ada yang bisa menyentuhnya.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Dua tinju tak bisa melawan empat tangan.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Seluruh LGD mendukungnya.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Kalau begitu, bagus, bagus sekali, Kakak Hantu, ada Ch'en Sir, kami semua tenang.
+[name="Informan"]  Ch'en Sir, kau masih di sana?
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Ada.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Apakah aku terhitung orang baik?
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Beberapa tahun lalu, sulit dikatakan. Tapi sekarang kau memang begitu. Kau warga baik yang dibanggakan Lungmen.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Hahaha, uhuk, haha……anak sial penderita Oripathy juga bisa jadi orang baik?
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Beberapa orang Lungmen mungkin mempermasalahkan Oripathy, tapi lebih baik kau tanyakan pada Kota Lungmen.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Bagaimana, kalau kutanya, apakah ia akan menjawab?
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Ha, biar aku yang menjawab mewakilinya.
+[name="Ch'en"]  “Aku tidak peduli.”
+[name="Ch'en"]  Ah Fa, kau selalu, dan selamanya akan menjadi, orang Lungmen.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Terima kasih, Ch'en Sir. Terima kasih.
+[name="Informan"]  Ch'en Sir, ada dua kalimat yang ingin kuminta kau sampaikan pada Kakak Hantu.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=1)]
+[name="Ch'en"]  Kau sendiri yang mengatakannya padanya.
+[Character(name="char_010_chen_1#1",name2="avg_npc_013",focus=2)]
+[name="Informan"]  Maksudmu? Kau bilang……
+[Character(name="avg_npc_013")]
+[name="Informan"]  ……Kakak?
+[Character(name="char_136_hsguma",name2="avg_npc_013",focus=1)]
+[name="Hoshiguma"]  Ah. Di sini.
+[Character(name="avg_npc_013")]
+[name="Informan"]  Ch'en Sir, kau seharusnya bilang dari tadi.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Dia sendiri yang tidak bersuara.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2,block=true)]
+[Delay(time=0.3)]
+[Character]
+[Image(image="bg_5_3end2",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Informan"]  Kakak, apakah aku melakukannya dengan baik?
+[name="Hoshiguma"]  Belum cukup. Kau harus tetap hidup, baru itu terhitung baik.
+[name="Informan"]  Maafkan aku, haha……bisa digendong Kakak sekali saja, aku sudah puas.
+[name="Hoshiguma"]  Kau mau pergi ke mana? Kau tidak pernah mau memberitahuku kau berasal dari mana.
+[name="Informan"]  Lungmen saja. Sebenarnya, aku sama sekali belum pernah ke kota lain. Kalau bisa, kuburkan saja abuku di tempat yang dulu itu.
+[name="Hoshiguma"]  Markas besar? Tapi……tempat itu sudah benar-benar terbengkalai. Berantakan sekali, aku bahkan tidak tahu harus membersihkannya dari mana.
+[name="Informan"]  Tidak apa-apa. Asalkan bersama yang lain……diletakkan bersama.
+[name="Hoshiguma"]  Baik.
+[name="Informan"]  Kakak……meski kami selalu takut padamu, sebenarnya kami……semua mendukungmu.
+[name="Informan"]  Selalu……mendukungmu……
+[name="Hoshiguma"]  Aku juga.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

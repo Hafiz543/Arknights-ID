@@ -1,0 +1,104 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十九关（前）
+[Background(image="bg_lungmen_b", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$loading_intro", key="$loading_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_012_misa_1")]
+[name="Misha"]   Uuuh……
+[Character(name="char_002_amiya_1#4", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Dia…… kenapa?
+[Character(name="char_002_amiya_1#4", name2="char_103_angel_1", focus=1)]
+[name="Amiya"]   Ini, ini tanda Oripathy kambuh!
+[name="Amiya"]   Ck, baru seminggu sudah……!
+[Character(name="char_002_amiya_1#4", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Oripathy juga ada yang akut?
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Franka, kau yang jenis apa?
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Kenapa, kau mengkhawatirkanku?
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Amiya, kalau Franka meninggal karena sakit, kuharap dia bisa dikremasi di Rhodes Island.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Hei!
+[name="Franka"]   Kau keterlaluan, Liskarm!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Bukankah kau yang selalu bilang mau menulariku!
+[Character(name="char_002_amiya_1#4", name2="char_107_liskam_1", focus=1)]
+[name="Amiya"]   Ha, haha……
+[name="Amiya"]   Pembagian akut dan kronis itu, kalau dijelaskan agak rumit……
+[name="Amiya"]   Tapi setidaknya, kondisi Misha sangat berbahaya.
+[name="Amiya"]   Kalau begini terus, dalam waktu yang sangat singkat, Oripathy bisa mengancam nyawanya.
+[name="Amiya"]   Untuk sekarang hanya bisa ditangani darurat dulu……
+[name="Amiya"]   Tapi mengendalikan kondisi Misha adalah hal yang tidak bisa ditunda.
+[name="Amiya"]   Kita harus menyampaikan hal ini ke Lungmen. Setelah kejadian ini mereda, kita harus membawa Misha kembali ke Rhodes Island.
+[name="Amiya"]   Itu tanggung jawab kita terhadap target misi.
+[Character(name="char_002_amiya_1#4", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Uh……
+[name="Exusiai"]   Dia…… tidak akan meledak, kan?
+[CameraShake(duration=1, xstrength=0, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Aduh! Sakit! Kenapa memukulku……
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Jaga ucapanmu.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Uu……
+[Character(name="char_106_franka_1", name2="char_103_angel_1", focus=1)]
+[name="Franka"]   Kalau suatu hari aku hampir meledak, aku pasti akan berusaha merangkak ke sisimu.
+[Character(name="char_106_franka_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Maaf! Nona Franka! Maafkan semua kesalahanku selama ini!
+[Character(name="char_106_franka_1", name2="char_103_angel_1", focus=1)]
+[name="Franka"]   Pfft.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Pindahkan dulu targetnya ke daerah yang aman.
+[name="Liskarm"]   Ngomong-ngomong, di belakang kita, terjadi sesuatu.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Terinfeksi"]   Apa yang mau kalian lakukan!! Pergi dari sini!!
+[name="Anggota Reunion"]   Kita semua Terinfeksi, kami tidak mau pakai kekerasan! Jangan menghalangi jalan!
+[name="Terinfeksi"]   Kau sudah menghancurkan rumah kami, sekarang mau memancing LGD ke sini juga?! Jangan harap bisa lewat!!
+[name="Terinfeksi"]   Kau……! Orang yang tidak tahu diri, cepat pergi!!
+[name="Terinfeksi"]   Uwaa!
+[name="Terinfeksi"]   Jangan paksa kami!
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   (Bertindak?)
+[name="Franka"]   (Sepertinya mereka kehilangan jejak kita. Kalau bertindak sekarang, Rhodes Island akan ketahuan keberadaannya.)
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   (Apakah ini akan mengganggu jalannya misi? Kalau iya, seberapa parah akibatnya?)
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   (Ada pengaruhnya, tapi——)
+[name="Franka"]   (Tidak terlalu parah, kan?)
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Kalau begitu, lakukan saja.
+[name="Amiya"]   Kalau memungkinkan, menolong yang Terinfeksi adalah tugas Rhodes Island yang sudah seharusnya.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=1)]
+[name="Franka"]   Hmhm, baik.
+[name="Franka"]   Ternyata keputusanku dulu untuk mengikutimu memang benar.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]   Apa maksudnya itu……, Nona Franka?
+[Character(name="char_106_franka_1", name2="char_002_amiya_1#6", focus=1)]
+[name="Franka"]   Tidak apa-apa, tidak apa-apa, cuma memujimu!
+[Character(name="char_002_amiya_1#6", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Mungkin maksudnya, kepribadian kalian sangat cocok?
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Kenapa kau begitu memahamiku?
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Mungkin karena, kau benar-benar menyebalkan?
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Mm……
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=1)]
+[name="Franka"]   Saatnya memberi pelajaran pada gerombolan penjahat ini.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Mm.
+[name="Amiya"]   Hati-hati dengan anggota Reunion Terinfeksi yang melompat-lompat antar gedung.
+[name="Amiya"]   Selain itu, ingat untuk melindungi yang Terinfeksi dari Lungmen!
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Tidak mudah.
+[name="Texas"]   ——Tapi, tidak masalah.
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Kalau begitu, ayo!
+[name="Exusiai"]   Dr.{@nickname}, komandolah aku dan Texas dengan baik ya!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]
